@@ -19,7 +19,7 @@ from .store import job_id, load_json, merge_company, open_count, save_json, toda
 
 JOBS = DATA_DIR / "jobs.json"
 STATUS = DATA_DIR / "status.json"
-SCHEDULE_HOURS = {7, 8, 14, 15}   # Berliner Ortszeit (+1 h Cron-VerzÃ¶gerung)
+SCHEDULE_HOURS = {7, 8, 14, 15}   # Berliner Ortszeit (+1 h Cron-Verzögerung)
 MIN_GAP_HOURS = 5
 
 
@@ -41,7 +41,7 @@ def cmd_guard(force: bool) -> int:
     last = status.get("_meta", {}).get("last_run")
     recent = bool(last) and now_utc() - datetime.fromisoformat(last) < timedelta(hours=MIN_GAP_HOURS)
     run = force or (local.hour in SCHEDULE_HOURS and not recent)
-    print(f"Berlin {local:%H:%M}, letzter Lauf {last}, -> {'LAUF' if run else 'ÃœBERSPRUNGEN'}")
+    print(f"Berlin {local:%H:%M}, letzter Lauf {last}, -> {'LAUF' if run else 'ÜBERSPRUNGEN'}")
     gha_output("run", "true" if run else "false")
     return 0
 
@@ -120,7 +120,8 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
                          error="; ".join(res.errors)[:500], warning="")
             if not res.ok:
                 failed += 1
-                entry["error"] = entry["error"] or "Kein Abrufweg verfÃ¼gbar"
+                entry["error"] = entry["error"] or "Kein Abrufweg verfügbar"
+                entry["count"] = None   # keine veraltete Anzahl anzeigen
                 print("   FEHLER:", entry["error"])
             else:
                 found = []
@@ -132,7 +133,7 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
                 previously_open = open_count(store, c.name)
                 if not found and previously_open:
                     entry["warning"] = (f"0 Stellen gefunden, vorher {previously_open} offen - "
-                                        "nichts geschlossen (Seite geÃ¤ndert?)")
+                                        "nichts geschlossen (Seite geändert?)")
                     print("   WARNUNG:", entry["warning"])
                 else:
                     baseline = "last_success" not in entry
@@ -142,7 +143,7 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
                 entry["count"] = len(found)
                 ok += 1
             status[c.name] = entry
-            # Zwischenstand sichern, falls der Lauf spÃ¤ter abbricht
+            # Zwischenstand sichern, falls der Lauf später abbricht
             write_outputs(store, {**status, "_meta": status.get("_meta", {})}, scorer, locator, hints)
 
     status["_meta"] = {"last_run": now_utc().isoformat(timespec="seconds"), "ok": ok, "failed": failed}
@@ -152,7 +153,7 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
 
 
 def cmd_rescore() -> int:
-    """Berechnet Passung/Ortsstufe neu (z. B. nach Ã„nderung der Konfiguration), ohne Abruf."""
+    """Berechnet Passung/Ortsstufe neu (z. B. nach Änderung der Konfiguration), ohne Abruf."""
     scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
     locator = Locator(load_yaml("locations.yml"))
     companies, _ = load_companies(COMPANIES_FILE)
@@ -168,7 +169,7 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("run", help="Karriereseiten abrufen und Website-Daten schreiben")
     r.add_argument("--only", help="nur diese Firma (Name wie in firmen.yml)")
     r.add_argument("--no-browser", action="store_true", help="Playwright nicht verwenden")
-    g = sub.add_parser("guard", help="PrÃ¼ft, ob ein geplanter Lauf stattfinden soll")
+    g = sub.add_parser("guard", help="Prüft, ob ein geplanter Lauf stattfinden soll")
     g.add_argument("--force", action="store_true")
     sub.add_parser("rescore", help="Passung neu berechnen, ohne Abruf")
     a = ap.parse_args(argv)

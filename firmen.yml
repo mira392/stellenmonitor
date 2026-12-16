@@ -50,10 +50,17 @@ firmen:
     browser: ja
   - name: DATEV
     aktiv: ja
-    # Stellen liegen in Workday; die offizielle JSON-Schnittstelle liefert alle Stellen mit Ort.
-    # Kennung = mandant/wdN/seite aus https://datev.wd3.myworkdayjobs.com/de-DE/Datev_Careers
-    ats_typ: workday
-    ats_kennung: datev/wd3/Datev_Careers
+    # Die Stellen liegen in Workday (ats_typ: workday, ats_kennung: datev/wd3/Datev_Careers; liefert Orte).
+    # Workday sperrt aber die GitHub-Server (429) -> dafür die Bereichsseiten auf karriere.datev.de.
+    # Diese Seiten nennen keinen Ort; DATEV sitzt in Nürnberg (standort_hinweis).
+    karriereseite_url:
+      - https://karriere.datev.de/geschaeftsbereiche/it
+      - https://karriere.datev.de/geschaeftsbereiche/kundenservice-und-produktanforderungen
+      - https://karriere.datev.de/geschaeftsbereiche/gewerblich-und-technisch
+      - https://karriere.datev.de/geschaeftsbereiche/betriebswirtschaft
+      - https://karriere.datev.de/geschaeftsbereiche/vertrieb-und-consulting
+    css_selektor: 'a[href*="_ID"]'
+    browser: nein
     standort_hinweis: Nürnberg
 
   - name: TenneT

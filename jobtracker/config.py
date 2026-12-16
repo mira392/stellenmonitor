@@ -1,4 +1,4 @@
-﻿"""Pfade und Laden der Konfigurationsdateien."""
+"""Pfade und Laden der Konfigurationsdateien."""
 from __future__ import annotations
 
 from pathlib import Path
