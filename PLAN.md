@@ -11,6 +11,7 @@
 
 ## Stand (16.12.2026)
 Schritte 1-8 umgesetzt; Repository und Seite online (mira392/stellenmonitor), Aktionsversionen auf Node 24 angehoben.
+Zeitplan (schedule) ist PAUSIERT bis zur Freigabe durch den Nutzer; nur manuelle Läufe.
 Offen: erster automatischer Lauf nach Zeitplan (Guard Sommer-/Winterzeit) noch nicht beobachtet; weitere Firmen ergänzen.
 
 ## Entscheidungen

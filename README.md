@@ -1,6 +1,6 @@
 # Stellenmonitor
 
-Durchsucht zweimal täglich (07:00 und 14:00 Uhr Berliner Zeit) die Karriereseiten der Firmen in `firmen.yml`
+Durchsucht zweimal täglich (07:00 und 14:00 Uhr Berliner Zeit; Zeitplan aktuell pausiert) die Karriereseiten der Firmen in `firmen.yml`
 und zeigt die Stellen als Website (GitHub Pages). Läuft kostenlos über GitHub Actions, ohne eigenen Server.
 
 ## Was du pflegst
@@ -36,8 +36,10 @@ Findet eine Firma plötzlich 0 Stellen, werden keine Stellen geschlossen (Warnun
 
 - Repository: <https://github.com/mira392/stellenmonitor> (öffentlich)
 - Website: <https://mira392.github.io/stellenmonitor/>
-- Der Workflow „Stellen aktualisieren“ (`.github/workflows/update.yml`) läuft täglich um **07:00 und 14:00 Uhr Berliner Zeit**.
-  Er ist dafür zweimal pro Zeitpunkt in UTC eingetragen; ein Guard lässt nur den passenden Lauf durch (Sommer-/Winterzeit,
+- Der Workflow „Stellen aktualisieren“ (`.github/workflows/update.yml`) ist für **07:00 und 14:00 Uhr Berliner Zeit** vorgesehen.
+  **Der Zeitplan ist derzeit pausiert** (auskommentiert, bis zur Freigabe); es laufen nur manuelle Starts.
+  Zum Aktivieren in der Datei den Block `schedule:` einkommentieren, committen und pushen.
+  Vorgesehen ist: zweimal pro Zeitpunkt in UTC eingetragen, ein Guard lässt nur den passenden Lauf durch (Sommer-/Winterzeit,
   keine Doppelläufe). GitHub startet geplante Läufe teils einige Minuten später.
 - Jeder Lauf schreibt die Daten (`data/`, `site/data/`) als Commit „Daten aktualisiert“ ins Repository und veröffentlicht die Seite.
 - Manuell starten: **Actions → „Stellen aktualisieren“ → Run workflow** (läuft immer, auch außerhalb der Zeiten).

@@ -1,11 +1,14 @@
 name: Stellen aktualisieren
 
 on:
-  schedule:
-    # 07:00 und 14:00 Uhr Berliner Zeit. Je zwei UTC-Zeiten (Sommer-/Winterzeit);
-    # der Guard (python -m jobtracker guard) lässt nur den passenden Lauf durch.
-    - cron: "0 5,6 * * *"
-    - cron: "0 12,13 * * *"
+  # ZEITPLAN PAUSIERT bis zur Freigabe. Zum Aktivieren die vier Zeilen unten einkommentieren
+  # (das "#" vor "schedule:", den Cron-Zeilen entfernen) und committen/pushen.
+  # 07:00 und 14:00 Uhr Berliner Zeit. Je zwei UTC-Zeiten (Sommer-/Winterzeit);
+  # der Guard (python -m jobtracker guard) lässt nur den passenden Lauf durch.
+  #
+  # schedule:
+  #   - cron: "0 5,6 * * *"
+  #   - cron: "0 12,13 * * *"
   workflow_dispatch:   # manuell starten (läuft immer)
 
 permissions:
