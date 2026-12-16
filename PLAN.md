@@ -9,6 +9,10 @@
 7. GitHub Actions: zweimal täglich (07:00/14:00 Berlin), Commit der Daten, Pages-Deployment
 8. Tests, Probelauf, README
 
+## Stand (16.12.2026)
+Schritte 1-8 umgesetzt; Repository und Seite online (mira392/stellenmonitor), Aktionsversionen auf Node 24 angehoben.
+Offen: erster automatischer Lauf nach Zeitplan (Guard Sommer-/Winterzeit) noch nicht beobachtet; weitere Firmen ergänzen.
+
 ## Entscheidungen
 - Passung nur anhand des Titels (Titel, Ort, Link werden erfasst).
 - Scoring wird bei jedem Lauf für alle Stellen neu berechnet, Config-Änderungen wirken sofort.

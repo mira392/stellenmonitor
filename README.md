@@ -20,7 +20,10 @@ Pro Firma genügt **eine** der Quellen. Die Reihenfolge beim Abruf: Feed, ATS, H
 
 - `name`, `aktiv` (ja/nein), `standort_hinweis` (Ersatz, wenn die Seite keinen Ort nennt), `notiz`
 - `feed_url`: JSON-, RSS- oder XML-Feed (wird bevorzugt)
-- `ats_typ` + `ats_kennung`: greenhouse, lever, personio, smartrecruiters oder recruitee. Die Kennung ist der Firmenteil der URL, z. B. `firma` bei `firma.jobs.personio.de`
+- `ats_typ` + `ats_kennung`: Bewerbersystem mit öffentlicher Schnittstelle. Die Kennung ist der Firmenteil der URL, z. B. `firma` bei `firma.jobs.personio.de`
+  - `greenhouse`, `lever`, `personio`, `smartrecruiters`, `recruitee`
+  - `workday`: Kennung `mandant/wdN/seite`, z. B. `datev/wd3/Datev_Careers`. Achtung: Workday sperrt teils die GitHub-Server (Fehler 429); dann liefert der Zeitplan nichts
+  - `successfactors-sitemap`: Kennung = Host der Karriereseite, z. B. `jobs.man.eu`. Liest die `sitemap.xml`; Titel kommen aus dem URL-Pfad (Bindestriche werden zu Leerzeichen)
 - `karriereseite_url`: normale Seite, oder eine Liste von Seiten (z. B. mehrere Suchen). Ohne Selektoren werden zuerst JSON-LD (`JobPosting`) und dann eine grobe Link-Heuristik genutzt
 - `css_selektor`, `css_titel`, `css_ort`: genauere Erkennung (empfohlen). Der Selektor wählt jede Stelle als Container, darin liegen Link, Titel und Ort
 - `weiter_selektor`, `max_seiten`: Blättern. Selektor des „Weiter“-Links und die Höchstzahl an Seiten pro URL (Standard 1, höchstens 50)
@@ -29,16 +32,35 @@ Pro Firma genügt **eine** der Quellen. Die Reihenfolge beim Abruf: Feed, ATS, H
 Die Seite zeigt unter „Lauf-Übersicht“, welche Firma funktioniert und welche Fehler hatte.
 Findet eine Firma plötzlich 0 Stellen, werden keine Stellen geschlossen (Warnung statt Datenverlust).
 
-## Einrichtung (einmalig)
+## So läuft es auf GitHub
 
-1. Auf GitHub ein neues Repository anlegen und diesen Ordner hochladen. Git ist auf diesem PC noch nicht installiert,
-   alternativ geht der Upload im Browser („Add file → Upload files“, Ordnerstruktur beibehalten, auch `.github`).
-2. Im Repository: **Settings → Pages → Source: GitHub Actions**.
-3. **Actions → „Stellen aktualisieren“ → Run workflow** für den ersten Lauf. Danach läuft es automatisch.
-4. Die Seite liegt unter `https://<dein-name>.github.io/<repo>/`. Sie ist öffentlich erreichbar (Stellenlisten, dein Suchfokus).
-   Dein Bewerbungsstatus bleibt nur im Browser.
+- Repository: <https://github.com/mira392/stellenmonitor> (öffentlich)
+- Website: <https://mira392.github.io/stellenmonitor/>
+- Der Workflow „Stellen aktualisieren“ (`.github/workflows/update.yml`) läuft täglich um **07:00 und 14:00 Uhr Berliner Zeit**.
+  Er ist dafür zweimal pro Zeitpunkt in UTC eingetragen; ein Guard lässt nur den passenden Lauf durch (Sommer-/Winterzeit,
+  keine Doppelläufe). GitHub startet geplante Läufe teils einige Minuten später.
+- Jeder Lauf schreibt die Daten (`data/`, `site/data/`) als Commit „Daten aktualisiert“ ins Repository und veröffentlicht die Seite.
+- Manuell starten: **Actions → „Stellen aktualisieren“ → Run workflow** (läuft immer, auch außerhalb der Zeiten).
+- Die Seite ist öffentlich (Stellenlisten, Orts- und Stichwortkonfiguration). Dein Bewerbungsstatus bleibt nur in deinem Browser.
 
-Hinweis: Der erste Lauf je Firma gilt als Basis, diese Stellen sind nicht „neu“. Neu ist, was danach auftaucht (3 Tage lang markiert).
+Der erste Lauf je Firma gilt als Basis, diese Stellen sind nicht „neu“. Neu ist, was danach auftaucht (3 Tage lang markiert).
+
+## Änderungen vornehmen (Firmen, Stichwörter, Orte)
+
+Das Repository ist auf diesem PC unter `C:\Users\User\AndroidStudioProjects\Bewerbungen` eingerichtet (Git, angemeldet als `mira392`).
+
+```powershell
+git pull                                   # ZUERST: neuesten Stand holen (der Zeitplan ändert die Daten)
+# ... firmen.yml / config\*.yml bearbeiten ...
+python -m jobtracker run --only "Firma" --no-browser   # optional: lokal testen
+python -m pytest                           # optional: Tests
+git add -A
+git commit -m "Firma XY ergänzt"
+git push                                   # danach Actions-Lauf starten oder auf den nächsten Zeitplan warten
+```
+
+Entstehen beim `git pull` Konflikte nur in `data/` oder `site/data/`, sind das generierte Dateien: mit
+`git pull --rebase -X theirs` gewinnt die eigene Version. Ändere nach Möglichkeit keine Datendateien von Hand.
 
 ## Lokal ausprobieren
 
@@ -56,4 +78,5 @@ python -m http.server -d site 8000        # Seite unter http://localhost:8000
 
 robots.txt wird beachtet (nicht lesbar oder Serverfehler: kein Abruf), 2–4 s Pause pro Host, eindeutiger User-Agent,
 Feeds und ATS-Schnittstellen vor HTML, keine personenbezogenen Daten, nur Titel, Ort und Link werden gespeichert.
-Mehrseitige Stellenlisten (Paginierung / „Mehr laden“) werden nicht durchblättert.
+Blättern funktioniert nur bei Seiten mit „Weiter“-Link (`weiter_selektor`); Seiten, die nur per Button/JavaScript blättern, werden nicht durchblättert.
+Seiten, die Bots sperren (Fehler 403/429), werden nicht umgangen.
