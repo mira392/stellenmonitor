@@ -2,38 +2,38 @@
  "DATEV": {
   "count": 31,
   "error": "",
-  "last_run": "2026-12-16T22:18:13+00:00",
-  "last_success": "2026-12-16T22:18:13+00:00",
+  "last_run": "2026-12-16T22:24:42+00:00",
+  "last_success": "2026-12-16T22:24:42+00:00",
   "method": "html",
   "warning": ""
  },
  "Imbus AG": {
   "count": 12,
   "error": "",
-  "last_run": "2026-12-16T22:17:56+00:00",
-  "last_success": "2026-12-16T22:17:56+00:00",
+  "last_run": "2026-12-16T22:24:26+00:00",
+  "last_success": "2026-12-16T22:24:26+00:00",
   "method": "browser",
   "warning": ""
  },
  "MAN Truck & Bus": {
   "count": 371,
   "error": "",
-  "last_run": "2026-12-16T22:19:25+00:00",
-  "last_success": "2026-12-16T22:19:25+00:00",
+  "last_run": "2026-12-16T22:25:51+00:00",
+  "last_success": "2026-12-16T22:25:51+00:00",
   "method": "ats:successfactors-sitemap",
   "warning": ""
  },
  "TenneT": {
   "count": 102,
   "error": "",
-  "last_run": "2026-12-16T22:19:24+00:00",
-  "last_success": "2026-12-16T22:19:24+00:00",
+  "last_run": "2026-12-16T22:25:49+00:00",
+  "last_success": "2026-12-16T22:25:49+00:00",
   "method": "html",
   "warning": ""
  },
  "_meta": {
   "failed": 0,
-  "last_run": "2026-12-16T22:19:26+00:00",
+  "last_run": "2026-12-16T22:25:51+00:00",
   "ok": 4,
   "unresolved_locations": {
    "Arnsberg": 1,
