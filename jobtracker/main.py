@@ -1,0 +1,184 @@
+"""Kommandozeile: `python -m jobtracker run | rescore | guard`."""
+from __future__ import annotations
+
+import argparse
+import os
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+from .browser import Browser
+from .companies import load_companies
+from .config import COMPANIES_FILE, DATA_DIR, SITE_DIR, load_yaml
+from .fetch import fetch_company
+from .geo import Locator
+from .http import Client
+from .scoring import Scorer
+from .store import job_id, load_json, merge_company, open_count, save_json, today_str
+
+JOBS = DATA_DIR / "jobs.json"
+STATUS = DATA_DIR / "status.json"
+SCHEDULE_HOURS = {7, 8, 14, 15}   # Berliner Ortszeit (+1 h Cron-VerzÃ¶gerung)
+MIN_GAP_HOURS = 5
+
+
+def now_utc() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def gha_output(key: str, value: str) -> None:
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(f"{key}={value}\n")
+
+
+def cmd_guard(force: bool) -> int:
+    """Entscheidet, ob ein geplanter Lauf wirklich stattfinden soll (Sommer-/Winterzeit, Duplikate)."""
+    local = now_utc().astimezone(ZoneInfo("Europe/Berlin"))
+    status = load_json(STATUS, {})
+    last = status.get("_meta", {}).get("last_run")
+    recent = bool(last) and now_utc() - datetime.fromisoformat(last) < timedelta(hours=MIN_GAP_HOURS)
+    run = force or (local.hour in SCHEDULE_HOURS and not recent)
+    print(f"Berlin {local:%H:%M}, letzter Lauf {last}, -> {'LAUF' if run else 'ÃœBERSPRUNGEN'}")
+    gha_output("run", "true" if run else "false")
+    return 0
+
+
+def enrich(job: dict, scorer: Scorer, locator: Locator, hint: str) -> dict | None:
+    """Berechnet Passung und Ortsstufe; None, wenn der Titel ausgeschlossen ist."""
+    if scorer.is_excluded(job["title"]):
+        return None
+    points, fit, hits = scorer.score(job["title"])
+    loc = locator.analyze(job["location"], job["title"], hint)
+    return {
+        **job,
+        "score": points, "fit": fit, "hits": hits,
+        "loc_tier": loc.tier, "remote": loc.remote, "loc_known": loc.known,
+        "distance_km": loc.distance_km,
+    }
+
+
+_DACH = re.compile(r"germany|deutschland|austria|österreich|oesterreich|switzerland|schweiz|suisse", re.I)
+_MULTI = re.compile(r"mehrere standorte|multiple locations|various locations", re.I)
+
+
+def relevant_unresolved(text: str) -> bool:
+    """Nur Orte melden, die in D/A/CH liegen könnten (oder ohne Länderangabe sind)."""
+    if not text or _MULTI.search(text):
+        return False
+    return bool(_DACH.search(text)) or "," not in text
+
+
+def write_outputs(store: dict, status: dict, scorer: Scorer, locator: Locator, hints: dict[str, str]) -> None:
+    jobs = []
+    unresolved: dict[str, int] = {}
+    for jid, j in store.items():
+        e = enrich({"id": jid, **j}, scorer, locator, hints.get(j["company"], ""))
+        if e:
+            jobs.append(e)
+            if j["status"] == "offen" and e["loc_known"] and not e["remote"] and e["distance_km"] is None:
+                text = j["location"].strip() or hints.get(j["company"], "")
+                if relevant_unresolved(text) and not locator.is_ignored(text):
+                    unresolved[text] = unresolved.get(text, 0) + 1
+    # Orte, die nicht in config/locations.yml stehen (dort ergänzen, damit der Umkreis stimmt)
+    meta = dict(status.get("_meta", {}))
+    meta["unresolved_locations"] = dict(sorted(unresolved.items(), key=lambda kv: -kv[1])[:40])
+    status = {**status, "_meta": meta}
+    jobs.sort(key=lambda j: (j["first_seen"], j["id"]), reverse=True)
+    out = {"generated_at": now_utc().isoformat(timespec="seconds"),
+           "radius_km": round(locator.radius), "jobs": jobs}
+    save_json(JOBS, store)
+    (SITE_DIR / "data").mkdir(parents=True, exist_ok=True)
+    save_json(SITE_DIR / "data" / "jobs.json", out)
+    save_json(STATUS, status)
+    save_json(SITE_DIR / "data" / "status.json", status)
+
+
+def cmd_run(only: str | None, no_browser: bool) -> int:
+    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
+    locator = Locator(load_yaml("locations.yml"))
+    companies, warnings = load_companies(COMPANIES_FILE)
+    for w in warnings:
+        print("WARNUNG:", w)
+    hints = {c.name: c.standort_hinweis for c in companies}
+    if only:
+        companies = [c for c in companies if c.name.lower() == only.lower()]
+    store = load_json(JOBS, {})
+    status = load_json(STATUS, {})
+    today = today_str()
+
+    client = Client()
+    ok = failed = 0
+    with Browser(enabled=not no_browser) as browser:
+        for c in companies:
+            print(f"-> {c.name}", flush=True)
+            res = fetch_company(c, client, browser)
+            entry = status.get(c.name, {})
+            entry.update(last_run=now_utc().isoformat(timespec="seconds"), method=res.method,
+                         error="; ".join(res.errors)[:500], warning="")
+            if not res.ok:
+                failed += 1
+                entry["error"] = entry["error"] or "Kein Abrufweg verfÃ¼gbar"
+                print("   FEHLER:", entry["error"])
+            else:
+                found = []
+                for r in res.jobs:
+                    if scorer.is_excluded(r.title):
+                        continue
+                    found.append({"id": job_id(c.name, r.url), "title": r.title,
+                                  "location": r.location, "url": r.url})
+                previously_open = open_count(store, c.name)
+                if not found and previously_open:
+                    entry["warning"] = (f"0 Stellen gefunden, vorher {previously_open} offen - "
+                                        "nichts geschlossen (Seite geÃ¤ndert?)")
+                    print("   WARNUNG:", entry["warning"])
+                else:
+                    baseline = "last_success" not in entry
+                    stats = merge_company(store, c.name, found, today, baseline)
+                    print(f"   {len(found)} Stellen ({res.method}), neu {stats['new']}, geschlossen {stats['closed']}")
+                entry["last_success"] = now_utc().isoformat(timespec="seconds")
+                entry["count"] = len(found)
+                ok += 1
+            status[c.name] = entry
+            # Zwischenstand sichern, falls der Lauf spÃ¤ter abbricht
+            write_outputs(store, {**status, "_meta": status.get("_meta", {})}, scorer, locator, hints)
+
+    status["_meta"] = {"last_run": now_utc().isoformat(timespec="seconds"), "ok": ok, "failed": failed}
+    write_outputs(store, status, scorer, locator, hints)
+    print(f"Fertig: {ok} Firmen ok, {failed} mit Fehler, {len(store)} Stellen im Bestand.")
+    return 0
+
+
+def cmd_rescore() -> int:
+    """Berechnet Passung/Ortsstufe neu (z. B. nach Ã„nderung der Konfiguration), ohne Abruf."""
+    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
+    locator = Locator(load_yaml("locations.yml"))
+    companies, _ = load_companies(COMPANIES_FILE)
+    write_outputs(load_json(JOBS, {}), load_json(STATUS, {}), scorer, locator,
+                  {c.name: c.standort_hinweis for c in companies})
+    print("Neu berechnet.")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="jobtracker")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run", help="Karriereseiten abrufen und Website-Daten schreiben")
+    r.add_argument("--only", help="nur diese Firma (Name wie in firmen.yml)")
+    r.add_argument("--no-browser", action="store_true", help="Playwright nicht verwenden")
+    g = sub.add_parser("guard", help="PrÃ¼ft, ob ein geplanter Lauf stattfinden soll")
+    g.add_argument("--force", action="store_true")
+    sub.add_parser("rescore", help="Passung neu berechnen, ohne Abruf")
+    a = ap.parse_args(argv)
+    if a.cmd == "guard":
+        return cmd_guard(a.force)
+    if a.cmd == "rescore":
+        return cmd_rescore()
+    return cmd_run(a.only, a.no_browser)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+

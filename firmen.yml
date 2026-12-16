@@ -1,0 +1,77 @@
+# Firmenliste. Bearbeitbar mit jedem Texteditor (Windows-Editor, Android Studio, VS Code).
+# Pro Firma ein Block, der mit "- name:" beginnt. Die Einrückung (Leerzeichen, keine Tabs) muss stimmen.
+# Zeilen mit # sind Kommentare. Texte mit Doppelpunkt oder Sonderzeichen in "Anführungszeichen" setzen.
+#
+# Pro Firma genügt EINE Quelle. Abrufreihenfolge: feed_url -> ats_typ -> karriereseite_url -> Browser.
+#
+#   name               Firmenname (Pflicht)
+#   aktiv              ja / nein (Standard: ja)
+#   karriereseite_url  Seite mit der Stellenübersicht. Mehrere Seiten (z. B. Suchen) als Liste:
+#                      karriereseite_url:
+#                        - https://firma.de/jobs?q=test
+#                        - https://firma.de/jobs?q=qa
+#   feed_url           JSON-, RSS- oder XML-Feed der Stellen (wird bevorzugt)
+#   ats_typ            greenhouse | lever | personio | smartrecruiters | recruitee
+#   ats_kennung        Firmenteil der ATS-Adresse, z. B. "firma" bei firma.jobs.personio.de
+#   css_selektor       Optional: CSS-Selektor, der jede Stelle als Container wählt
+#   css_titel          Optional: Selektor für den Titel innerhalb des Containers
+#   css_ort            Optional: Selektor für den Ort innerhalb des Containers
+#   weiter_selektor    Optional: CSS-Selektor des Links zur nächsten Ergebnisseite (Blättern)
+#   max_seiten         Optional: höchstens so viele Seiten pro URL (Standard 1, max. 50)
+#   browser            auto (nur wenn nötig) | ja (immer Headless-Browser) | nein
+#   standort_hinweis   Ersatzort, wenn die Seite keinen Ort nennt, z. B. "Bamberg"
+#   notiz              Freitext
+
+firmen:
+  - name: Siemens
+    aktiv: nein
+    karriereseite_url:
+      # Siemens-Portal ist weltweit (6 Treffer pro Seite, Länderfilter per URL nicht möglich).
+      # Daher Stichwort-Suchen; Stellen außerhalb der Wunschregion bekommen keine Ortshervorhebung.
+      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Test?listFilterMode=1
+      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Product%20Owner?listFilterMode=1
+      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Systems%20Engineer?listFilterMode=1
+    css_selektor: article.article--result
+    css_titel: h3
+    css_ort: .list-item-location
+    weiter_selektor: 'a:-soup-contains("Weiter")'
+    max_seiten: 10
+    browser: nein
+    standort_hinweis: Bamberg
+    notiz: Nur die ersten 60 Treffer je Suchbegriff (10 Seiten); bei Bedarf max_seiten erhöhen.
+
+  - name: Imbus AG
+    aktiv: ja
+    # Stellen liegen im Bewerbersystem d.vinci und werden per JavaScript geladen -> Browser nötig.
+    karriereseite_url: https://imbus.dvinci-hr.com/de/jobs
+    css_selektor: ul.dvinci-job-list > li
+    css_titel: h3.dvinci-job-position
+    css_ort: .dvinci-list-locations .dvinci-list-values
+    browser: ja
+  - name: DATEV
+    aktiv: ja
+    # Stellen liegen in Workday; die offizielle JSON-Schnittstelle liefert alle Stellen mit Ort.
+    # Kennung = mandant/wdN/seite aus https://datev.wd3.myworkdayjobs.com/de-DE/Datev_Careers
+    ats_typ: workday
+    ats_kennung: datev/wd3/Datev_Careers
+    standort_hinweis: Nürnberg
+
+  - name: TenneT
+    aktiv: ja
+    # Portal (Avature) mit 6 Stellen pro Seite, ca. 130 Stellen -> 22 Seiten.
+    # Hinweis: www.tennet.eu sperrt Bots (403); das Karriereportal careers.tennet.eu erlaubt den Abruf.
+    karriereseite_url: https://careers.tennet.eu/de_DE/careers/SearchJobs
+    css_selektor: article.article--result
+    css_titel: h3
+    css_ort: .list--location
+    weiter_selektor: 'a[href*="jobOffset"]:-soup-contains("Weiter")'
+    max_seiten: 25
+    browser: nein
+
+  - name: MAN Truck & Bus
+    aktiv: ja
+    # SuccessFactors: die Suchseite zeigt keinen Ort und blättert nur per Button.
+    # Daher die sitemap.xml (alle Stellen, Stadt+PLZ im Pfad). Titel kommen aus dem Pfad:
+    # Bindestriche werden zu Leerzeichen (leicht verändert, z. B. "Kfz Mechatroniker").
+    ats_typ: successfactors-sitemap
+    ats_kennung: jobs.man.eu

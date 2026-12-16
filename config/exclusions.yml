@@ -1,0 +1,19 @@
+# Stellen, deren TITEL auf eines dieser Muster passt, werden nicht aufgenommen.
+# Reguläre Ausdrücke, Groß-/Kleinschreibung egal.
+title_patterns:
+  - 'werkstudent'
+  - 'working student'
+  - 'student(in)?\s+(job|assistent)'
+  - 'praktik(um|ant)'
+  - '\bintern(ship)?\b'
+  - 'abschlussarbeit'
+  - 'bachelor(arbeit|thesis)'
+  - 'master(arbeit|thesis)'
+  - '\bthesis\b'
+  - 'ausbildung'
+  - 'auszubildende'
+  - '\bazubi\b'
+  - 'lehrling'
+  - 'schüler(in)?praktik'
+  - 'duales? studium'
+  - 'dual(er)? student'

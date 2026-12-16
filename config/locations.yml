@@ -1,0 +1,199 @@
+# Ortslogik. Koordinaten sind gerundet; Entfernung per Luftlinie.
+center:
+  name: Bamberg
+  lat: 49.8917
+  lon: 10.8869
+radius_km: 150
+
+# Wunschstädte (müssen unter "cities" stehen)
+wish_cities: [Bern, Freiburg, Regensburg, Würzburg, Nürnberg, Hamburg, München]
+
+# Begriffe im Ort, die Remote bedeuten
+remote_terms: ["remote", "home office", "homeoffice", "home-office", "mobil arbeiten", "deutschlandweit", "bundesweit"]
+
+# Orte, die nicht in der Liste "ohne Koordinaten" auftauchen sollen (Teiltext genügt, Ausland u. ä.)
+ignore_locations: [Arnheim, Arnhem, Amsterdam, Gouda, Weert, Hoogeveen, Dubai, Villach, Innsbruck, Wörgl, Ansfelden, Leopoldsdorf]
+
+# Alternative Schreibweisen -> Stadtname
+aliases:
+  PaderbornMönkeloh: Paderborn
+  St. Pölten: Sankt Pölten
+  Munich: München
+  Nuremberg: Nürnberg
+  Cologne: Köln
+  Zurich: Zürich
+  Geneva: Genf
+  Vienna: Wien
+  Berne: Bern
+  Brunswick: Braunschweig
+  Hanover: Hannover
+  Lucerne: Luzern
+  Basle: Basel
+  Frankfurt am Main: Frankfurt
+  Halle (Saale): Halle
+  Freiburg im Breisgau: Freiburg
+
+cities:
+  # Franken / Bayern
+  Bamberg: [49.8917, 10.8869]
+  Nürnberg: [49.4521, 11.0767]
+  Fürth: [49.4771, 10.9887]
+  Erlangen: [49.5897, 11.0078]
+  Würzburg: [49.7913, 9.9534]
+  Regensburg: [49.0134, 12.1016]
+  Schweinfurt: [50.0492, 10.2194]
+  Bayreuth: [49.9427, 11.5761]
+  Coburg: [50.2612, 10.9627]
+  Hof: [50.3167, 11.9167]
+  Ansbach: [49.3006, 10.5717]
+  Schwabach: [49.3294, 11.0211]
+  Herzogenaurach: [49.5667, 10.8833]
+  Forchheim: [49.7167, 11.0667]
+  Aschaffenburg: [49.9763, 9.1493]
+  Augsburg: [48.3705, 10.8978]
+  München: [48.1351, 11.5820]
+  Ingolstadt: [48.7665, 11.4258]
+  Landshut: [48.5372, 12.1522]
+  Passau: [48.5667, 13.4319]
+  Deggendorf: [48.8408, 12.9606]
+  Straubing: [48.8814, 12.5736]
+  Amberg: [49.4442, 11.8625]
+  Weiden: [49.6761, 12.1561]
+  Neumarkt: [49.2808, 11.4608]
+  # Kleinere Orte um Bamberg/Nürnberg (bei Bedarf ergänzen; fehlende Orte listet die Lauf-Übersicht)
+  Möhrendorf: [49.6208, 11.0292]
+  Eckental: [49.5667, 11.2167]
+  Baiersdorf: [49.6583, 11.0333]
+  Uttenreuth: [49.6000, 11.0667]
+  Heroldsberg: [49.5333, 11.1000]
+  Hirschaid: [49.8175, 10.9858]
+  Strullendorf: [49.8381, 10.9575]
+  Hallstadt: [49.9183, 10.8719]
+  Höchstadt: [49.7006, 10.8133]
+  Lichtenfels: [50.1456, 11.0597]
+  Bad Staffelstein: [50.1000, 11.0000]
+  Kronach: [50.2406, 11.3278]
+  Kulmbach: [50.1000, 11.4500]
+  Haßfurt: [50.0333, 10.5167]
+  Neustadt a.d. Aisch: [49.5775, 10.6158]
+  Zirndorf: [49.4433, 10.9525]
+  Stein: [49.4167, 11.0000]
+  Lauf: [49.5117, 11.2778]
+  Feucht: [49.3792, 11.2086]
+  Wendelstein: [49.3667, 11.1500]
+  Altdorf: [49.3833, 11.3500]
+  Roth: [49.2475, 11.0903]
+  Hofheim: [50.0881, 8.4491]   # Hofheim am Taunus (imbus-Standort)
+  # Weitere Orte aus bisherigen Treffern
+  Rosenheim: [47.8561, 12.1289]
+  Kempten: [47.7267, 10.3139]
+  Duisburg: [51.4344, 6.7623]
+  Flensburg: [54.7937, 9.4470]
+  Bautzen: [51.1803, 14.4244]
+  Rheine: [52.2781, 7.4408]
+  Euskirchen: [50.6619, 6.7872]
+  Frechen: [50.9100, 6.8100]
+  Saarlouis: [49.3139, 6.7519]
+  Limburg: [50.3864, 8.0617]
+  Karlsfeld: [48.2200, 11.4733]
+  Wildau: [52.3139, 13.6347]
+  Laatzen: [52.3103, 9.8036]
+  Lehrte: [52.3750, 9.9750]
+  Cham: [49.2200, 12.6600]
+  Ampfing: [48.2594, 12.3989]
+  Bitburg: [49.9742, 6.5256]
+  Kirn: [49.7900, 7.4600]
+  Altenkirchen: [50.6847, 7.6417]
+  Dillenburg: [50.7311, 8.2822]
+  Gärtringen: [48.6417, 8.8997]
+  Hirschberg: [49.5000, 8.6500]
+  Neckarelz: [49.3600, 9.1100]
+  Steißlingen: [47.8000, 8.9833]
+  Umkirch: [48.0167, 7.7667]
+  Weil: [47.5933, 7.6067]
+  Donauwörth: [48.7167, 10.7833]
+  Hanau: [50.1264, 8.9283]
+  Bad Hersfeld: [50.8700, 9.7000]
+  Bad Kissingen: [50.2000, 10.0800]
+  Bad Neustadt: [50.3200, 10.2200]
+  Sankt Pölten: [48.2000, 15.6300]
+  # Baden-Württemberg
+  Ulm: [48.3984, 9.9916]
+  Stuttgart: [48.7758, 9.1829]
+  Heilbronn: [49.1427, 9.2109]
+  Neckarsulm: [49.1892, 9.2250]
+  Mannheim: [49.4875, 8.4660]
+  Heidelberg: [49.3988, 8.6724]
+  Karlsruhe: [49.0069, 8.4037]
+  Freiburg: [47.9990, 7.8421]
+  Ludwigsburg: [48.8975, 9.1920]
+  Böblingen: [48.6833, 9.0128]
+  Sindelfingen: [48.7133, 9.0033]
+  Friedrichshafen: [47.6540, 9.4797]
+  Konstanz: [47.6779, 9.1732]
+  Reutlingen: [48.4914, 9.2043]
+  Tübingen: [48.5216, 9.0576]
+  # Hessen / Rheinland-Pfalz / Saarland
+  Frankfurt: [50.1109, 8.6821]
+  Darmstadt: [49.8728, 8.6512]
+  Wiesbaden: [50.0782, 8.2398]
+  Mainz: [49.9929, 8.2473]
+  Offenbach: [50.0956, 8.7761]
+  Rüsselsheim: [49.9895, 8.4111]
+  Kassel: [51.3127, 9.4797]
+  Fulda: [50.5558, 9.6808]
+  Koblenz: [50.3569, 7.5890]
+  Trier: [49.7596, 6.6439]
+  Kaiserslautern: [49.4401, 7.7491]
+  Saarbrücken: [49.2402, 6.9969]
+  # Mitteldeutschland
+  Erfurt: [50.9848, 11.0299]
+  Jena: [50.9271, 11.5892]
+  Weimar: [50.9795, 11.3235]
+  Eisenach: [50.9747, 10.3202]
+  Gera: [50.8778, 12.0833]
+  Leipzig: [51.3397, 12.3731]
+  Dresden: [51.0504, 13.7373]
+  Chemnitz: [50.8278, 12.9214]
+  Zwickau: [50.7189, 12.4961]
+  Halle: [51.4828, 11.9697]
+  Magdeburg: [52.1205, 11.6276]
+  # Nord / Ost
+  Berlin: [52.5200, 13.4050]
+  Potsdam: [52.3906, 13.0645]
+  Hamburg: [53.5511, 9.9937]
+  Bremen: [53.0793, 8.8017]
+  Hannover: [52.3759, 9.7320]
+  Braunschweig: [52.2689, 10.5268]
+  Wolfsburg: [52.4227, 10.7865]
+  Göttingen: [51.5413, 9.9158]
+  Kiel: [54.3233, 10.1228]
+  Lübeck: [53.8655, 10.6866]
+  Rostock: [54.0924, 12.0991]
+  # NRW
+  Köln: [50.9375, 6.9603]
+  Düsseldorf: [51.2277, 6.7735]
+  Dortmund: [51.5136, 7.4653]
+  Essen: [51.4556, 7.0116]
+  Bochum: [51.4818, 7.2162]
+  Aachen: [50.7753, 6.0839]
+  Bonn: [50.7374, 7.0982]
+  Münster: [51.9607, 7.6261]
+  Bielefeld: [52.0302, 8.5325]
+  Paderborn: [51.7189, 8.7575]
+  Osnabrück: [52.2799, 8.0472]
+  # Schweiz
+  Bern: [46.9480, 7.4474]
+  Zürich: [47.3769, 8.5417]
+  Basel: [47.5596, 7.5886]
+  Genf: [46.2044, 6.1432]
+  Luzern: [47.0502, 8.3093]
+  Winterthur: [47.5006, 8.7241]
+  St. Gallen: [47.4245, 9.3767]
+  Lausanne: [46.5197, 6.6323]
+  Zug: [47.1724, 8.5170]
+  # Österreich
+  Wien: [48.2082, 16.3738]
+  Linz: [48.3069, 14.2858]
+  Salzburg: [47.8095, 13.0550]
+  Graz: [47.0707, 15.4395]

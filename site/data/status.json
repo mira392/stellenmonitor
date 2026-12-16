@@ -1,0 +1,81 @@
+{
+ "DATEV": {
+  "count": 32,
+  "error": "",
+  "last_run": "2026-12-16T21:12:52+00:00",
+  "last_success": "2026-12-16T21:12:52+00:00",
+  "method": "ats:workday",
+  "warning": ""
+ },
+ "Imbus AG": {
+  "count": 12,
+  "error": "",
+  "last_run": "2026-12-16T21:02:29+00:00",
+  "last_success": "2026-12-16T21:02:29+00:00",
+  "method": "browser",
+  "warning": ""
+ },
+ "MAN Truck & Bus": {
+  "count": 371,
+  "error": "",
+  "last_run": "2026-12-16T21:19:16+00:00",
+  "last_success": "2026-12-16T21:19:16+00:00",
+  "method": "ats:successfactors-sitemap",
+  "warning": ""
+ },
+ "TenneT": {
+  "count": 102,
+  "error": "",
+  "last_run": "2026-12-16T21:14:10+00:00",
+  "last_success": "2026-12-16T21:14:10+00:00",
+  "method": "html",
+  "warning": ""
+ },
+ "_meta": {
+  "failed": 0,
+  "last_run": "2026-12-16T21:19:16+00:00",
+  "ok": 1,
+  "unresolved_locations": {
+   "Arnsberg": 1,
+   "Aurach": 2,
+   "Bad Kreuznach": 7,
+   "Balingen": 1,
+   "Barleben": 2,
+   "Brandenburg": 1,
+   "Dägeling": 1,
+   "Ede": 2,
+   "EislingenFils": 2,
+   "Essingen": 2,
+   "Eugendorf": 1,
+   "Garmisch": 2,
+   "Gerolstein": 2,
+   "Gersthofen": 2,
+   "Gräfelfing": 2,
+   "Hagen": 1,
+   "Kattupalli": 1,
+   "Kirchentellinsfurt": 2,
+   "Kirchheim": 2,
+   "Korntal": 2,
+   "Krefeld": 2,
+   "Landau": 2,
+   "Landsberg": 2,
+   "Neuenstein": 2,
+   "Neufahrn": 1,
+   "Oldenburg": 2,
+   "Quickborn": 2,
+   "Salzgitter": 2,
+   "Sangerhausen": 2,
+   "Schutterwald": 1,
+   "Schwechat": 2,
+   "Schwerin": 2,
+   "Senden": 2,
+   "Siegen": 2,
+   "Sinabelkirchen": 2,
+   "St. Augustin": 2,
+   "St. Johann": 1,
+   "Stralsund": 1,
+   "Vorchdorf": 2,
+   "Wittlich": 1
+  }
+ }
+}

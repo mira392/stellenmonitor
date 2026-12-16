@@ -1,0 +1,93 @@
+# Gewichtete Stichwörter, angewendet auf den Stellentitel (deutsch und englisch).
+#
+# Schreibweise des Schlüssels:
+#   test      Wortanfang:   trifft "Testing", "Testmanager", nicht "Kontest"
+#   *test     irgendwo:     trifft auch "Softwaretester", "Systemtest"
+#   qa!       ganzes Wort:  trifft "QA", aber nicht "QAbc"
+# Jedes Stichwort zählt einmal pro Titel. Plus = passt, Minus = unerwünscht.
+
+plus:
+  # Testing / QA
+  "*test": 4
+  "qa!": 4
+  "qs!": 2
+  "quality assurance": 4
+  "qualitätssicherung": 3
+  "qualitätsmanagement": 1
+  "quality engineer": 3
+  "*validierung": 3
+  "*validation": 3
+  "verifikation": 2
+  "verification": 2
+  "v&v": 3
+  "hil!": 3
+  "sil!": 2
+  "sdet!": 4
+  "homologation": 3
+  "zulassung": 2
+  "abnahme": 1
+  "release": 2
+  "integration": 1
+  "fehleranalyse": 2
+  # Product Owner / Management
+  "product owner": 6
+  "produktverantwortliche": 4
+  "product manager": 3
+  "produktmanage": 3
+  "product management": 3
+  "scrum": 2
+  "agile": 2
+  "requirements": 3
+  "anforderung": 3
+  "business analyst": 2
+  "projektmanage": 1
+  "projektleit": 1
+  # Systems Engineering
+  "systems engineer": 5
+  "system engineer": 5
+  "systemingenieur": 5
+  "systems engineering": 5
+  "systemtechnik": 3
+  "systemarchitekt": 3
+  "mbse!": 3
+  "functional safety": 2
+  "funktionale sicherheit": 2
+  "26262": 2
+  # Umfeld / Branche
+  "fahrzeug": 1
+  "vehicle": 1
+  "automotive": 1
+  "adas!": 2
+  "autosar": 1
+  "software": 1
+  "trainee": 1
+
+minus:
+  "fertigung": -4
+  "produktion": -3
+  "konstruktion": -4
+  "konstrukteur": -4
+  "konstrukteurin": -4
+  "cad!": -2
+  "mechanical design": -4
+  "cnc!": -4
+  "werkzeugbau": -4
+  "monteur": -5
+  "mechatroniker": -3
+  "schweiß": -5
+  "instandhaltung": -3
+  "lager": -3
+  "logistik": -2
+  "vertrieb": -2
+  "sales": -2
+  "einkauf": -2
+  "einkäuf": -2
+  "buchhalt": -4
+  "elektriker": -4
+  "fahrer!": -3
+  "reinigung": -4
+
+# Punktgrenzen für die drei Stufen (Summe der Gewichte)
+thresholds:
+  hoch: 4
+  mittel: 1

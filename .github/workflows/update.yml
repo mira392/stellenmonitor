@@ -1,0 +1,68 @@
+name: Stellen aktualisieren
+
+on:
+  schedule:
+    # 07:00 und 14:00 Uhr Berliner Zeit. Je zwei UTC-Zeiten (Sommer-/Winterzeit);
+    # der Guard (python -m jobtracker guard) lässt nur den passenden Lauf durch.
+    - cron: "0 5,6 * * *"
+    - cron: "0 12,13 * * *"
+  workflow_dispatch:   # manuell starten (läuft immer)
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: stellen-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Guard (Zeitplan, Duplikate)
+        id: guard
+        run: python -m jobtracker guard ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+
+      - name: Browser installieren (Playwright)
+        if: steps.guard.outputs.run == 'true'
+        run: python -m playwright install --with-deps chromium
+
+      - name: Stellen abrufen
+        if: steps.guard.outputs.run == 'true'
+        run: python -m jobtracker run
+
+      - name: Daten ins Repository schreiben
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          git config user.name "jobtracker[bot]"
+          git config user.email "jobtracker@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "Daten aktualisiert [skip ci]"
+          git push
+
+      - uses: actions/configure-pages@v5
+        if: steps.guard.outputs.run == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.guard.outputs.run == 'true'
+        with:
+          path: site
+
+      - id: deploy
+        if: steps.guard.outputs.run == 'true'
+        uses: actions/deploy-pages@v4

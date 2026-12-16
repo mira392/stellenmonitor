@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stellenmonitor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Stellenmonitor</h1>
+  <p id="meta" class="muted">Lade …</p>
+  <p id="stale" class="warn" hidden></p>
+</header>
+
+<section class="filters" aria-label="Filter">
+  <label>Suche <input id="f-q" type="search" placeholder="Titel, Firma, Ort"></label>
+  <label>Unternehmen <select id="f-company"><option value="">alle</option></select></label>
+  <label>Ort
+    <select id="f-loc">
+      <option value="">alle</option>
+      <option value="1">Umkreis Bamberg (≤ 200 km)</option>
+      <option value="12">Umkreis + Wunschstädte</option>
+      <option value="2">nur Wunschstädte</option>
+      <option value="remote">Remote</option>
+      <option value="unknown">Ort unbekannt</option>
+    </select>
+  </label>
+  <label>Passung
+    <select id="f-fit">
+      <option value="">alle</option>
+      <option value="hoch">hoch</option>
+      <option value="hm">hoch + mittel</option>
+      <option value="mittel">mittel</option>
+      <option value="niedrig">niedrig</option>
+    </select>
+  </label>
+  <label>Stelle
+    <select id="f-status">
+      <option value="offen" selected>offen</option>
+      <option value="geschlossen">geschlossen</option>
+      <option value="">alle</option>
+    </select>
+  </label>
+  <label>Meine Bewerbung
+    <select id="f-app">
+      <option value="">alle</option>
+      <option value="none">ohne Status</option>
+      <option value="gemerkt">gemerkt</option>
+      <option value="beworben">beworben</option>
+      <option value="abgelehnt">abgelehnt</option>
+    </select>
+  </label>
+  <label class="check"><input id="f-new" type="checkbox"> nur neue</label>
+  <button id="f-reset" type="button">Zurücksetzen</button>
+</section>
+
+<p id="count" class="muted" aria-live="polite"></p>
+
+<div class="table-wrap">
+<table id="jobs">
+  <thead>
+    <tr>
+      <th data-sort="title">Titel</th>
+      <th data-sort="company">Unternehmen</th>
+      <th data-sort="location">Ort</th>
+      <th data-sort="fit">Passung</th>
+      <th data-sort="first_seen">Erstmals gesehen</th>
+      <th>Meine Bewerbung</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+</div>
+
+<details id="runs">
+  <summary>Lauf-Übersicht pro Unternehmen</summary>
+  <table id="status-table">
+    <thead><tr><th>Unternehmen</th><th>Letzter Erfolg</th><th>Methode</th><th>Stellen</th><th>Hinweis</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p id="unresolved" class="muted" hidden></p>
+</details>
+
+<footer class="muted">Passung = Stichwörter im Titel (config/keywords.yml). Bewerbungsstatus wird nur in diesem Browser gespeichert.</footer>
+<script src="app.js"></script>
+</body>
+</html>

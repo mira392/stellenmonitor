@@ -1,0 +1,137 @@
+"""Bekannte Bewerbersysteme mit öffentlicher Stellen-Schnittstelle."""
+from __future__ import annotations
+
+import re
+from urllib.parse import unquote
+
+from . import extract
+from .http import Client
+from .models import RawJob
+
+TOKEN_RE = re.compile(r"^[A-Za-z0-9_.-]{1,80}$")
+WORKDAY_RE = re.compile(r"^([A-Za-z0-9_-]{1,60})/(wd\d{1,2})/([A-Za-z0-9_-]{1,80})$")
+SUPPORTED = ("greenhouse", "lever", "personio", "smartrecruiters", "recruitee", "workday", "successfactors-sitemap")
+WORKDAY_PAGE = 20      # Workday liefert höchstens 20 pro Anfrage
+WORKDAY_MAX = 3000
+
+
+def _workday(client: Client, token: str) -> list[RawJob]:
+    """token = 'mandant/wdN/seite', z. B. 'datev/wd3/Datev_Careers'."""
+    m = WORKDAY_RE.match(token)
+    if not m:
+        raise ValueError("Workday-Kennung muss 'mandant/wdN/seite' lauten, z. B. datev/wd3/Datev_Careers")
+    tenant, wd, site = m.groups()
+    base = f"https://{tenant}.{wd}.myworkdayjobs.com"
+    out: list[RawJob] = []
+    offset, total = 0, None
+    while True:
+        data = client.post_json(
+            f"{base}/wday/cxs/{tenant}/{site}/jobs",
+            {"appliedFacets": {}, "limit": WORKDAY_PAGE, "offset": offset, "searchText": ""},
+        ).json()
+        if total is None:
+            total = int(data.get("total", 0))   # nur auf der ersten Seite gesetzt
+        postings = data.get("jobPostings", [])
+        for p in postings:
+            if p.get("title") and p.get("externalPath"):
+                out.append(RawJob(extract._clean(p["title"]), extract._clean(p.get("locationsText")),
+                                  f"{base}/de-DE/{site}{p['externalPath']}"))
+        offset += WORKDAY_PAGE
+        if not postings or offset >= total or offset >= WORKDAY_MAX:
+            return out
+
+
+_PLZ_END = re.compile(r"^(.*)-(\d{4,5})$")
+_CITY_PREFIX = {"Bad", "St_", "Sankt", "Neu", "Alt", "Groß", "Klein", "Ober", "Unter"}
+
+
+def parse_sf_slug(slug: str) -> tuple[str, str]:
+    """SuccessFactors-Sitemap-Pfad 'Stadt-Titel-mit-Bindestrichen-PLZ' -> (Titel, Ort).
+
+    Lossy: Leerzeichen und Bindestriche im Titel sind im Pfad nicht unterscheidbar,
+    daher werden alle Bindestriche zu Leerzeichen. Ort nur, wenn eine PLZ am Ende steht.
+    """
+    slug = unquote(slug)
+    m = _PLZ_END.match(slug)
+    if m and not (len(m.group(2)) == 4 and 2020 <= int(m.group(2)) <= 2040):  # 4 Ziffern: PLZ (AT/CH) oder Jahr
+        rest, _plz = m.groups()
+        parts = rest.split("-")
+        n = 2 if parts[0] in _CITY_PREFIX and len(parts) > 2 else 1   # "Bad-Hersfeld", "St_-Pölten"
+        city, title = " ".join(parts[:n]).replace("_", "."), "-".join(parts[n:])
+        if title:
+            return extract._clean(title.replace("-", " ").replace("_", " ")), city.replace("..", ".")
+    title = slug.replace("-", " ").replace("_", " ")
+    loc = re.search(r"(?:am Standort|based in|in)\s+([A-ZÄÖÜ][\wäöüß]+)", title)
+    return extract._clean(title), loc.group(1) if loc else ""
+
+
+def _sf_sitemap(client: Client, host: str) -> list[RawJob]:
+    """Stellen aus der sitemap.xml einer SuccessFactors-Karriereseite (host = 'jobs.firma.de')."""
+    root = extract.ET.fromstring(client.get(f"https://{host}/sitemap.xml", check_robots=False).content)
+    seen: set[str] = set()
+    out: list[RawJob] = []
+    for el in root.iter():
+        if not (isinstance(el.tag, str) and el.tag.endswith("loc") and el.text):
+            continue
+        url = el.text.strip()
+        m = re.match(rf"^https://{re.escape(host)}/job/([^/]+)/([^/]+)/?$", url)
+        if not m or m.group(2) in seen:
+            continue
+        seen.add(m.group(2))
+        title, loc = parse_sf_slug(m.group(1))
+        out.append(RawJob(title, loc, url))
+    return out
+
+
+def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
+    if typ not in SUPPORTED:
+        raise ValueError(f"ats_typ '{typ}' unbekannt (erlaubt: {', '.join(SUPPORTED)})")
+    if typ == "workday":
+        return _workday(client, token)
+    if not TOKEN_RE.match(token):
+        raise ValueError(f"ats_kennung '{token}' ungültig")
+    if typ == "successfactors-sitemap":
+        return _sf_sitemap(client, token)
+    # Öffentliche API-Endpunkte der Anbieter: kein robots-Check nötig (keine HTML-Seiten)
+    get = lambda url: client.get(url, check_robots=False)
+
+    if typ == "greenhouse":
+        data = get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs").json()
+        return [RawJob(extract._clean(j.get("title")), extract._loc_str(j.get("location")), j["absolute_url"])
+                for j in data.get("jobs", []) if j.get("absolute_url") and j.get("title")]
+
+    if typ == "lever":
+        data = get(f"https://api.lever.co/v0/postings/{token}?mode=json").json()
+        return [RawJob(extract._clean(j.get("text")), extract._loc_str((j.get("categories") or {}).get("location")),
+                       j["hostedUrl"]) for j in data if j.get("hostedUrl") and j.get("text")]
+
+    if typ == "recruitee":
+        data = get(f"https://{token}.recruitee.com/api/offers/").json()
+        out = []
+        for j in data.get("offers", []):
+            loc = ", ".join(x for x in (j.get("city"), j.get("country")) if x)
+            if j.get("careers_url") and j.get("title"):
+                out.append(RawJob(extract._clean(j["title"]), loc, j["careers_url"]))
+        return out
+
+    if typ == "personio":
+        text = get(f"https://{token}.jobs.personio.de/xml").text
+        root = extract.ET.fromstring(text.encode("utf-8"))
+        out = []
+        for pos in root.iter("position"):
+            f = {extract._tag(c): extract._clean(c.text) for c in pos}
+            if f.get("id") and f.get("name"):
+                out.append(RawJob(f["name"], f.get("office", ""), f"https://{token}.jobs.personio.de/job/{f['id']}"))
+        return out
+
+    # smartrecruiters (paginiert)
+    out, offset = [], 0
+    while True:
+        data = get(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}").json()
+        for j in data.get("content", []):
+            loc = extract._loc_str(j.get("location"))
+            out.append(RawJob(extract._clean(j.get("name")), loc, f"https://jobs.smartrecruiters.com/{token}/{j['id']}"))
+        offset += 100
+        if offset >= int(data.get("totalFound", 0)) or offset > 2000:
+            break
+    return out
