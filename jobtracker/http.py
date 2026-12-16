@@ -25,8 +25,9 @@ class Client:
         self.timeout = timeout
         self.session = requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "de,en;q=0.8"})
-        retry = Retry(total=2, backoff_factor=2, status_forcelist=(429, 500, 502, 503, 504),
-                      respect_retry_after_header=True)
+        # allowed_methods=None: auch POST wiederholen (nur lesende Abfragen, z. B. Workday-Suche)
+        retry = Retry(total=3, backoff_factor=5, status_forcelist=(429, 500, 502, 503, 504),
+                      allowed_methods=None, respect_retry_after_header=True)
         self.session.mount("https://", HTTPAdapter(max_retries=retry))
         self.session.mount("http://", HTTPAdapter(max_retries=retry))
         self._last: dict[str, float] = {}
