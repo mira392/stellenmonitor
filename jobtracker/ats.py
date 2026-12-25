@@ -1,6 +1,7 @@
 """Bekannte Bewerbersysteme mit öffentlicher Stellen-Schnittstelle."""
 from __future__ import annotations
 
+import json
 import re
 from urllib.parse import unquote
 
@@ -10,7 +11,7 @@ from .models import RawJob
 
 TOKEN_RE = re.compile(r"^[A-Za-z0-9_.-]{1,80}$")
 WORKDAY_RE = re.compile(r"^([A-Za-z0-9_-]{1,60})/(wd\d{1,2})/([A-Za-z0-9_-]{1,80})$")
-SUPPORTED = ("greenhouse", "lever", "personio", "smartrecruiters", "recruitee", "workday", "successfactors-sitemap")
+SUPPORTED = ("greenhouse", "lever", "personio", "smartrecruiters", "recruitee", "workday", "successfactors-sitemap", "phenom")
 WORKDAY_PAGE = 20      # Workday liefert höchstens 20 pro Anfrage
 WORKDAY_MAX = 3000
 
@@ -83,11 +84,48 @@ def _sf_sitemap(client: Client, host: str) -> list[RawJob]:
     return out
 
 
+PHENOM_RE = re.compile(r"^[A-Za-z0-9.-]{1,80}(/[A-Za-z]{2,10}){2}$")
+PHENOM_MARK = '"eagerLoadRefineSearch":'
+PHENOM_MAX = 3000
+
+
+def parse_phenom(html: str, base: str) -> tuple[list[RawJob], int, int]:
+    """Stellen aus den in die Suchseite eingebetteten Daten -> (Stellen, Anzahl auf der Seite, Gesamtzahl)."""
+    i = html.find(PHENOM_MARK)
+    if i < 0:
+        raise ValueError("Keine Stellendaten in der Seite gefunden (Aufbau geändert?)")
+    data, _ = json.JSONDecoder().raw_decode(html[i + len(PHENOM_MARK):].lstrip())
+    postings = data["data"]["jobs"]
+    out = []
+    for p in postings:
+        if p.get("title") and p.get("jobId"):
+            loc = "; ".join(p.get("multi_location") or []) or p.get("location")
+            out.append(RawJob(extract._clean(p["title"]), extract._clean(loc), f"{base}/job/{p['jobId']}"))
+    return out, len(postings), int(data.get("totalHits", 0))
+
+
+def _phenom(client: Client, token: str) -> list[RawJob]:
+    """token = 'host/land/sprache', z. B. 'careers.siemens-healthineers.com/global/en'."""
+    if not PHENOM_RE.match(token):
+        raise ValueError("Phenom-Kennung muss 'host/land/sprache' lauten")
+    base = f"https://{token}"
+    out: list[RawJob] = []
+    offset = 0
+    while True:
+        jobs, count, total = parse_phenom(client.get(f"{base}/search-results?from={offset}&s=1").text, base)
+        out += jobs
+        offset += count
+        if not count or offset >= total or offset >= PHENOM_MAX:
+            return extract.dedupe(out)
+
+
 def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
     if typ not in SUPPORTED:
         raise ValueError(f"ats_typ '{typ}' unbekannt (erlaubt: {', '.join(SUPPORTED)})")
     if typ == "workday":
         return _workday(client, token)
+    if typ == "phenom":
+        return _phenom(client, token)
     if not TOKEN_RE.match(token):
         raise ValueError(f"ats_kennung '{token}' ungültig")
     if typ == "successfactors-sitemap":

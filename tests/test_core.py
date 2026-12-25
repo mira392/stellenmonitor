@@ -239,3 +239,13 @@ def test_load_companies(tmp_path):
     cs, warn = load_companies(p)
     assert [c.name for c in cs] == ["A", "E"]
     assert any("ftp://b" in w for w in warn) and any("feeed_url" in w for w in warn) and any("ohne" in w for w in warn)
+
+
+def test_parse_phenom():
+    from jobtracker.ats import parse_phenom
+
+    html = ('x "eagerLoadRefineSearch":{"totalHits":12,"data":{"jobs":[{"title":"Project Engineer",'
+            '"jobId":"P-1","multi_location":["Erlangen, Germany"]}]}} ;')
+    jobs, count, total = parse_phenom(html, "https://h/global/en")
+    assert (count, total) == (1, 12)
+    assert (jobs[0].location, jobs[0].url) == ("Erlangen, Germany", "https://h/global/en/job/P-1")

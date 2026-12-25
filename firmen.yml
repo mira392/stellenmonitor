@@ -11,7 +11,8 @@
 #                        - https://firma.de/jobs?q=test
 #                        - https://firma.de/jobs?q=qa
 #   feed_url           JSON-, RSS- oder XML-Feed der Stellen (wird bevorzugt)
-#   ats_typ            greenhouse | lever | personio | smartrecruiters | recruitee
+#   ats_typ            greenhouse | lever | personio | smartrecruiters | recruitee | workday |
+#                      successfactors-sitemap | phenom
 #   ats_kennung        Firmenteil der ATS-Adresse, z. B. "firma" bei firma.jobs.personio.de
 #   css_selektor       Optional: CSS-Selektor, der jede Stelle als Container wählt
 #   css_titel          Optional: Selektor für den Titel innerhalb des Containers
@@ -23,6 +24,97 @@
 #   notiz              Freitext
 
 firmen:
+
+  # ===== 1. Bamberg und Umgebung (inkl. Forchheim, Hirschaid, Höchstadt) =====
+
+  - name: medatixx
+    aktiv: ja
+    # Liste wird per JavaScript geladen (Bewerbersystem rexx) -> Browser nötig. Stellenlinks enden auf "-j<Nummer>.html".
+    karriereseite_url: https://karriere.medatixx.de/jobs
+    css_selektor: 'div.joboffer_title_text a[href*="-j"]'
+    browser: ja
+    standort_hinweis: Bamberg
+
+  - name: medwork (FUJIFILM)
+    aktiv: ja
+    # Kleine Karriereseite (WordPress), Stellen als Links; die Seite nennt keinen Ort.
+    karriereseite_url: https://www.medwork.com/karriere/
+    css_selektor: 'a[href*="/karriere/"]:not([href$="/karriere/"]):not([href*="feed"]):not([href*="wp-json"])'
+    browser: nein
+    standort_hinweis: Höchstadt a. d. Aisch
+
+  - name: Trench Germany
+    aktiv: nein
+    karriereseite_url: "https://trench-group.com/careers/"
+    standort_hinweis: Bamberg
+
+  - name: RZB Leuchten
+    aktiv: nein
+    karriereseite_url: "https://www.rzb.de/karriere/"
+    standort_hinweis: Bamberg
+
+  - name: Stadtwerke Bamberg
+    aktiv: nein
+    karriereseite_url: "https://www.stadtwerke-bamberg.de/karriere"
+    standort_hinweis: Bamberg
+
+  - name: Softway
+    aktiv: nein
+    karriereseite_url: "https://www.softway.de/karriere/"
+    standort_hinweis: Hirschaid
+
+  - name: SPL Powerlines
+    aktiv: nein
+    karriereseite_url: "https://www.spl-powerlines.com/de/karriere/"
+    standort_hinweis: Forchheim
+    notiz: "Link noch ungeprüft."
+
+  - name: "Klar Automation"
+    aktiv: nein
+    karriereseite_url: "https://www.klar-automation.de/karriere/"
+    standort_hinweis: "Lonnerstadt"
+    notiz: "Link noch ungeprüft."
+
+  - name: "Novatech IT"
+    aktiv: nein
+    karriereseite_url: "https://www.novatech-it.de/karriere/"
+    standort_hinweis: "Bamberg"
+
+  # ===== 2. Erlangen und Herzogenaurach (inkl. Bubenreuth, Röttenbach) =====
+
+  - name: Siemens Healthineers
+    aktiv: ja
+    # Phenom-Portal (weltweit, ca. 920 Stellen, 10 pro Seite) -> rund 100 Seitenabrufe, dauert einige Minuten.
+    ats_typ: phenom
+    ats_kennung: careers.siemens-healthineers.com/global/en
+
+  - name: Omterra
+    aktiv: ja
+    # Früher Siemens Energy. Portal (Avature), weltweit über 999 Stellen -> Ortssuchen statt kompletter Liste.
+    karriereseite_url:
+      - https://jobs.omterra.com/de_DE/jobs/Jobs/Erlangen
+      - https://jobs.omterra.com/de_DE/jobs/Jobs/N%C3%BCrnberg
+    css_selektor: article.article--result
+    css_titel: h3
+    css_ort: .article__header__text__location
+    weiter_selektor: 'a[href*="folderOffset"]:-soup-contains("Weiter")'
+    max_seiten: 30
+    browser: nein
+
+  - name: Siemens Mobility
+    aktiv: ja
+    # Gemeinsames Siemens-Portal, 6 Stellen pro Seite. Stichwortsuche "Mobility + Ort",
+    # daher können einzelne Stellen anderer Siemens-Bereiche dabei sein.
+    karriereseite_url:
+      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Mobility%20Erlangen?listFilterMode=1
+      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Mobility%20N%C3%BCrnberg?listFilterMode=1
+    css_selektor: article.article--result
+    css_titel: h3
+    css_ort: .list-item-location
+    weiter_selektor: 'a[href*="folderOffset"]:-soup-contains("Weiter")'
+    max_seiten: 30
+    browser: nein
+
   - name: Siemens
     aktiv: nein
     karriereseite_url:
@@ -40,14 +132,45 @@ firmen:
     standort_hinweis: Bamberg
     notiz: Nur die ersten 60 Treffer je Suchbegriff (10 Seiten); bei Bedarf max_seiten erhöhen.
 
-  - name: Imbus AG
-    aktiv: ja
-    # Stellen liegen im Bewerbersystem d.vinci und werden per JavaScript geladen -> Browser nötig.
-    karriereseite_url: https://imbus.dvinci-hr.com/de/jobs
-    css_selektor: ul.dvinci-job-list > li
-    css_titel: h3.dvinci-job-position
-    css_ort: .dvinci-list-locations .dvinci-list-values
-    browser: ja
+  - name: Framatome
+    aktiv: nein
+    karriereseite_url: "https://www.framatome.com/de/karriere/"
+    standort_hinweis: Erlangen
+
+  - name: Fraunhofer IIS
+    aktiv: nein
+    karriereseite_url: "https://www.iis.fraunhofer.de/de/jobs.html"
+    standort_hinweis: Erlangen
+    notiz: "Link noch ungeprüft."
+
+  - name: infoteam Software
+    aktiv: nein
+    karriereseite_url: "https://www.infoteam.de/karriere-bei-infoteam/"
+    standort_hinweis: Bubenreuth
+
+  - name: Method Park (UL)
+    aktiv: nein
+    karriereseite_url: "https://www.ul.com/sis/"
+    standort_hinweis: Erlangen
+    notiz: "Link führt zur Firmenseite, Karriereseite noch suchen."
+
+  - name: ASTRUM IT
+    aktiv: nein
+    karriereseite_url: "https://www.astrum-it.de/karriere/warum-astrum-it/"
+    standort_hinweis: Erlangen
+
+  - name: sepp.med
+    aktiv: nein
+    karriereseite_url: "https://www.seppmed.de/karriere/"
+    standort_hinweis: Röttenbach
+
+  - name: develop group
+    aktiv: nein
+    karriereseite_url: "https://www.develop-group.de/karriere/"
+    standort_hinweis: Erlangen
+
+  # ===== 3. Nürnberg und Fürth =====
+
   - name: DATEV
     aktiv: ja
     # Die Stellen liegen in Workday (ats_typ: workday, ats_kennung: datev/wd3/Datev_Careers; liefert Orte).
@@ -63,6 +186,558 @@ firmen:
     browser: nein
     standort_hinweis: Nürnberg
 
+  - name: Imbus AG
+    aktiv: ja
+    # Stellen liegen im Bewerbersystem d.vinci und werden per JavaScript geladen -> Browser nötig.
+    karriereseite_url: https://imbus.dvinci-hr.com/de/jobs
+    css_selektor: ul.dvinci-job-list > li
+    css_titel: h3.dvinci-job-position
+    css_ort: .dvinci-list-locations .dvinci-list-values
+    browser: ja
+
+  - name: Leonhard Kurz
+    aktiv: ja
+    # Tabelle direkt auf der Seite (Bewerbersystem hr4you), alle Stellen in einer Liste.
+    karriereseite_url: https://www.kurz.de/unternehmen/karriere/stellenangebote/
+    css_selektor: 'tr:has(td[data-label="Stellenbezeichnung"])'
+    css_titel: 'td[data-label="Stellenbezeichnung"]'
+    css_ort: 'td[data-label="Ort"]'
+    browser: nein
+    standort_hinweis: Fürth
+
+  - name: Diehl
+    aktiv: ja
+    # Gesamte Stellenbörse (weltweit, ca. 550 Stellen, 12 pro Seite) -> viele Seiten, dauert etwas länger.
+    karriereseite_url: https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/
+    css_selektor: ul.vacancies > li
+    css_titel: h3
+    css_ort: .city
+    weiter_selektor: a.next-page
+    max_seiten: 50
+    browser: nein
+
+  - name: QualityMinds
+    aktiv: nein
+    karriereseite_url: "https://qualityminds.com/de/karriere/"
+    standort_hinweis: Nürnberg
+
+  - name: SimplyTest
+    aktiv: nein
+    karriereseite_url: "https://www.simplytest.de/"
+    standort_hinweis: Nürnberg
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: MID
+    aktiv: nein
+    karriereseite_url: "https://www.mid.de/karriere"
+    standort_hinweis: Nürnberg
+
+  - name: Solectrix
+    aktiv: nein
+    karriereseite_url: "https://www.solectrix.de/karriere"
+    standort_hinweis: Fürth
+
+  - name: Saab Deutschland
+    aktiv: nein
+    karriereseite_url: "https://www.saab.com/career/job-opportunities"
+    standort_hinweis: Nürnberg
+
+  - name: N-ERGIE
+    aktiv: nein
+    karriereseite_url: "https://www.n-ergie.de/karriere"
+    standort_hinweis: Nürnberg
+
+  - name: ALTEN
+    aktiv: nein
+    karriereseite_url: "https://jobs.smartrecruiters.com/ALTEN"
+    standort_hinweis: Nürnberg
+    notiz: "Weltweites Portal; vor dem Aktivieren auf deutsche Standorte eingrenzen."
+
+  - name: Baumüller
+    aktiv: nein
+    karriereseite_url: "https://www.baumueller.com/de/karriere"
+    standort_hinweis: Nürnberg
+
+  - name: "ISCUE"
+    aktiv: nein
+    karriereseite_url: "https://iscue.com/"
+    standort_hinweis: "Nürnberg"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "SINTEC Informatik"
+    aktiv: nein
+    karriereseite_url: "https://www.sintec.de/karriere/"
+    standort_hinweis: "Nürnberg"
+    notiz: "Link noch ungeprüft."
+
+  - name: "Euros Embedded Systems"
+    aktiv: nein
+    karriereseite_url: "https://www.euros-embedded.com/"
+    standort_hinweis: "Nürnberg"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "EASYCODE"
+    aktiv: nein
+    karriereseite_url: "https://www.easycode.de/"
+    standort_hinweis: "Nürnberg"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  # ===== 4. Oberfranken (Coburg, Bayreuth, Kulmbach) =====
+
+  - name: HUK-COBURG
+    aktiv: ja
+    # Oracle-Recruiting (JavaScript) -> Browser nötig. Die Liste zeigt je Seite 25 Stellen und lädt den Rest
+    # per Button nach; daher Stichwort-Suchen statt Blättern (fachfern zur Fahrzeugtechnik: Versicherer, IT).
+    karriereseite_url:
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Test
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Product+Owner
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Requirements
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Scrum
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Release
+    css_selektor: div.job-list-item
+    css_titel: .job-tile__title
+    css_ort: posting-locations
+    browser: ja
+    standort_hinweis: Coburg
+
+  - name: KAESER Kompressoren
+    aktiv: nein
+    karriereseite_url: "https://www.kaeser.de/"
+    standort_hinweis: Coburg
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: Kapp Niles
+    aktiv: nein
+    karriereseite_url: "https://www.kapp-niles.com/"
+    standort_hinweis: Coburg
+    notiz: "Link führt zur Startseite bzw. zum Jobportal."
+
+  - name: Waldrich Coburg
+    aktiv: nein
+    karriereseite_url: "https://www.waldrich-coburg.de/"
+    standort_hinweis: Coburg
+    notiz: "Link führt zur Startseite bzw. zum Jobportal."
+
+  - name: kubus IT
+    aktiv: nein
+    karriereseite_url: "https://www.kubus-it.de/karriere/"
+    standort_hinweis: Bayreuth
+
+  - name: "DESKO"
+    aktiv: nein
+    karriereseite_url: "https://www.desko.com/"
+    standort_hinweis: "Bayreuth"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "medi"
+    aktiv: nein
+    karriereseite_url: "https://www.medi.de/karriere/"
+    standort_hinweis: "Bayreuth"
+
+  - name: "AKDB"
+    aktiv: nein
+    karriereseite_url: "https://www.akdb.de/karriere/"
+    standort_hinweis: "Bayreuth"
+
+  - name: "RAUMEDIC"
+    aktiv: nein
+    karriereseite_url: "https://www.raumedic.com/de/karriere"
+    standort_hinweis: "Helmbrechts"
+
+  - name: "Stadtwerke Bayreuth"
+    aktiv: nein
+    karriereseite_url: "https://karriere.stadtwerke-bayreuth.de/"
+    standort_hinweis: "Bayreuth"
+
+  - name: "SES Elektrotechnik"
+    aktiv: nein
+    karriereseite_url: "https://www.bayreuth-wirtschaft.de/arbeitnehmer/unternehmen-region-bayreuth/company/2981/ses-elektrotechnik-gmbh/"
+    standort_hinweis: "Bayreuth"
+
+  - name: "Murrelektronik"
+    aktiv: nein
+    karriereseite_url: "https://www.murrelektronik.com/de/karriere/"
+    standort_hinweis: "Bayreuth"
+
+  - name: "ipr"
+    aktiv: nein
+    karriereseite_url: "https://www.ipr-gmbh.de/karriere/"
+    standort_hinweis: "Neustadt bei Coburg"
+    notiz: "Link noch ungeprüft."
+
+  # ===== 5. Würzburg und Schweinfurt =====
+
+  - name: Garmin Würzburg
+    aktiv: nein
+    karriereseite_url: "https://careers.garmin.com/"
+    standort_hinweis: Würzburg
+    notiz: "Weltweites Jobportal; vor dem Aktivieren auf Würzburg eingrenzen."
+
+  - name: "InnoSenT"
+    aktiv: nein
+    karriereseite_url: "https://www.innosent.de/karriere/"
+    standort_hinweis: "Donnersdorf"
+
+  - name: "Kurtz Ersa"
+    aktiv: nein
+    karriereseite_url: "https://www.kurtzersa.de/karriere"
+    standort_hinweis: "Kreuzwertheim"
+
+  - name: "BELECTRIC"
+    aktiv: nein
+    karriereseite_url: "https://belectric.com/de/karriere/"
+    standort_hinweis: "Kolitzheim"
+
+  - name: "Infosim"
+    aktiv: nein
+    karriereseite_url: "https://www.infosim.net/career/"
+    standort_hinweis: "Würzburg"
+
+  # ===== 6. München =====
+
+  - name: MAN Truck & Bus
+    aktiv: ja
+    # SuccessFactors: die Suchseite zeigt keinen Ort und blättert nur per Button.
+    # Daher die sitemap.xml (alle Stellen, Stadt+PLZ im Pfad). Titel kommen aus dem Pfad:
+    # Bindestriche werden zu Leerzeichen (leicht verändert, z. B. "Kfz Mechatroniker").
+    ats_typ: successfactors-sitemap
+    ats_kennung: jobs.man.eu
+
+  - name: "Rohde & Schwarz"
+    aktiv: nein
+    karriereseite_url: "https://www.rohde-schwarz.com/de/karriere/"
+    standort_hinweis: "München"
+
+  - name: "SCANLAB"
+    aktiv: nein
+    karriereseite_url: "https://www.scanlab.de/de/karriere"
+    standort_hinweis: "Puchheim"
+
+  - name: "wenglor sensoric"
+    aktiv: nein
+    karriereseite_url: "https://www.wenglor.com/de/karriere"
+    standort_hinweis: "Unterschleißheim"
+
+  - name: "Hensoldt"
+    aktiv: nein
+    karriereseite_url: "https://www.hensoldt.net/"
+    standort_hinweis: "Taufkirchen"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "BMW Group"
+    aktiv: nein
+    karriereseite_url: "https://www.bmwgroup.jobs/de/de.html"
+    standort_hinweis: "München"
+    notiz: "Link noch ungeprüft."
+
+  - name: "Brainlab"
+    aktiv: nein
+    karriereseite_url: "https://www.brainlab.com/"
+    standort_hinweis: "München"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "PARI"
+    aktiv: nein
+    karriereseite_url: "https://www.pari.com/"
+    standort_hinweis: "Gräfelfing"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "Ocumeda"
+    aktiv: nein
+    karriereseite_url: "https://www.ocumeda.com/"
+    standort_hinweis: "München"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "ZEISS"
+    aktiv: nein
+    karriereseite_url: "https://www.zeiss.de/"
+    standort_hinweis: "München"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "TÜV SÜD"
+    aktiv: nein
+    karriereseite_url: "https://www.tuvsud.com/de-de/karriere"
+    standort_hinweis: "München"
+    notiz: "Link noch ungeprüft."
+
+  - name: "MTU Aero Engines"
+    aktiv: nein
+    karriereseite_url: "https://www.mtu.de/de/karriere/"
+    standort_hinweis: "München"
+
+  - name: "KNDS"
+    aktiv: nein
+    karriereseite_url: "https://www.knds.de/karriere/"
+    standort_hinweis: "München"
+    notiz: "Link noch ungeprüft."
+
+  - name: "Quantum Systems"
+    aktiv: nein
+    karriereseite_url: "https://quantum-systems.com/career/"
+    standort_hinweis: "Gilching"
+
+  - name: "OHB"
+    aktiv: nein
+    karriereseite_url: "https://www.ohb.de/karriere"
+    standort_hinweis: "Oberpfaffenhofen"
+
+  - name: "Isar Aerospace"
+    aktiv: nein
+    karriereseite_url: "https://isaraerospace.com/"
+    standort_hinweis: "Ottobrunn"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "Helsing"
+    aktiv: nein
+    karriereseite_url: "https://helsing.ai/jobs"
+    standort_hinweis: "München"
+
+  - name: "IABG"
+    aktiv: nein
+    karriereseite_url: "https://www.iabg.de/karriere/"
+    standort_hinweis: "Ottobrunn"
+
+  - name: "ARRK Engineering"
+    aktiv: nein
+    karriereseite_url: "https://www.arrk-engineering.com/karriere/"
+    standort_hinweis: "München"
+
+  - name: "msg"
+    aktiv: nein
+    karriereseite_url: "https://www.msg.group/karriere"
+    standort_hinweis: "Ismaning"
+
+  - name: "MicroNova"
+    aktiv: nein
+    karriereseite_url: "https://www.micronova.de/karriere/"
+    standort_hinweis: "Vierkirchen"
+
+  - name: "SPIRIT-TESTING"
+    aktiv: nein
+    karriereseite_url: "https://www.spirit-testing.com/karriere/"
+    standort_hinweis: "München"
+
+  - name: "inverso"
+    aktiv: nein
+    karriereseite_url: "https://www.inverso.de/"
+    standort_hinweis: "München"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "TASKING"
+    aktiv: nein
+    karriereseite_url: "https://www.tasking.com/careers"
+    standort_hinweis: "München"
+    notiz: "Link noch ungeprüft."
+
+  - name: "Advantest"
+    aktiv: nein
+    karriereseite_url: "https://www.advantest.com/careers/"
+    standort_hinweis: "München"
+
+  - name: "SUSS MicroTec"
+    aktiv: nein
+    karriereseite_url: "https://www.suss.com/de/karriere"
+    standort_hinweis: "Garching"
+
+  - name: "Novexx Solutions"
+    aktiv: nein
+    karriereseite_url: "https://www.novexx.com/"
+    standort_hinweis: "Eching"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "NXP"
+    aktiv: nein
+    karriereseite_url: "https://www.nxp.com/company/about-nxp/careers:CAREERS"
+    standort_hinweis: "München"
+    notiz: "Link noch ungeprüft."
+
+  - name: "Knorr-Bremse"
+    aktiv: nein
+    karriereseite_url: "https://www.knorr-bremse.com/de/karriere/"
+    standort_hinweis: "München"
+
+  - name: "Giesecke+Devrient"
+    aktiv: nein
+    karriereseite_url: "https://www.gi-de.com/de/karriere"
+    standort_hinweis: "München"
+
+  # ===== 7. Regensburg und Oberpfalz =====
+
+  - name: Samhammer
+    aktiv: nein
+    karriereseite_url: "https://www.samhammer.de/karriere/"
+    standort_hinweis: Weiden
+
+  - name: "b-plus"
+    aktiv: nein
+    karriereseite_url: "https://www.b-plus.com/de/karriere"
+    standort_hinweis: "Regensburg"
+
+  - name: "Maschinenfabrik Reinhausen"
+    aktiv: nein
+    karriereseite_url: "https://www.reinhausen.com/de/karriere"
+    standort_hinweis: "Regensburg"
+
+  - name: "Krones"
+    aktiv: nein
+    karriereseite_url: "https://www.krones.com/"
+    standort_hinweis: "Neutraubling"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "TGW"
+    aktiv: nein
+    karriereseite_url: "https://www.tgw-group.com/de/karriere"
+    standort_hinweis: "Regensburg"
+
+  - name: "AVL Software and Functions"
+    aktiv: nein
+    karriereseite_url: "https://www.avl.com/de-de/karriere"
+    standort_hinweis: "Regensburg"
+
+  - name: "Dallmeier"
+    aktiv: nein
+    karriereseite_url: "https://www.dallmeier.com/de/karriere"
+    standort_hinweis: "Regensburg"
+
+  - name: "intive"
+    aktiv: nein
+    karriereseite_url: "https://intive.com/careers"
+    standort_hinweis: "Regensburg"
+
+  - name: "GEFASOFT"
+    aktiv: nein
+    karriereseite_url: "https://www.gefasoft.com/de/karriere/"
+    standort_hinweis: "Regensburg"
+
+  # ===== 8. Freiburg =====
+
+  - name: "Haufe Group"
+    aktiv: nein
+    karriereseite_url: "https://www.haufegroup.com/de/karriere"
+    standort_hinweis: "Freiburg"
+
+  - name: "NewTec"
+    aktiv: nein
+    karriereseite_url: "https://www.newtec.de/karriere/"
+    standort_hinweis: "Freiburg"
+
+  - name: "Testo"
+    aktiv: nein
+    karriereseite_url: "https://www.testo.com/de-DE/unternehmen/karriere"
+    standort_hinweis: "Titisee-Neustadt"
+
+  - name: "embeX"
+    aktiv: nein
+    karriereseite_url: "https://www.embex.de/karriere/"
+    standort_hinweis: "Freiburg"
+
+  - name: "Endress+Hauser"
+    aktiv: nein
+    karriereseite_url: "https://www.careers.endress.com/"
+    standort_hinweis: "Maulburg"
+
+  # ===== 9. Hamburg =====
+
+  - name: "Airbus"
+    aktiv: nein
+    karriereseite_url: "https://www.airbus.com/en/careers"
+    standort_hinweis: "Hamburg"
+
+  - name: "Löwenstein Medical"
+    aktiv: nein
+    karriereseite_url: "https://loewensteinmedical.com/de-de/karriere/"
+    standort_hinweis: "Hamburg"
+
+  - name: "VINCORION"
+    aktiv: nein
+    karriereseite_url: "https://www.vincorion.com/de/karriere/"
+    standort_hinweis: "Wedel"
+
+  - name: "PPI"
+    aktiv: nein
+    karriereseite_url: "https://www.ppi.de/karriere/"
+    standort_hinweis: "Hamburg"
+
+  - name: "seca"
+    aktiv: nein
+    karriereseite_url: "https://www.seca.com/"
+    standort_hinweis: "Hamburg"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "WEINMANN Emergency"
+    aktiv: nein
+    karriereseite_url: "https://www.weinmann-emergency.com/de/karriere"
+    standort_hinweis: "Hamburg"
+
+  - name: "kumkeo"
+    aktiv: nein
+    karriereseite_url: "https://kumkeo.de/karriere/"
+    standort_hinweis: "Hamburg"
+
+  - name: "Lufthansa Technik"
+    aktiv: nein
+    karriereseite_url: "https://www.lufthansa-technik.com/de/karriere"
+    standort_hinweis: "Hamburg"
+
+  - name: "Jungheinrich"
+    aktiv: nein
+    karriereseite_url: "https://www.jungheinrich.com/karriere"
+    standort_hinweis: "Hamburg"
+
+  # ===== 10. Bern (Schweiz) =====
+
+  - name: "ti&m"
+    aktiv: nein
+    karriereseite_url: "https://www.ti8m.com/de/career"
+    standort_hinweis: "Bern"
+
+  - name: "Akros"
+    aktiv: nein
+    karriereseite_url: "https://www.akros.ch/"
+    standort_hinweis: "Bern"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "bruederlinpartner"
+    aktiv: nein
+    karriereseite_url: "https://www.bruederlinpartner.ch/"
+    standort_hinweis: "Bern"
+
+  - name: "SBB"
+    aktiv: nein
+    karriereseite_url: "https://company.sbb.ch/de/jobs-karriere.html"
+    standort_hinweis: "Bern"
+
+  - name: "Ypsomed"
+    aktiv: nein
+    karriereseite_url: "https://www.ypsomed.com/de/karriere.html"
+    standort_hinweis: "Burgdorf bei Bern"
+
+  - name: "Haag-Streit"
+    aktiv: nein
+    karriereseite_url: "https://haag-streit.com/"
+    standort_hinweis: "Köniz"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "Swisscom"
+    aktiv: nein
+    karriereseite_url: "https://www.swisscom.ch/de/about/karriere.html"
+    standort_hinweis: "Bern"
+    notiz: "Link noch ungeprüft."
+
+  - name: "BLS"
+    aktiv: nein
+    karriereseite_url: "https://www.bls.ch/de/unternehmen/jobs-und-karriere"
+    standort_hinweis: "Bern"
+
+  # ===== 11. Weitere Regionen (Thüringen u. a.) =====
+
+  - name: Adtran
+    aktiv: nein
+    karriereseite_url: "https://www.adtran.com/en/about-us/careers"
+    standort_hinweis: Meiningen
+
+  # ===== 12. Überregional (mehrere Standorte) =====
+
   - name: TenneT
     aktiv: ja
     # Portal (Avature) mit 6 Stellen pro Seite, ca. 130 Stellen -> 22 Seiten.
@@ -75,10 +750,11 @@ firmen:
     max_seiten: 25
     browser: nein
 
-  - name: MAN Truck & Bus
+  - name: LEONI
     aktiv: ja
-    # SuccessFactors: die Suchseite zeigt keinen Ort und blättert nur per Button.
-    # Daher die sitemap.xml (alle Stellen, Stadt+PLZ im Pfad). Titel kommen aus dem Pfad:
-    # Bindestriche werden zu Leerzeichen (leicht verändert, z. B. "Kfz Mechatroniker").
-    ats_typ: successfactors-sitemap
-    ats_kennung: jobs.man.eu
+    # Globales Stellenportal (alle Länder in einer Seite); nur Deutschland (data-primary="de") wird gelesen.
+    karriereseite_url: https://www.leoni.com/jobs-careers/job-portal
+    css_selektor: 'div.item-grid__tile[data-primary="de"]'
+    css_titel: h3
+    css_ort: p.icon--start-location_on
+    browser: nein

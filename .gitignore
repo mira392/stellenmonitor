@@ -3,3 +3,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 .idea/
+# Private Notizen (Firmenvorschläge), nicht ins öffentliche Repository
+vorschlaege.md
+profil.md
+Unterlagen/

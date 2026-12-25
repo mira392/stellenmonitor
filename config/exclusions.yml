@@ -17,3 +17,5 @@ title_patterns:
   - 'schüler(in)?praktik'
   - 'duales? studium'
   - 'dual(er)? student'
+  - 'studium mit vertiefter praxis'
+  - 'duale[sr]? (master|bachelor)'

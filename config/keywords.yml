@@ -13,7 +13,7 @@ plus:
   "qs!": 2
   "quality assurance": 4
   "qualitätssicherung": 3
-  "qualitätsmanagement": 1
+  "qualitätsmanagement": 2
   "quality engineer": 3
   "*validierung": 3
   "*validation": 3
@@ -36,12 +36,13 @@ plus:
   "produktmanage": 3
   "product management": 3
   "scrum": 2
+  "scrum master": 3
   "agile": 2
   "requirements": 3
   "anforderung": 3
   "business analyst": 2
-  "projektmanage": 1
-  "projektleit": 1
+  "projektmanage": 2
+  "projektleit": 2
   # Systems Engineering
   "systems engineer": 5
   "system engineer": 5
@@ -53,6 +54,21 @@ plus:
   "functional safety": 2
   "funktionale sicherheit": 2
   "26262": 2
+  # Projekt, Erprobung und Release
+  "project engineer": 3
+  "projektingenieur": 3
+  "erprobung": 3
+  "absicherung": 2
+  "release manager": 3
+  "delivery manager": 3
+  "anlauf": 2
+  "aspice!": 2
+  "automotive spice": 2
+  "istqb": 1
+  "technical project": 2
+  # Ingenieurstellen allgemein: bewusst großzügig, mindestens "mittel" (Wunsch vom 25.12.2026)
+  "*engineer": 2
+  "*ingenieur": 2
   # Umfeld / Branche
   "fahrzeug": 1
   "vehicle": 1
