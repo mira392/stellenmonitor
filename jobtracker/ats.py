@@ -10,14 +10,15 @@ from .http import Client
 from .models import RawJob
 
 TOKEN_RE = re.compile(r"^[A-Za-z0-9_.-]{1,80}$")
-WORKDAY_RE = re.compile(r"^([A-Za-z0-9_-]{1,60})/(wd\d{1,2})/([A-Za-z0-9_-]{1,80})$")
+WORKDAY_RE = re.compile(r"^([A-Za-z0-9_-]{1,60})/(wd\d{1,3})/([A-Za-z0-9_-]{1,80})$")
 SUPPORTED = ("greenhouse", "lever", "personio", "smartrecruiters", "recruitee", "workday", "successfactors-sitemap", "phenom")
 WORKDAY_PAGE = 20      # Workday liefert höchstens 20 pro Anfrage
 WORKDAY_MAX = 3000
 
 
 def _workday(client: Client, token: str) -> list[RawJob]:
-    """token = 'mandant/wdN/seite', z. B. 'datev/wd3/Datev_Careers'."""
+    """token = 'mandant/wdN/seite', z. B. 'datev/wd3/Datev_Careers'; optional mit Suchtext '...?q=Haßfurt'."""
+    token, _, search = token.partition("?q=")
     m = WORKDAY_RE.match(token)
     if not m:
         raise ValueError("Workday-Kennung muss 'mandant/wdN/seite' lauten, z. B. datev/wd3/Datev_Careers")
@@ -28,7 +29,7 @@ def _workday(client: Client, token: str) -> list[RawJob]:
     while True:
         data = client.post_json(
             f"{base}/wday/cxs/{tenant}/{site}/jobs",
-            {"appliedFacets": {}, "limit": WORKDAY_PAGE, "offset": offset, "searchText": ""},
+            {"appliedFacets": {}, "limit": WORKDAY_PAGE, "offset": offset, "searchText": search},
         ).json()
         if total is None:
             total = int(data.get("total", 0))   # nur auf der ersten Seite gesetzt
@@ -182,8 +183,8 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
         return out
 
     if typ == "personio":
-        text = get(f"https://{token}.jobs.personio.de/xml").text
-        root = extract.ET.fromstring(text.encode("utf-8"))
+        xml = get(f"https://{token}.jobs.personio.de/xml").content   # Bytes, sonst Umlautfehler
+        root = extract.ET.fromstring(xml)
         out = []
         for pos in root.iter("position"):
             f = {extract._tag(c): extract._clean(c.text) for c in pos}

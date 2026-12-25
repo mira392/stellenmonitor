@@ -404,74 +404,97 @@ firmen:
     standort_hinweis: Coburg
 
   - name: KAESER Kompressoren
-    aktiv: nein
-    karriereseite_url: "https://www.kaeser.de/"
+    aktiv: ja
+    # SuccessFactors-Portal; die erste Seite enthält alle Stellen.
+    karriereseite_url: "https://careers.kaeser.com/go/Alle-Stellen/3767101/"
+    css_selektor: li.job-tile
+    css_titel: a.jobTitle-link
+    css_ort: 'div[id$="desktop-section-customfield2-value"]'
     standort_hinweis: Coburg
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
 
   - name: Kapp Niles
-    aktiv: nein
-    karriereseite_url: "https://www.kapp-niles.com/"
+    aktiv: ja
+    karriereseite_url: "https://www.kapp-niles.com/de/stellenangebote"
+    css_selektor: a.jobpostings-list-item
+    css_titel: .jobpostings-list-item-title
+    css_ort: .jobpostings-list-item-location
     standort_hinweis: Coburg
-    notiz: "Link führt zur Startseite bzw. zum Jobportal."
 
   - name: Waldrich Coburg
-    aktiv: nein
-    karriereseite_url: "https://www.waldrich-coburg.de/"
+    aktiv: ja
+    karriereseite_url: "https://www.waldrich-coburg.de/karriere/"
+    css_selektor: a.jb-job-title-link
     standort_hinweis: Coburg
-    notiz: "Link führt zur Startseite bzw. zum Jobportal."
 
   - name: kubus IT
     aktiv: nein
     karriereseite_url: "https://www.kubus-it.de/karriere/"
     standort_hinweis: Bayreuth
+    notiz: "25.12.2026: laut Website keine offenen Stellen."
 
   - name: "DESKO"
-    aktiv: nein
-    karriereseite_url: "https://www.desko.com/"
-    standort_hinweis: "Bayreuth"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    karriereseite_url: "https://www.desko.com/de/desko/karriere/"
+    css_selektor: 'div.uk-card:has(h3):not(:has(h3:-soup-contains("Initiativ")))'
+    css_titel: h3
+    standort_hinweis: Bayreuth
 
   - name: "medi"
-    aktiv: nein
-    karriereseite_url: "https://www.medi.de/karriere/"
-    standort_hinweis: "Bayreuth"
+    aktiv: ja
+    karriereseite_url: "https://career.medi.de/stellenangebote.html"
+    css_selektor: div.joboffer_inner
+    css_titel: .joblist-component__title a
+    css_ort: .joblist-component__location
+    standort_hinweis: Bayreuth
 
   - name: "AKDB"
-    aktiv: nein
-    karriereseite_url: "https://www.akdb.de/karriere/"
-    standort_hinweis: "Bayreuth"
+    aktiv: ja
+    karriereseite_url: "https://karriere.akdb.de/karriere/stellenangebote.html"
+    css_selektor: div.joboffer_container
+    css_titel: .joboffer_title_text a
+    css_ort: .job_standort
 
   - name: "RAUMEDIC"
-    aktiv: nein
-    karriereseite_url: "https://www.raumedic.com/de/karriere"
-    standort_hinweis: "Helmbrechts"
+    aktiv: ja
+    karriereseite_url: "https://www.raumedic.com/de/karriere/offene-stellen"
+    css_selektor: div.job
+    css_titel: .job__title
+    css_ort: .job__location
+    standort_hinweis: Helmbrechts
 
   - name: "Stadtwerke Bayreuth"
-    aktiv: nein
-    karriereseite_url: "https://karriere.stadtwerke-bayreuth.de/"
-    standort_hinweis: "Bayreuth"
+    aktiv: ja
+    karriereseite_url: "https://jobs.stadtwerke-bayreuth.de/stellenangebote.html"
+    css_selektor: article.joboffer_container
+    css_titel: .joboffer_title_text a
+    css_ort: .job_standort
+    standort_hinweis: Bayreuth
 
   - name: "SES Elektrotechnik"
     aktiv: nein
     karriereseite_url: "https://www.bayreuth-wirtschaft.de/arbeitnehmer/unternehmen-region-bayreuth/company/2981/ses-elektrotechnik-gmbh/"
     standort_hinweis: "Bayreuth"
+    notiz: "Link ist nur ein Firmenverzeichnis-Eintrag, keine Stellenliste; von Hand prüfen."
 
   - name: "Murrelektronik"
     aktiv: nein
     karriereseite_url: "https://www.murrelektronik.com/de/karriere/"
     standort_hinweis: "Bayreuth"
+    notiz: "25.12.2026: Portal listet keine Stellen in Oberfranken (v. a. Oppenweiler, Stollberg)."
 
   - name: "ipr"
     aktiv: nein
     karriereseite_url: "https://www.ipr-gmbh.de/karriere/"
     standort_hinweis: "Neustadt bei Coburg"
-    notiz: "Link noch ungeprüft."
+    notiz: "Website untersagt automatische Abrufe (robots.txt); von Hand prüfen."
 
   - name: "Lamilux"
-    aktiv: nein
-    karriereseite_url: "https://www.lamilux.de/karriere.html"
-    standort_hinweis: "Rehau"
+    aktiv: ja
+    karriereseite_url: "https://www.lamilux.de/karriere/jobs.html"
+    css_selektor: tr.jobline
+    css_titel: td.tx_stellenangebote_col_bezeichnung a
+    css_ort: td.tx_stellenangebote_col_standort
+    standort_hinweis: Rehau
 
   # ===== 5. Würzburg und Schweinfurt =====
 
@@ -479,38 +502,51 @@ firmen:
     aktiv: nein
     karriereseite_url: "https://careers.garmin.com/"
     standort_hinweis: Würzburg
-    notiz: "Weltweites Jobportal; vor dem Aktivieren auf Würzburg eingrenzen."
+    notiz: "25.12.2026: Karriereportal meldet eine vorübergehende Störung; später erneut prüfen."
 
   - name: "InnoSenT"
-    aktiv: nein
-    karriereseite_url: "https://www.innosent.de/karriere/"
-    standort_hinweis: "Donnersdorf"
+    aktiv: ja
+    karriereseite_url: "https://www.innosent.de/unternehmen/karriere/stellenangebote-bei-innosent/"
+    css_selektor: h2.wellenreiter
+    standort_hinweis: Donnersdorf
 
   - name: "Kurtz Ersa"
-    aktiv: nein
-    karriereseite_url: "https://www.kurtzersa.de/karriere"
-    standort_hinweis: "Kreuzwertheim"
+    aktiv: ja
+    karriereseite_url: "https://www.kurtzersa.de/karriere/stellenangebote"
+    css_selektor: 'div.record-item-row:has(a.record-item-title)'
+    css_titel: a.record-item-title
+    css_ort: .um-city
+    standort_hinweis: Kreuzwertheim
 
   - name: "BELECTRIC"
-    aktiv: nein
-    karriereseite_url: "https://belectric.com/de/karriere/"
-    standort_hinweis: "Kolitzheim"
+    aktiv: ja
+    karriereseite_url: "https://belectric.com/de/karriere/bewerben/"
+    css_selektor: div.personio-position
+    css_titel: h2.job-headline
+    css_ort: p.job-categories
+    weiter_selektor: 'a:-soup-contains("»")'
+    max_seiten: 10
+    standort_hinweis: Kolitzheim
 
   - name: "Infosim"
     aktiv: nein
     karriereseite_url: "https://www.infosim.net/career/"
     standort_hinweis: "Würzburg"
+    notiz: "25.12.2026: laut Website derzeit keine offenen Stellen."
 
   - name: "Uponor (GF)"
-    aktiv: nein
-    karriereseite_url: "https://www.uponor.com/"
-    standort_hinweis: "Haßfurt"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    # Workday-Portal des Mutterkonzerns Georg Fischer, Suche nach Haßfurt.
+    ats_typ: workday
+    ats_kennung: "georgfischer/wd103/GeorgFischer_Careers?q=Haßfurt"
 
   - name: "Koenig & Bauer"
-    aktiv: nein
-    karriereseite_url: "https://www.koenig-bauer.com/de/karriere/"
-    standort_hinweis: "Würzburg"
+    aktiv: ja
+    karriereseite_url: "https://jobs.koenig-bauer.com/search/?q=&locationsearch=W%C3%BCrzburg"
+    css_selektor: tr.data-row
+    css_titel: a.jobTitle-link
+    css_ort: span.jobLocation span.jobLocation
+    standort_hinweis: Würzburg
 
   # ===== 6. München =====
 
@@ -523,162 +559,220 @@ firmen:
     ats_kennung: jobs.man.eu
 
   - name: "Rohde & Schwarz"
-    aktiv: nein
-    karriereseite_url: "https://www.rohde-schwarz.com/de/karriere/"
-    standort_hinweis: "München"
+    aktiv: ja
+    # Nur Deutschland, Stichwort-Suchen (höchstens 30 Treffer je Aufruf, breite Begriffe daher auf- und absteigend).
+    karriereseite_url:
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Test"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Product+Owner"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Requirements"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Scrum"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Verifikation"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=System&sort=rsJobsFieldOfWork&sortDir=asc"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=System&sort=rsJobsFieldOfWork&sortDir=desc"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Projekt&sort=rsJobsFieldOfWork&sortDir=asc"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Projekt&sort=rsJobsFieldOfWork&sortDir=desc"
+    css_selektor: 'div.accordion-table-list-item-title'
+    css_titel: a.accordion-table-list-item-title-link
+    browser: nein
+    standort_hinweis: München
 
   - name: "SCANLAB"
-    aktiv: nein
-    karriereseite_url: "https://www.scanlab.de/de/karriere"
-    standort_hinweis: "Puchheim"
+    aktiv: ja
+    karriereseite_url: "https://jobs.scanlab.de/jobportal/scanlab/viewAusschreibungen.html"
+    css_selektor: div.card
+    css_titel: h5
+    standort_hinweis: Puchheim
 
   - name: "wenglor sensoric"
-    aktiv: nein
-    karriereseite_url: "https://www.wenglor.com/de/karriere"
-    standort_hinweis: "Unterschleißheim"
+    aktiv: ja
+    # Direkteinstieg (Softgarden); Ort steht je Stelle dabei.
+    karriereseite_url: "https://www.wenglor.com/de/s/Direkteinstieg"
+    css_selektor: a.career__component-job
+    css_titel: strong
+    css_ort: .city
+    standort_hinweis: Unterschleißheim
 
   - name: "Hensoldt"
-    aktiv: nein
-    karriereseite_url: "https://www.hensoldt.net/"
-    standort_hinweis: "Taufkirchen"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    # SuccessFactors, Standort Taufkirchen (25 pro Seite).
+    karriereseite_url:
+      - "https://jobs.hensoldt.net/search/?q=&locationsearch=Taufkirchen&startrow=0"
+      - "https://jobs.hensoldt.net/search/?q=&locationsearch=Taufkirchen&startrow=25"
+      - "https://jobs.hensoldt.net/search/?q=&locationsearch=Taufkirchen&startrow=50"
+    css_selektor: li.job-tile
+    css_titel: a.jobTitle-link
+    css_ort: 'div[id$="desktop-section-multilocation-value"]'
+    standort_hinweis: Taufkirchen
 
   - name: "BMW Group"
     aktiv: nein
     karriereseite_url: "https://www.bmwgroup.jobs/de/de.html"
     standort_hinweis: "München"
-    notiz: "Link noch ungeprüft."
+    notiz: "25.12.2026: nicht aktiviert, Konzern baut rund 8.000 Stellen ab."
 
   - name: "Brainlab"
-    aktiv: nein
-    karriereseite_url: "https://www.brainlab.com/"
-    standort_hinweis: "München"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    # SmartRecruiters-Schnittstelle, nur Deutschland.
+    ats_typ: smartrecruiters
+    ats_kennung: "Brainlab?country=de"
 
   - name: "PARI"
-    aktiv: nein
-    karriereseite_url: "https://www.pari.com/"
-    standort_hinweis: "Gräfelfing"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    karriereseite_url: "https://www.parijobs.com/stellenangebote.html"
+    css_selektor: div.joboffer_container
+    css_titel: .joboffer_title_text a
+    css_ort: .joboffer_informations
+    standort_hinweis: Gräfelfing
 
   - name: "Ocumeda"
-    aktiv: nein
-    karriereseite_url: "https://www.ocumeda.com/"
-    standort_hinweis: "München"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    ats_typ: personio
+    ats_kennung: ocumeda-ag
+    standort_hinweis: München
 
   - name: "ZEISS"
     aktiv: nein
     karriereseite_url: "https://www.zeiss.de/"
     standort_hinweis: "München"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "25.12.2026: nicht aktiviert, Sparprogramm mit Stellenabbau; bei Bedarf trotzdem möglich."
 
   - name: "TÜV SÜD"
-    aktiv: nein
-    karriereseite_url: "https://www.tuvsud.com/de-de/karriere"
-    standort_hinweis: "München"
-    notiz: "Link noch ungeprüft."
+    aktiv: ja
+    # Jobportal (JavaScript), Suche nach München.
+    karriereseite_url: "https://jobs.tuvsud.com/search?locationsearch=M%C3%BCnchen"
+    css_selektor: 'li[data-testid="jobCard"]'
+    css_titel: a.jobCardTitle
+    css_ort: 'div[data-testid="jobCardLocation"]'
+    klick_selektor: 'button[data-testid="goToNextPageBtn"]'
+    max_seiten: 15
+    browser: ja
+    standort_hinweis: München
 
   - name: "MTU Aero Engines"
-    aktiv: nein
-    karriereseite_url: "https://www.mtu.de/de/karriere/"
-    standort_hinweis: "München"
+    aktiv: ja
+    # Jobbörse (weltweit), nur Standort München.
+    karriereseite_url: "https://www.mtu.de/de/karriere/jobboerse/"
+    css_selektor: 'div.jobs-list__item[data-location*="münchen"]'
+    css_titel: h3
+    browser: ja
+    standort_hinweis: München
 
   - name: "KNDS"
     aktiv: nein
     karriereseite_url: "https://www.knds.de/karriere/"
     standort_hinweis: "München"
-    notiz: "Link noch ungeprüft."
+    notiz: "25.12.2026: Karriereseite lädt im Abruf nicht (Zeitüberschreitung); von Hand prüfen."
 
   - name: "Quantum Systems"
     aktiv: nein
     karriereseite_url: "https://quantum-systems.com/career/"
     standort_hinweis: "Gilching"
+    notiz: "25.12.2026: keine lesbare Stellenliste gefunden; von Hand prüfen."
 
   - name: "OHB"
-    aktiv: nein
-    karriereseite_url: "https://www.ohb.de/karriere"
-    standort_hinweis: "Oberpfaffenhofen"
+    aktiv: ja
+    # Cornerstone-Portal (JavaScript).
+    karriereseite_url: "https://career-ohb.csod.com/ux/ats/careersite/4/home?c=career-ohb&lang=de-DE"
+    css_selektor: 'div.p-panel:has(a[data-tag="displayJobTitle"])'
+    css_titel: 'a[data-tag="displayJobTitle"]'
+    css_ort: 'p[data-tag="displayJobLocation"]'
+    klick_selektor: 'button[aria-label^="Next Page"]'
+    max_seiten: 15
+    browser: ja
 
   - name: "Isar Aerospace"
-    aktiv: nein
-    karriereseite_url: "https://isaraerospace.com/"
-    standort_hinweis: "Ottobrunn"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    ats_typ: greenhouse
+    ats_kennung: isaraerospace
 
   - name: "Helsing"
     aktiv: nein
     karriereseite_url: "https://helsing.ai/jobs"
     standort_hinweis: "München"
+    notiz: "Website untersagt automatische Abrufe (robots.txt); von Hand prüfen."
 
   - name: "IABG"
     aktiv: nein
     karriereseite_url: "https://www.iabg.de/karriere/"
     standort_hinweis: "Ottobrunn"
+    notiz: "25.12.2026: Jobbörse zeigt Stellen erst nach Suche, noch nicht angebunden; von Hand prüfen."
 
   - name: "ARRK Engineering"
     aktiv: nein
     karriereseite_url: "https://www.arrk-engineering.com/karriere/"
     standort_hinweis: "München"
+    notiz: "25.12.2026: keine lesbare Stellenliste gefunden; von Hand prüfen."
 
   - name: "msg"
-    aktiv: nein
-    karriereseite_url: "https://www.msg.group/karriere"
-    standort_hinweis: "Ismaning"
+    aktiv: ja
+    # Die Liste enthält nur Titel (keine Orte).
+    karriereseite_url: "https://jobs.msg.group/de/jobs"
+    css_selektor: 'tr:has(td.link)'
+    css_titel: td.link a
+    standort_hinweis: Ismaning
 
   - name: "MicroNova"
-    aktiv: nein
-    karriereseite_url: "https://www.micronova.de/karriere/"
-    standort_hinweis: "Vierkirchen"
+    aktiv: ja
+    ats_typ: personio
+    ats_kennung: micronova
 
   - name: "SPIRIT-TESTING"
-    aktiv: nein
-    karriereseite_url: "https://www.spirit-testing.com/karriere/"
-    standort_hinweis: "München"
+    aktiv: ja
+    # Karriereseite der Muttergruppe TestSolutions.
+    karriereseite_url: "https://testsolutions.de/karriere"
+    css_selektor: 'div.c-card:has(h5):not(:has(h5:-soup-contains("Initiativ")))'
+    css_titel: h5
+    standort_hinweis: München
 
   - name: "inverso"
-    aktiv: nein
-    karriereseite_url: "https://www.inverso.de/"
-    standort_hinweis: "München"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    aktiv: ja
+    karriereseite_url: "https://jobs.inverso.de/stellenangebote.html"
+    css_selektor: div.joboffer_inner
+    css_titel: .joboffer_title_text a
+    css_ort: .job_standort
+    standort_hinweis: München
 
   - name: "TASKING"
     aktiv: nein
     karriereseite_url: "https://www.tasking.com/careers"
     standort_hinweis: "München"
-    notiz: "Link noch ungeprüft."
+    notiz: "25.12.2026: Stellen nur auf LinkedIn; von Hand prüfen."
 
   - name: "Advantest"
     aktiv: nein
     karriereseite_url: "https://www.advantest.com/careers/"
     standort_hinweis: "München"
+    notiz: "25.12.2026: keine lesbare Stellenliste gefunden (externes ADP-Portal); von Hand prüfen."
 
   - name: "SUSS MicroTec"
     aktiv: nein
     karriereseite_url: "https://www.suss.com/de/karriere"
     standort_hinweis: "Garching"
+    notiz: "25.12.2026: nicht aktiviert, Produktion in Garching wird eingestellt."
 
   - name: "Novexx Solutions"
     aktiv: nein
     karriereseite_url: "https://www.novexx.com/"
     standort_hinweis: "Eching"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "25.12.2026: keine einzelnen Stellen auf der Karriereseite gefunden."
 
   - name: "NXP"
     aktiv: nein
     karriereseite_url: "https://www.nxp.com/company/about-nxp/careers:CAREERS"
     standort_hinweis: "München"
-    notiz: "Link noch ungeprüft."
+    notiz: "25.12.2026: weltweites Workday-Portal, Abruf schlug fehl; von Hand prüfen."
 
   - name: "Knorr-Bremse"
     aktiv: nein
     karriereseite_url: "https://www.knorr-bremse.com/de/karriere/"
     standort_hinweis: "München"
+    notiz: "25.12.2026: nicht aktiviert, laufender Stellenabbau (auch München)."
 
   - name: "Giesecke+Devrient"
     aktiv: nein
     karriereseite_url: "https://www.gi-de.com/de/karriere"
     standort_hinweis: "München"
+    notiz: "25.12.2026: Jobportal noch nicht angebunden; von Hand prüfen."
 
   # ===== 7. Regensburg und Oberpfalz =====
 

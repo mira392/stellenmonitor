@@ -16,7 +16,8 @@ LOC_KEYS = ("location", "locations", "city", "office", "joblocation", "standort"
 
 
 def _clean(s) -> str:
-    return re.sub(r"\s+", " ", str(s or "")).strip()
+    # weiche Trennstriche u. Ä. entfernen, sonst greifen Stichworte nicht
+    return re.sub(r"\s+", " ", re.sub("[\u00ad\u200b\ufeff]", "", str(s or ""))).strip()
 
 
 def _http_url(u: str, base: str = "") -> str:
