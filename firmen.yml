@@ -106,9 +106,9 @@ firmen:
 
   - name: Siemens Healthineers
     aktiv: ja
-    # Phenom-Portal (weltweit, ca. 920 Stellen, 10 pro Seite) -> rund 100 Seitenabrufe, dauert einige Minuten.
+    # Phenom-Portal, per Länderfilter nur Deutschland (weltweit wären es fast 1000 Stellen).
     ats_typ: phenom
-    ats_kennung: careers.siemens-healthineers.com/global/en
+    ats_kennung: careers.siemens-healthineers.com/global/en?country=Germany
 
   - name: Omterra
     aktiv: ja
@@ -138,67 +138,84 @@ firmen:
     browser: nein
 
   - name: Siemens
-    aktiv: nein
+    aktiv: ja
+    # Stichwortsuchen mit Länderfilter Deutschland (42386=812132), 6 Treffer pro Seite.
     karriereseite_url:
-      # Siemens-Portal ist weltweit (6 Treffer pro Seite, Länderfilter per URL nicht möglich).
-      # Daher Stichwort-Suchen; Stellen außerhalb der Wunschregion bekommen keine Ortshervorhebung.
-      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Test?listFilterMode=1
-      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Product%20Owner?listFilterMode=1
-      - https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Systems%20Engineer?listFilterMode=1
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Test?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Product%20Owner?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Systems%20Engineer?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
     css_selektor: article.article--result
     css_titel: h3
     css_ort: .list-item-location
     weiter_selektor: 'a:-soup-contains("Weiter")'
-    max_seiten: 10
+    max_seiten: 25
     browser: nein
-    standort_hinweis: Bamberg
-    notiz: Nur die ersten 60 Treffer je Suchbegriff (10 Seiten); bei Bedarf max_seiten erhöhen.
 
   - name: Framatome
     aktiv: nein
     karriereseite_url: "https://www.framatome.com/de/karriere/"
     standort_hinweis: Erlangen
+    notiz: "25.12.2026: Stellenseite lehnt automatische Abrufe ab (Access Denied); von Hand prüfen."
 
   - name: Fraunhofer IIS
-    aktiv: nein
-    karriereseite_url: "https://www.iis.fraunhofer.de/de/jobs.html"
+    aktiv: ja
+    # Zentrales Fraunhofer-Stellenportal, Ortssuche Erlangen (enthält auch andere Erlanger Institute, z. B. IISB).
+    karriereseite_url: "https://jobs.fraunhofer.de/search/?q=&locationsearch=Erlangen"
+    css_selektor: tr.data-row
+    css_titel: a.jobTitle-link
+    css_ort: .jobShifttype
     standort_hinweis: Erlangen
-    notiz: "Link noch ungeprüft."
 
   - name: infoteam Software
     aktiv: nein
     karriereseite_url: "https://www.infoteam.de/karriere-bei-infoteam/"
     standort_hinweis: Bubenreuth
+    notiz: "25.12.2026: Stellenliste nicht auslesbar; von Hand prüfen."
 
   - name: Method Park (UL)
     aktiv: nein
     karriereseite_url: "https://www.ul.com/sis/"
     standort_hinweis: Erlangen
-    notiz: "Link führt zur Firmenseite, Karriereseite noch suchen."
+    notiz: "25.12.2026: im UL-Portal keine offene Stelle für Erlangen gefunden."
 
   - name: ASTRUM IT
-    aktiv: nein
-    karriereseite_url: "https://www.astrum-it.de/karriere/warum-astrum-it/"
+    aktiv: ja
+    karriereseite_url: "https://karriere.astrum-it.de/jobs"
+    css_selektor: 'li.w-full:has(a[href*="/jobs/"]):not(:has(a[href*="initiativ"]))'
+    css_titel: 'a[href*="/jobs/"]'
     standort_hinweis: Erlangen
 
   - name: sepp.med
-    aktiv: nein
-    karriereseite_url: "https://www.seppmed.de/karriere/"
+    aktiv: ja
+    karriereseite_url: "https://www.seppmed.de/karriere/jobs/"
+    css_selektor: a.sepp-career-overview-entry
+    css_titel: .sepp-career-overview-entry-heading
+    css_ort: '.sepp-career-overview-entry-info-wrapper:nth-of-type(2)'
     standort_hinweis: Röttenbach
 
   - name: develop group
-    aktiv: nein
-    karriereseite_url: "https://www.develop-group.de/karriere/"
+    aktiv: ja
+    # Zwei Bereiche mit eigenen Stellenseiten (Software-Dienstleistung und SENSO).
+    karriereseite_url:
+      - https://www.develop-group.de/software-services/karriere-software-services
+      - https://www.develop-group.de/branchenloesung-senso/karriere
+    css_selektor: 'div.border-b-3:has(h3)'
+    css_titel: h3
+    css_ort: span.uppercase
     standort_hinweis: Erlangen
 
   - name: "WaveLight (Alcon)"
     aktiv: nein
     karriereseite_url: "https://www.alcon.com/careers/"
     standort_hinweis: "Erlangen"
+    notiz: "25.12.2026: im Alcon-Portal keine offene Stelle für Erlangen gefunden."
 
   - name: "adidas"
-    aktiv: nein
-    karriereseite_url: "https://careers.adidas-group.com/"
+    aktiv: ja
+    karriereseite_url: "https://jobs.adidas-group.com/search/?q=&locationsearch=Herzogenaurach"
+    css_selektor: tr.data-row
+    css_titel: a.jobTitle-link
+    css_ort: span.jobLocation span.jobLocation
     standort_hinweis: "Herzogenaurach"
 
   # ===== 3. Nürnberg und Fürth =====

@@ -249,3 +249,22 @@ def test_parse_phenom():
     jobs, count, total = parse_phenom(html, "https://h/global/en")
     assert (count, total) == (1, 12)
     assert (jobs[0].location, jobs[0].url) == ("Erlangen, Germany", "https://h/global/en/job/P-1")
+
+
+def test_phenom_country_filter():
+    from jobtracker.ats import fetch_ats
+
+    class Fake:
+        def post_json(self, url, payload, check_robots=False):
+            assert (url, check_robots) == ("https://h.de/widgets", True)
+            assert payload["selected_fields"] == {"country": ["Germany"]} and payload["lang"] == "en_global"
+            jobs = [{"title": f"Job {payload['from']}", "jobId": f"P-{payload['from']}", "location": "Erlangen"}]
+
+            class R:
+                def json(self):
+                    return {"refineSearch": {"totalHits": 2, "data": {"jobs": jobs}}}
+
+            return R()
+
+    jobs = fetch_ats(Fake(), "phenom", "h.de/global/en?country=Germany")
+    assert [j.url for j in jobs] == ["https://h.de/global/en/job/P-0", "https://h.de/global/en/job/P-1"]

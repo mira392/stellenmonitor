@@ -89,6 +89,15 @@ PHENOM_MARK = '"eagerLoadRefineSearch":'
 PHENOM_MAX = 3000
 
 
+def _phenom_jobs(postings: list, base: str) -> list[RawJob]:
+    out = []
+    for p in postings:
+        if p.get("title") and p.get("jobId"):
+            loc = "; ".join(p.get("multi_location") or []) or p.get("location")
+            out.append(RawJob(extract._clean(p["title"]), extract._clean(loc), f"{base}/job/{p['jobId']}"))
+    return out
+
+
 def parse_phenom(html: str, base: str) -> tuple[list[RawJob], int, int]:
     """Stellen aus den in die Suchseite eingebetteten Daten -> (Stellen, Anzahl auf der Seite, Gesamtzahl)."""
     i = html.find(PHENOM_MARK)
@@ -96,19 +105,35 @@ def parse_phenom(html: str, base: str) -> tuple[list[RawJob], int, int]:
         raise ValueError("Keine Stellendaten in der Seite gefunden (Aufbau geändert?)")
     data, _ = json.JSONDecoder().raw_decode(html[i + len(PHENOM_MARK):].lstrip())
     postings = data["data"]["jobs"]
-    out = []
-    for p in postings:
-        if p.get("title") and p.get("jobId"):
-            loc = "; ".join(p.get("multi_location") or []) or p.get("location")
-            out.append(RawJob(extract._clean(p["title"]), extract._clean(loc), f"{base}/job/{p['jobId']}"))
-    return out, len(postings), int(data.get("totalHits", 0))
+    return _phenom_jobs(postings, base), len(postings), int(data.get("totalHits", 0))
+
+
+def _phenom_country(client: Client, base: str, country: str) -> list[RawJob]:
+    """Nur ein Land: Such-Schnittstelle der Seite mit Länderfilter, 100 Stellen pro Anfrage."""
+    host = base.split("/")[2]
+    land, sprache = base.split("/")[3:5]
+    out: list[RawJob] = []
+    offset = 0
+    while True:
+        payload = {"ddoKey": "refineSearch", "pageName": "search-results", "lang": f"{sprache}_{land}",
+                   "country": land, "from": offset, "size": 100, "jobs": True, "counts": True,
+                   "keywords": "", "global": True, "selected_fields": {"country": [country]}}
+        res = client.post_json(f"https://{host}/widgets", payload, check_robots=True).json()["refineSearch"]
+        postings = res["data"]["jobs"]
+        out += _phenom_jobs(postings, base)
+        offset += len(postings)
+        if not postings or offset >= int(res.get("totalHits", 0)) or offset >= PHENOM_MAX:
+            return extract.dedupe(out)
 
 
 def _phenom(client: Client, token: str) -> list[RawJob]:
-    """token = 'host/land/sprache', z. B. 'careers.siemens-healthineers.com/global/en'."""
+    """token = 'host/land/sprache', optional mit Länderfilter: '.../global/en?country=Germany'."""
+    token, _, country = token.partition("?country=")
     if not PHENOM_RE.match(token):
         raise ValueError("Phenom-Kennung muss 'host/land/sprache' lauten")
     base = f"https://{token}"
+    if country:
+        return _phenom_country(client, base, country)
     out: list[RawJob] = []
     offset = 0
     while True:
