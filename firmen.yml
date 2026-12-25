@@ -776,50 +776,72 @@ firmen:
 
   # ===== 7. Regensburg und Oberpfalz =====
 
-  - name: Samhammer
-    aktiv: nein
-    karriereseite_url: "https://www.samhammer.de/karriere/"
-    standort_hinweis: Weiden
+  - name: "Samhammer"
+    aktiv: ja
+    ats_typ: personio
+    ats_kennung: "samhammer"
+    standort_hinweis: "Weiden"
 
   - name: "b-plus"
-    aktiv: nein
-    karriereseite_url: "https://www.b-plus.com/de/karriere"
+    aktiv: ja
+    ats_typ: personio
+    ats_kennung: "b-plus"
     standort_hinweis: "Regensburg"
 
   - name: "Maschinenfabrik Reinhausen"
-    aktiv: nein
-    karriereseite_url: "https://www.reinhausen.com/de/karriere"
+    aktiv: ja
+    karriereseite_url: 'https://www.reinhausen.com/de/karriere/jobs'
+    css_selektor: 'tr[data-href]:has(td[data-country="Deutschland"])'
+    css_titel: 'td[data-title]'
+    css_ort: 'td[data-place]'
+    browser: nein
     standort_hinweis: "Regensburg"
+    notiz: "Nur Stellen in Deutschland."
 
   - name: "Krones"
-    aktiv: nein
-    karriereseite_url: "https://www.krones.com/"
+    aktiv: ja
+    karriereseite_url: 'https://jobs.krones.group/de/jobs'
+    css_selektor: 'td.link'
+    browser: nein
     standort_hinweis: "Neutraubling"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "Liste nennt keine Orte; einzelne Stellen können an anderen Krones-Standorten liegen."
 
   - name: "TGW"
-    aktiv: nein
-    karriereseite_url: "https://www.tgw-group.com/de/karriere"
+    aktiv: ja
+    karriereseite_url: 'https://www.tgw-group.com/de/karriere/jobs/'
+    css_selektor: 'a.jobItem:-soup-contains("Regensburg", "Teunz")'
+    css_titel: '.jobListPart:nth-of-type(1)'
+    css_ort: '.jobListPart:nth-of-type(2)'
+    browser: nein
     standort_hinweis: "Regensburg"
+    notiz: "Nur Stellen in Regensburg und Teunz."
 
   - name: "AVL Software and Functions"
     aktiv: nein
-    karriereseite_url: "https://www.avl.com/de-de/karriere"
+    karriereseite_url: 'https://www.avl.com/de-de/karriere'
     standort_hinweis: "Regensburg"
+    notiz: "25.12.2026: nicht angebunden, AVL-Konzern baut Stellen ab."
 
   - name: "Dallmeier"
-    aktiv: nein
-    karriereseite_url: "https://www.dallmeier.com/de/karriere"
+    aktiv: ja
+    karriereseite_url: 'https://www.dallmeier.com/de/ueber-uns/karriere'
+    css_selektor: 'a[title*="Standort Regensburg"]'
+    browser: nein
     standort_hinweis: "Regensburg"
 
   - name: "intive"
-    aktiv: nein
-    karriereseite_url: "https://intive.com/careers"
+    aktiv: ja
+    ats_typ: workday
+    ats_kennung: "intive/wd3/Intive?q=Regensburg"
     standort_hinweis: "Regensburg"
+    notiz: "25.12.2026: derzeit keine Stelle in Regensburg ausgeschrieben."
 
   - name: "GEFASOFT"
-    aktiv: nein
-    karriereseite_url: "https://www.gefasoft.com/de/karriere/"
+    aktiv: ja
+    karriereseite_url: 'https://www.gefasoft.com/stellenangebote/'
+    css_selektor: '.awsm-job-listing-item'
+    css_titel: '.awsm-job-post-title'
+    browser: nein
     standort_hinweis: "Regensburg"
 
   # ===== 8. Freiburg =====

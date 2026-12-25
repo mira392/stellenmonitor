@@ -148,11 +148,12 @@ def _selector_jobs(soup: BeautifulSoup, base: str, sel: str, title_sel: str, loc
     out: list[RawJob] = []
     for el in soup.select(sel):
         a = el if el.name == "a" and el.get("href") else el.find("a", href=True)
-        if not a:
+        href = a["href"] if a else el.get("data-href")   # z. B. anklickbare Tabellenzeilen
+        if not href:
             continue
-        url = _http_url(a["href"], base)
+        url = _http_url(href, base)
         t_el = el.select_one(title_sel) if title_sel else None
-        title = _clean((t_el or a).get_text(" "))
+        title = _clean((t_el or a or el).get_text(" "))
         loc = _clean(el.select_one(loc_sel).get_text(" ")) if loc_sel and el.select_one(loc_sel) else ""
         if title and url:
             out.append(RawJob(title, loc, url))

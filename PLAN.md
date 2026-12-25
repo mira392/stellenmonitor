@@ -9,10 +9,32 @@
 7. GitHub Actions: zweimal täglich (07:00/14:00 Berlin), Commit der Daten, Pages-Deployment
 8. Tests, Probelauf, README
 
-## Stand (16.12.2026)
+## Stand (25.12.2026)
 Schritte 1-8 umgesetzt; Repository und Seite online (mira392/stellenmonitor), Aktionsversionen auf Node 24 angehoben.
 Zeitplan (schedule) ist PAUSIERT bis zur Freigabe durch den Nutzer; nur manuelle Läufe.
-Offen: erster automatischer Lauf nach Zeitplan (Guard Sommer-/Winterzeit) noch nicht beobachtet; weitere Firmen ergänzen.
+
+## Firmenliste nach Regionen (firmen.yml)
+Pro Region: wirtschaftliche Lage prüfen, Abruf einrichten und testen, danach Pause mit Zusammenfassung.
+
+| Region | Status | aktiv | inaktiv |
+|---|---|---|---|
+| 1 Bamberg und Umgebung | eingerichtet | 6 | 3 |
+| 2 Erlangen und Herzogenaurach | eingerichtet | 9 | 4 |
+| 3 Nürnberg und Fürth | eingerichtet | 13 | 6 |
+| 4 Oberfranken | eingerichtet | 10 | 4 |
+| 5 Würzburg und Schweinfurt | eingerichtet | 5 | 2 |
+| 6 München | eingerichtet | 16 | 14 |
+| 7 Regensburg und Oberpfalz | eingerichtet | 8 | 1 |
+| 8 Freiburg | offen (als Nächstes) | 0 | 5 |
+| 9 Hamburg | offen | 0 | 10 |
+| 10 Bern (Schweiz) | offen | 0 | 8 |
+| 11 Weitere Regionen (Thüringen u. a.) | offen | 0 | 1 |
+| 12 Überregional | 2 Firmen aktiv | 2 | 0 |
+
+## Offen
+- Regionen 8-11 abarbeiten.
+- Zeitplan freigeben; erster automatischer Lauf (Guard Sommer-/Winterzeit) noch nicht beobachtet.
+- Über die noch unentschiedenen Firmen aus vorschlaege.md entscheiden.
 
 ## Entscheidungen
 - Passung nur anhand des Titels (Titel, Ort, Link werden erfasst).
