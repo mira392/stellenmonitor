@@ -25,7 +25,7 @@ def haversine_km(lat1, lon1, lat2, lon2) -> float:
 
 @dataclass
 class LocInfo:
-    tier: int = 0            # 1 = im Umkreis, 2 = Wunschstadt, 0 = sonst
+    tier: int = 0            # 1 = im Umkreis, 2 = Wunschstadt oder nahe dabei, 0 = sonst
     remote: bool = False
     known: bool = False      # Ort angegeben
     cities: list[str] = field(default_factory=list)
@@ -40,6 +40,7 @@ class Locator:
         self.coords = {normalize(n): tuple(v) for n, v in cfg["cities"].items()}
         self.display = {normalize(n): n for n in cfg["cities"]}
         self.wish = {normalize(n) for n in cfg.get("wish_cities", [])}
+        self.wish_radius = float(cfg.get("wish_radius_km", 0))
         alias = {normalize(a): normalize(t) for a, t in (cfg.get("aliases") or {}).items()}
         names = {**{n: n for n in self.coords}, **alias}
         # längste Namen zuerst, damit "Frankfurt am Main" vor "Frankfurt" greift
@@ -50,6 +51,11 @@ class Locator:
         )
         self.remote_terms = [normalize(t) for t in cfg.get("remote_terms", [])]
         self.ignore = [normalize(t) for t in cfg.get("ignore_locations", [])]
+
+    def _near_wish(self, city: str) -> bool:
+        return city in self.wish or any(
+            haversine_km(*self.coords[city], *self.coords[w]) <= self.wish_radius for w in self.wish
+        )
 
     def is_ignored(self, location: str) -> bool:
         """Bekannt irrelevante Orte (z. B. Ausland): nicht als 'ohne Koordinaten' melden."""
@@ -74,6 +80,6 @@ class Locator:
             info.distance_km = round(min(dists))
             if min(dists) <= self.radius:
                 info.tier = 1
-            elif any(c in self.wish for c in found):
+            elif any(self._near_wish(c) for c in found):
                 info.tier = 2
         return info

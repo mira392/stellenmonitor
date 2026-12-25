@@ -279,3 +279,11 @@ def test_selector_row_with_data_href():
     html = '<table><tr data-href="/job/1"><td class="t">QA Engineer</td></tr></table>'
     jobs = extract.parse_html(html, "https://x/", "tr[data-href]", "td.t")
     assert jobs == [extract.RawJob("QA Engineer", "", "https://x/job/1")]
+
+
+def test_wish_city_radius():
+    cfg = {"center": {"lat": 49.89, "lon": 10.89}, "radius_km": 10, "wish_cities": ["München"], "wish_radius_km": 15,
+           "cities": {"München": [48.1351, 11.582], "Garching": [48.2489, 11.651], "Augsburg": [48.3705, 10.8978]}}
+    loc = Locator(cfg)
+    assert loc.analyze("Garching").tier == 2
+    assert loc.analyze("Augsburg").tier == 0
