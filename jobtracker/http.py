@@ -86,4 +86,10 @@ class Client:
             if len(buf) > MAX_BYTES:
                 raise ValueError("Antwort zu groß (>8 MB)")
         r._content = bytes(buf)
+        if "charset" not in r.headers.get("content-type", "").lower():
+            try:                       # ohne Angabe nimmt requests Latin-1 an, das zerlegt Umlaute
+                r._content.decode("utf-8")
+                r.encoding = "utf-8"
+            except UnicodeDecodeError:
+                pass
         return r

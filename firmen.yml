@@ -885,55 +885,87 @@ firmen:
   # ===== 9. Hamburg =====
 
   - name: "Airbus"
-    aktiv: nein
-    karriereseite_url: "https://www.airbus.com/en/careers"
+    aktiv: ja
+    ats_typ: workday
+    ats_kennung: "ag/wd3/Airbus?q=Hamburg"
     standort_hinweis: "Hamburg"
+    notiz: "Suche nach Hamburg."
 
   - name: "Löwenstein Medical"
-    aktiv: nein
-    karriereseite_url: "https://loewensteinmedical.com/de-de/karriere/"
+    aktiv: ja
+    karriereseite_url: 'https://loewensteinmedical.com/de-de/karriere/stellenangebote/'
+    css_selektor: 'div.joboffer_inner'
+    css_titel: 'a.stretched-link'
+    css_ort: '.job_standort'
+    weiter_selektor: 'li.page-item.active + li a.page-link'
+    max_seiten: 20
+    browser: nein
     standort_hinweis: "Hamburg"
+    notiz: "Stellen an allen Standorten."
 
   - name: "VINCORION"
-    aktiv: nein
-    karriereseite_url: "https://www.vincorion.com/de/karriere/"
+    aktiv: ja
+    karriereseite_url: 'https://vincorion.com/karriere-2/'
+    css_selektor: 'tr.bite-jobs-list-body-row'
+    css_titel: 'a.bite-jobs-list-link'
+    css_ort: '.bite-jobs-list--custom_api_standort'
+    browser: ja
     standort_hinweis: "Wedel"
 
   - name: "PPI"
-    aktiv: nein
-    karriereseite_url: "https://www.ppi.de/karriere/"
+    aktiv: ja
+    karriereseite_url: 'https://www.ppi-group.eu/de/karriere/jobfinder.html'
+    css_selektor: 'a.card-link[href*="/ausschreibung/"]'
+    css_titel: 'h4'
+    weiter_selektor: 'li.page-item.active + li a.page-link'
+    max_seiten: 10
+    browser: nein
     standort_hinweis: "Hamburg"
 
   - name: "seca"
-    aktiv: nein
-    karriereseite_url: "https://www.seca.com/"
+    aktiv: ja
+    karriereseite_url: 'https://career.seca.com/stellenangebote.html'
+    css_selektor: 'a[href*="-de-j"], a[href*="-eng-j"]'
+    weiter_selektor: 'a:-soup-contains("weiter")'
+    max_seiten: 10
+    browser: ja
     standort_hinweis: "Hamburg"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
 
   - name: "WEINMANN Emergency"
-    aktiv: nein
-    karriereseite_url: "https://www.weinmann-emergency.com/de/karriere"
+    aktiv: ja
+    karriereseite_url: 'https://www.weinmann-emergency.com/de/karriere/stellenangebote'
+    css_selektor: 'ul.job-list li'
+    css_titel: '.title'
+    css_ort: '.details'
+    browser: nein
     standort_hinweis: "Hamburg"
 
   - name: "kumkeo"
-    aktiv: nein
-    karriereseite_url: "https://kumkeo.de/karriere/"
+    aktiv: ja
+    karriereseite_url: 'https://ebs-group.io/karriere'
+    css_selektor: 'a[href*="/stellenanzeige/"]'
+    css_titel: 'h3'
+    browser: nein
     standort_hinweis: "Hamburg"
+    notiz: "Gehört jetzt zur EBS-Gruppe."
 
   - name: "Lufthansa Technik"
-    aktiv: nein
-    karriereseite_url: "https://www.lufthansa-technik.com/de/karriere"
+    aktiv: ja
+    feed_url: 'https://api-apply.lufthansagroup.careers/search/?data=%7B%22LanguageCode%22%3A%22DE%22%2C%22SearchParameters%22%3A%7B%22FirstItem%22%3A1%2C%22CountItem%22%3A2000%2C%22MatchedObjectDescriptor%22%3A%5B%22PositionTitle%22%2C%22PositionURI%22%2C%22PositionLocation.CityName%22%2C%22PositionLocation.CountryName%22%5D%7D%2C%22SearchCriteria%22%3A%5B%7B%22CriterionName%22%3A%22ParentOrganization%22%2C%22CriterionValue%22%3A%5B%223085%22%2C%225424%22%2C%22772%22%2C%225919%22%2C%226003%22%2C%225741%22%2C%225739%22%2C%225953%22%2C%225742%22%2C%223196%22%2C%225303%22%2C%22339%22%2C%225984%22%2C%225908%22%2C%225436%22%2C%229210%22%2C%225933%22%2C%225920%22%2C%225962%22%2C%229220%22%2C%225437%22%2C%229239%22%2C%229395%22%2C%229231%22%2C%229245%22%2C%225854%22%2C%229746%22%2C%229759%22%2C%225943%22%5D%7D%2C%7B%22CriterionName%22%3A%22PublicationChannel.Code%22%2C%22CriterionValue%22%3A%5B%2212%22%5D%7D%5D%7D'
     standort_hinweis: "Hamburg"
+    notiz: "Schnittstelle des Lufthansa-Stellenmarkts, Lufthansa Technik samt Töchtern."
 
   - name: "Jungheinrich"
     aktiv: nein
-    karriereseite_url: "https://www.jungheinrich.com/karriere"
+    karriereseite_url: 'https://www.jungheinrich.com/karriere'
     standort_hinweis: "Hamburg"
+    notiz: "25.12.2026: nicht angebunden, Stellenabbau und gesenkte Prognose."
 
   - name: "Dräger"
     aktiv: nein
-    karriereseite_url: "https://www.draeger.com/de_de/Careers"
+    karriereseite_url: 'https://www.draeger.com/de_de/Careers'
     standort_hinweis: "Lübeck / Hamburg"
+    notiz: "25.12.2026: Seite sperrt automatische Abrufe (403); von Hand prüfen."
 
   # ===== 10. Bern (Schweiz) =====
 

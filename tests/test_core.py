@@ -287,3 +287,15 @@ def test_wish_city_radius():
     loc = Locator(cfg)
     assert loc.analyze("Garching").tier == 2
     assert loc.analyze("Augsburg").tier == 0
+
+
+def test_parse_json_matched_object_descriptor():
+    data = {"SearchResultItems": [{"MatchedObjectDescriptor": {
+        "PositionTitle": "QA Engineer", "PositionURI": "https://x/1",
+        "PositionLocation": [{"CountryName": "Deutschland", "CityName": "Hamburg"}]}}]}
+    assert extract.parse_json(json.dumps(data)) == [extract.RawJob("QA Engineer", "Hamburg", "https://x/1")]
+
+
+def test_selector_ignores_screenreader_text():
+    html = '<ul><li><a href="/job/1">QA Engineer<span class="bite-sr-only"> (neuer Tab)</span></a></li></ul>'
+    assert extract.parse_html(html, "https://x/", "li")[0].title == "QA Engineer"

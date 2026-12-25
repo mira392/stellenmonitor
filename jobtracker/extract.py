@@ -10,9 +10,9 @@ from defusedxml import ElementTree as ET
 
 from .models import RawJob
 
-TITLE_KEYS = ("title", "name", "jobtitle", "job_title", "text", "position")
-URL_KEYS = ("absolute_url", "hostedurl", "applyurl", "url", "link", "joburl", "careers_url", "href")
-LOC_KEYS = ("location", "locations", "city", "office", "joblocation", "standort", "ort")
+TITLE_KEYS = ("title", "name", "jobtitle", "job_title", "text", "position", "positiontitle")
+URL_KEYS = ("absolute_url", "hostedurl", "applyurl", "url", "link", "joburl", "careers_url", "href", "positionuri")
+LOC_KEYS = ("location", "locations", "city", "office", "joblocation", "standort", "ort", "positionlocation")
 
 
 def _clean(s) -> str:
@@ -32,6 +32,8 @@ def _loc_str(v) -> str:
     if isinstance(v, str):
         return _clean(v)
     if isinstance(v, dict):
+        if isinstance(v.get("CityName"), str):   # milch & zucker (z. B. Lufthansa)
+            return _clean(v["CityName"])
         parts = [v.get(k) for k in ("name", "city", "addresslocality", "region", "country")
                  if isinstance(v.get(k), str)]
         parts += [v[k] for k in v if k.lower() in ("city", "addresslocality") and isinstance(v[k], str)]
@@ -53,8 +55,9 @@ def _walk_json(obj, base: str, out: list[RawJob]) -> None:
     if isinstance(obj, list):
         for item in obj:
             if isinstance(item, dict):
-                if isinstance(item.get("item"), dict):   # schema.org DataFeed: Stelle steckt in "item"
-                    item = item["item"]
+                for huelle in ("item", "MatchedObjectDescriptor"):   # Stelle steckt eine Ebene tiefer
+                    if isinstance(item.get(huelle), dict):
+                        item = item[huelle]
                 low = {str(k).lower(): v for k, v in item.items()}
                 title = next((_clean(low[k]) for k in TITLE_KEYS if isinstance(low.get(k), str) and low[k].strip()), "")
                 url = next((_http_url(low[k], base) for k in URL_KEYS if isinstance(low.get(k), str) and _http_url(low[k], base)), "")
@@ -154,6 +157,8 @@ def _selector_jobs(soup: BeautifulSoup, base: str, sel: str, title_sel: str, loc
         if not href:
             continue
         url = _http_url(href, base)
+        for hidden in el.select("[class*=sr-only]"):   # "(öffnet in neuem Tab)" u. Ä.
+            hidden.extract()
         t_el = el.select_one(title_sel) if title_sel else None
         title = _clean((t_el or a or el).get_text(" "))
         loc = _clean(el.select_one(loc_sel).get_text(" ")) if loc_sel and el.select_one(loc_sel) else ""
