@@ -169,6 +169,16 @@ firmen:
     karriereseite_url: "https://www.develop-group.de/karriere/"
     standort_hinweis: Erlangen
 
+  - name: "WaveLight (Alcon)"
+    aktiv: nein
+    karriereseite_url: "https://www.alcon.com/careers/"
+    standort_hinweis: "Erlangen"
+
+  - name: "adidas"
+    aktiv: nein
+    karriereseite_url: "https://careers.adidas-group.com/"
+    standort_hinweis: "Herzogenaurach"
+
   # ===== 3. Nürnberg und Fürth =====
 
   - name: DATEV
@@ -282,6 +292,17 @@ firmen:
     standort_hinweis: "Nürnberg"
     notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
 
+  - name: "ebm-papst"
+    aktiv: nein
+    karriereseite_url: "https://www.ebmpapst.com/de/de/company/career.html"
+    standort_hinweis: "Nürnberg"
+
+  - name: "TÜV Rheinland"
+    aktiv: nein
+    karriereseite_url: "https://www.tuv.com/"
+    standort_hinweis: "Nürnberg"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
   # ===== 4. Oberfranken (Coburg, Bayreuth, Kulmbach) =====
 
   - name: HUK-COBURG
@@ -365,6 +386,11 @@ firmen:
     standort_hinweis: "Neustadt bei Coburg"
     notiz: "Link noch ungeprüft."
 
+  - name: "Lamilux"
+    aktiv: nein
+    karriereseite_url: "https://www.lamilux.de/karriere.html"
+    standort_hinweis: "Rehau"
+
   # ===== 5. Würzburg und Schweinfurt =====
 
   - name: Garmin Würzburg
@@ -391,6 +417,17 @@ firmen:
   - name: "Infosim"
     aktiv: nein
     karriereseite_url: "https://www.infosim.net/career/"
+    standort_hinweis: "Würzburg"
+
+  - name: "Uponor (GF)"
+    aktiv: nein
+    karriereseite_url: "https://www.uponor.com/"
+    standort_hinweis: "Haßfurt"
+    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+
+  - name: "Koenig & Bauer"
+    aktiv: nein
+    karriereseite_url: "https://www.koenig-bauer.com/de/karriere/"
     standort_hinweis: "Würzburg"
 
   # ===== 6. München =====
@@ -683,6 +720,11 @@ firmen:
     aktiv: nein
     karriereseite_url: "https://www.jungheinrich.com/karriere"
     standort_hinweis: "Hamburg"
+
+  - name: "Dräger"
+    aktiv: nein
+    karriereseite_url: "https://www.draeger.com/de_de/Careers"
+    standort_hinweis: "Lübeck / Hamburg"
 
   # ===== 10. Bern (Schweiz) =====
 
