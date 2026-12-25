@@ -27,12 +27,12 @@ Pro Region: wirtschaftliche Lage prüfen, Abruf einrichten und testen, danach Pa
 | 7 Regensburg und Oberpfalz | eingerichtet | 8 | 1 |
 | 8 Freiburg | eingerichtet | 4 | 1 |
 | 9 Hamburg | eingerichtet | 8 | 2 |
-| 10 Bern (Schweiz) | offen (als Nächstes) | 0 | 8 |
-| 11 Weitere Regionen (Thüringen u. a.) | offen | 0 | 1 |
+| 10 Bern (Schweiz) | eingerichtet | 6 | 2 |
+| 11 Weitere Regionen (Thüringen u. a.) | offen (als Nächstes) | 0 | 1 |
 | 12 Überregional | 2 Firmen aktiv | 2 | 0 |
 
 ## Offen
-- Regionen 10-11 abarbeiten.
+- Region 11 abarbeiten.
 - Zeitplan freigeben; erster automatischer Lauf (Guard Sommer-/Winterzeit) noch nicht beobachtet.
 - Über die noch unentschiedenen Firmen aus vorschlaege.md entscheiden.
 

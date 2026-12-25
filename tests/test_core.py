@@ -299,3 +299,18 @@ def test_parse_json_matched_object_descriptor():
 def test_selector_ignores_screenreader_text():
     html = '<ul><li><a href="/job/1">QA Engineer<span class="bite-sr-only"> (neuer Tab)</span></a></li></ul>'
     assert extract.parse_html(html, "https://x/", "li")[0].title == "QA Engineer"
+
+
+def test_workday_location_from_path():
+    from jobtracker.ats import fetch_ats
+
+    class Antwort:
+        def json(self):
+            return {"total": 1, "jobPostings": [
+                {"title": "QA Engineer", "locationsText": "2 Standorte", "externalPath": "/job/Bern/QA_1"}]}
+
+    class Fake:
+        def post_json(self, url, payload):
+            return Antwort()
+
+    assert fetch_ats(Fake(), "workday", "a/wd3/b")[0].location == "Bern (2 Standorte)"

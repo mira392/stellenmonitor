@@ -12,7 +12,7 @@
 #                        - https://firma.de/jobs?q=qa
 #   feed_url           JSON-, RSS- oder XML-Feed der Stellen (wird bevorzugt)
 #   ats_typ            greenhouse | lever | personio | smartrecruiters | recruitee | workday |
-#                      successfactors-sitemap | phenom
+#                      successfactors-sitemap | phenom | b-ite
 #   ats_kennung        Firmenteil der ATS-Adresse, z. B. "firma" bei firma.jobs.personio.de
 #   css_selektor       Optional: CSS-Selektor, der jede Stelle als Container wählt
 #   css_titel          Optional: Selektor für den Titel innerhalb des Containers
@@ -970,46 +970,63 @@ firmen:
   # ===== 10. Bern (Schweiz) =====
 
   - name: "ti&m"
-    aktiv: nein
-    karriereseite_url: "https://www.ti8m.com/de/career"
+    aktiv: ja
+    karriereseite_url: 'https://career.ti8m.com/?lang=de'
+    css_selektor: 'div.job'
+    css_titel: '.title'
+    css_ort: '.location'
     standort_hinweis: "Bern"
 
   - name: "Akros"
-    aktiv: nein
-    karriereseite_url: "https://www.akros.ch/"
+    aktiv: ja
+    karriereseite_url: 'https://www.akros.ch/jobs/'
+    css_selektor: 'tr:has(a[href$="/bern/"]), tr:has(a[href$="/biel/"])'
+    css_titel: 'td:first-of-type'
+    browser: nein
     standort_hinweis: "Bern"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "Nur Stellen mit Arbeitsort Bern oder Biel."
 
   - name: "bruederlinpartner"
     aktiv: nein
-    karriereseite_url: "https://www.bruederlinpartner.ch/"
+    karriereseite_url: 'https://www.bruederlinpartner.ch/'
     standort_hinweis: "Bern"
+    notiz: "25.12.2026: Personalvermittlung ohne eigene Stellenliste."
 
   - name: "SBB"
     aktiv: nein
-    karriereseite_url: "https://company.sbb.ch/de/jobs-karriere.html"
+    karriereseite_url: 'https://jobs.sbb.ch/'
     standort_hinweis: "Bern"
+    notiz: "25.12.2026: Jobportal sperrt automatische Abrufe (403); von Hand prüfen."
 
   - name: "Ypsomed"
-    aktiv: nein
-    karriereseite_url: "https://www.ypsomed.com/de/karriere.html"
+    aktiv: ja
+    karriereseite_url: 'https://careers.ypsomed.com/ypsomed/de/professional'
+    css_selektor: 'div.jobrow'
+    css_titel: '.jobtitle'
+    css_ort: '.jobcountry'
+    browser: ja
     standort_hinweis: "Burgdorf bei Bern"
 
   - name: "Haag-Streit"
-    aktiv: nein
-    karriereseite_url: "https://haag-streit.com/"
+    aktiv: ja
+    ats_typ: b-ite
+    ats_kennung: "7deda6e52e107d2db8ba0a1132b048b155e7f7df"
     standort_hinweis: "Köniz"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "Alle Standorte."
 
   - name: "Swisscom"
-    aktiv: nein
-    karriereseite_url: "https://www.swisscom.ch/de/about/karriere.html"
+    aktiv: ja
+    ats_typ: workday
+    ats_kennung: "swisscom/wd103/SwisscomExternalCareers?q=Bern"
     standort_hinweis: "Bern"
-    notiz: "Link noch ungeprüft."
+    notiz: "Suche nach Bern."
 
   - name: "BLS"
-    aktiv: nein
-    karriereseite_url: "https://www.bls.ch/de/unternehmen/jobs-und-karriere"
+    aktiv: ja
+    karriereseite_url: 'https://jobs.bls.ch/'
+    css_selektor: 'a.job__link'
+    css_titel: '.job__subtitle'
+    css_ort: '.job__lead'
     standort_hinweis: "Bern"
 
   # ===== 11. Weitere Regionen (Thüringen u. a.) =====

@@ -11,7 +11,7 @@ from .models import RawJob
 
 TOKEN_RE = re.compile(r"^[A-Za-z0-9_.-]{1,80}$")
 WORKDAY_RE = re.compile(r"^([A-Za-z0-9_-]{1,60})/(wd\d{1,3})/([A-Za-z0-9_-]{1,80})$")
-SUPPORTED = ("greenhouse", "lever", "personio", "smartrecruiters", "recruitee", "workday", "successfactors-sitemap", "phenom")
+SUPPORTED = ("greenhouse", "lever", "personio", "smartrecruiters", "recruitee", "workday", "successfactors-sitemap", "phenom", "b-ite")
 WORKDAY_PAGE = 20      # Workday liefert höchstens 20 pro Anfrage
 WORKDAY_MAX = 3000
 
@@ -36,8 +36,11 @@ def _workday(client: Client, token: str) -> list[RawJob]:
         postings = data.get("jobPostings", [])
         for p in postings:
             if p.get("title") and p.get("externalPath"):
-                out.append(RawJob(extract._clean(p["title"]), extract._clean(p.get("locationsText")),
-                                  f"{base}/de-DE/{site}{p['externalPath']}"))
+                loc = extract._clean(p.get("locationsText"))
+                if re.fullmatch(r"\d+ (Standorte|Locations)", loc):   # dann den Hauptort aus dem Pfad '/job/Ort/...' nehmen
+                    parts = p["externalPath"].split("/")
+                    loc = f"{unquote(parts[2]).replace('-', ' ')} ({loc})" if len(parts) > 3 else loc
+                out.append(RawJob(extract._clean(p["title"]), loc, f"{base}/de-DE/{site}{p['externalPath']}"))
         offset += WORKDAY_PAGE
         if not postings or offset >= total or offset >= WORKDAY_MAX:
             return out
@@ -88,6 +91,19 @@ def _sf_sitemap(client: Client, host: str) -> list[RawJob]:
         title, loc = parse_sf_slug(m.group(1))
         out.append(RawJob(title, loc, url))
     return out
+
+
+BITE_RE = re.compile(r"^[0-9a-f]{40}$")
+
+
+def _bite(client: Client, key: str) -> list[RawJob]:
+    """b-ite-Stellenliste; key = 40-stelliger Schlüssel, den die Karriereseite mitschickt."""
+    if not BITE_RE.match(key):
+        raise ValueError("b-ite-Kennung muss aus 40 Hex-Zeichen bestehen")
+    data = client.post_json("https://jobs.b-ite.com/api/v1/postings/search",
+                            {"key": key, "channel": 0, "locale": "de", "page": {"offset": 0, "num": 1000}, "filter": {}}).json()
+    return [RawJob(extract._clean(p["title"]), extract._clean(p.get("jobSite")), p["url"])
+            for p in data.get("jobPostings", []) if p.get("title") and str(p.get("url", "")).startswith("https://")]
 
 
 PHENOM_RE = re.compile(r"^[A-Za-z0-9.-]{1,80}(/[A-Za-z]{2,10}){2}$")
@@ -155,6 +171,8 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
         raise ValueError(f"ats_typ '{typ}' unbekannt (erlaubt: {', '.join(SUPPORTED)})")
     if typ == "workday":
         return _workday(client, token)
+    if typ == "b-ite":
+        return _bite(client, token)
     if typ == "phenom":
         return _phenom(client, token)
     query = ""
