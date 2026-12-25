@@ -53,6 +53,8 @@ def _walk_json(obj, base: str, out: list[RawJob]) -> None:
     if isinstance(obj, list):
         for item in obj:
             if isinstance(item, dict):
+                if isinstance(item.get("item"), dict):   # schema.org DataFeed: Stelle steckt in "item"
+                    item = item["item"]
                 low = {str(k).lower(): v for k, v in item.items()}
                 title = next((_clean(low[k]) for k in TITLE_KEYS if isinstance(low.get(k), str) and low[k].strip()), "")
                 url = next((_http_url(low[k], base) for k in URL_KEYS if isinstance(low.get(k), str) and _http_url(low[k], base)), "")

@@ -848,28 +848,39 @@ firmen:
 
   - name: "Haufe Group"
     aktiv: nein
-    karriereseite_url: "https://www.haufegroup.com/de/karriere"
+    karriereseite_url: 'https://jobs.haufegroup.com/'
     standort_hinweis: "Freiburg"
+    notiz: "25.12.2026: Jobportal sperrt automatische Abrufe (403); von Hand prüfen."
 
   - name: "NewTec"
-    aktiv: nein
-    karriereseite_url: "https://www.newtec.de/karriere/"
+    aktiv: ja
+    feed_url: "https://career.newtec.de/jobs.feed.json"
     standort_hinweis: "Freiburg"
 
   - name: "Testo"
-    aktiv: nein
-    karriereseite_url: "https://www.testo.com/de-DE/unternehmen/karriere"
+    aktiv: ja
+    karriereseite_url: 'https://jobs.testo.com/index'
+    css_selektor: 'td.index-job-portal-title-link'
+    weiter_selektor: 'a[rel=next]'
+    max_seiten: 10
+    browser: nein
     standort_hinweis: "Titisee-Neustadt"
 
   - name: "embeX"
-    aktiv: nein
-    karriereseite_url: "https://www.embex.de/karriere/"
+    aktiv: ja
+    karriereseite_url: 'https://embex-engineering.softgarden.io/de/widgets/jobs'
+    css_selektor: 'div.matchElement[id^="job_id_"]'
+    css_titel: '.title'
+    css_ort: '.location-view-item'
+    browser: nein
     standort_hinweis: "Freiburg"
 
   - name: "Endress+Hauser"
-    aktiv: nein
-    karriereseite_url: "https://www.careers.endress.com/"
+    aktiv: ja
+    ats_typ: successfactors-sitemap
+    ats_kennung: "careers.endress.com/Germany"
     standort_hinweis: "Maulburg"
+    notiz: "Nur Stellen in Deutschland."
 
   # ===== 9. Hamburg =====
 

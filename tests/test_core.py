@@ -268,3 +268,14 @@ def test_phenom_country_filter():
 
     jobs = fetch_ats(Fake(), "phenom", "h.de/global/en?country=Germany")
     assert [j.url for j in jobs] == ["https://h.de/global/en/job/P-0", "https://h.de/global/en/job/P-1"]
+
+
+def test_parse_json_schema_datafeed():
+    data = {"dataFeedElement": [{"@type": "DataFeedItem", "item": {"title": "QA Engineer", "url": "https://x/1"}}]}
+    assert extract.parse_json(json.dumps(data)) == [extract.RawJob("QA Engineer", "", "https://x/1")]
+
+
+def test_selector_row_with_data_href():
+    html = '<table><tr data-href="/job/1"><td class="t">QA Engineer</td></tr></table>'
+    jobs = extract.parse_html(html, "https://x/", "tr[data-href]", "td.t")
+    assert jobs == [extract.RawJob("QA Engineer", "", "https://x/job/1")]

@@ -68,15 +68,20 @@ def parse_sf_slug(slug: str) -> tuple[str, str]:
 
 
 def _sf_sitemap(client: Client, host: str) -> list[RawJob]:
-    """Stellen aus der sitemap.xml einer SuccessFactors-Karriereseite (host = 'jobs.firma.de')."""
+    """Stellen aus der sitemap.xml einer SuccessFactors-Karriereseite (host = 'jobs.firma.de').
+
+    Mit 'jobs.firma.de/Germany' nur Stellen unter diesem Länderpfad.
+    """
+    host, _, country = host.partition("/")
     root = extract.ET.fromstring(client.get(f"https://{host}/sitemap.xml", check_robots=False).content)
+    prefix = re.escape(country) + "/" if country else ""
     seen: set[str] = set()
     out: list[RawJob] = []
     for el in root.iter():
         if not (isinstance(el.tag, str) and el.tag.endswith("loc") and el.text):
             continue
         url = el.text.strip()
-        m = re.match(rf"^https://{re.escape(host)}/job/([^/]+)/([^/]+)/?$", url)
+        m = re.match(rf"^https://{re.escape(host)}/{prefix}job/([^/]+)/([^/]+)/?$", url)
         if not m or m.group(2) in seen:
             continue
         seen.add(m.group(2))
@@ -156,10 +161,13 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
     if typ == "smartrecruiters":   # optionaler Filter: 'Firma?country=de&city=Nürnberg'
         token, _, filt = token.partition("?")
         query = "".join(f"&{k}={quote(v)}" for k, v in parse_qsl(filt) if k in ("country", "city"))
+    if typ == "successfactors-sitemap":
+        host, _, country = token.partition("/")
+        if not TOKEN_RE.match(host) or (country and not TOKEN_RE.match(country)):
+            raise ValueError(f"ats_kennung '{token}' ungültig")
+        return _sf_sitemap(client, token)
     if not TOKEN_RE.match(token):
         raise ValueError(f"ats_kennung '{token}' ungültig")
-    if typ == "successfactors-sitemap":
-        return _sf_sitemap(client, token)
     # Öffentliche API-Endpunkte der Anbieter: kein robots-Check nötig (keine HTML-Seiten)
     get = lambda url: client.get(url, check_robots=False)
 
