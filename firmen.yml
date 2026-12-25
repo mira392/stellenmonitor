@@ -44,41 +44,63 @@ firmen:
     standort_hinweis: Höchstadt a. d. Aisch
 
   - name: Trench Germany
-    aktiv: nein
-    karriereseite_url: "https://trench-group.com/careers/"
+    aktiv: ja
+    # Cornerstone-Portal (JavaScript) -> Browser nötig. Ortsfilter Bamberg in der URL.
+    karriereseite_url: "https://trench.csod.com/ux/ats/careersite/1/home?c=trench&country=de&city=bamberg"
+    css_selektor: 'a[href*="/requisition/"]'
+    browser: ja
     standort_hinweis: Bamberg
 
   - name: RZB Leuchten
-    aktiv: nein
-    karriereseite_url: "https://www.rzb.de/karriere/"
+    aktiv: ja
+    # Eigenes Karriereportal (rzb.de selbst lehnt automatische Abrufe ab).
+    karriereseite_url:
+      - https://karriere-im-licht.de/jobs
+      - https://karriere-im-licht.de/jobs?tms-page=2
+      - https://karriere-im-licht.de/jobs?tms-page=3
+    css_selektor: li.tms-jobfeed-item
+    css_titel: .tms-jobfeed-item--title
+    css_ort: .tms-jobfeed-item--location
+    browser: ja
     standort_hinweis: Bamberg
 
   - name: Stadtwerke Bamberg
     aktiv: nein
-    karriereseite_url: "https://www.stadtwerke-bamberg.de/karriere"
+    karriereseite_url: "https://www.stadtwerke-bamberg.de/karriere/offene-stellen"
     standort_hinweis: Bamberg
+    notiz: "25.12.2026: außer Initiativbewerbung und Ausbildung keine Stellenliste gefunden."
 
   - name: Softway
-    aktiv: nein
-    karriereseite_url: "https://www.softway.de/karriere/"
+    aktiv: ja
+    karriereseite_url: https://www.softway.de/stellenangebote/
+    css_selektor: 'div.sameheightbox div.item:has(a[href*="/stellenangebot/"]):not(:has(a[href*="initiativ"]))'
+    css_titel: div.h3
+    browser: nein
     standort_hinweis: Hirschaid
 
   - name: SPL Powerlines
-    aktiv: nein
-    karriereseite_url: "https://www.spl-powerlines.com/de/karriere/"
+    aktiv: ja
+    # Bewerberportal der Powerlines Group (alle Länder), 10 Stellen pro Seite.
+    karriereseite_url: "https://jobs.powerlines-group.com/Jobs/1?lang=ger"
+    css_selektor: 'tr:has(a[href*="/Description/"])'
+    css_titel: 'a[href*="/Description/"]'
+    css_ort: .tableaslist_element_26475
+    weiter_selektor: a.load-next
+    max_seiten: 12
+    browser: ja
     standort_hinweis: Forchheim
-    notiz: "Link noch ungeprüft."
 
   - name: "Klar Automation"
     aktiv: nein
     karriereseite_url: "https://www.klar-automation.de/karriere/"
     standort_hinweis: "Lonnerstadt"
-    notiz: "Link noch ungeprüft."
+    notiz: "Website untersagt automatische Abrufe (robots.txt); von Hand prüfen."
 
   - name: "Novatech IT"
     aktiv: nein
-    karriereseite_url: "https://www.novatech-it.de/karriere/"
+    karriereseite_url: "https://www.novatech-it.de/karriere"
     standort_hinweis: "Bamberg"
+    notiz: "25.12.2026: keine Stellen ausgeschrieben, nur Initiativbewerbung."
 
   # ===== 2. Erlangen und Herzogenaurach (inkl. Bubenreuth, Röttenbach) =====
 
