@@ -325,6 +325,21 @@ firmen:
     standort_hinweis: "Nürnberg"
     notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
 
+  - name: Deutsche Bahn
+    aktiv: ja
+    # db.jobs (JavaScript). Nur Nürnberg mit den Suchworten "Ingenieur" und "Projektleiter", 20 Treffer pro Seite.
+    karriereseite_url:
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Ingenieur&pageNum=0"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Ingenieur&pageNum=1"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Ingenieur&pageNum=2"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Projektleiter&pageNum=0"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Projektleiter&pageNum=1"
+    css_selektor: a.m-search-hit
+    css_titel: .m-search-hit__title-text
+    css_ort: li.m-search-hit__item
+    browser: ja
+    standort_hinweis: Nürnberg
+
   # ===== 4. Oberfranken (Coburg, Bayreuth, Kulmbach) =====
 
   - name: HUK-COBURG

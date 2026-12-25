@@ -44,7 +44,11 @@ class Browser:
         ctx = self._browser.new_context(user_agent=USER_AGENT, locale="de-DE")
         try:
             page = ctx.new_page()
-            page.goto(url, wait_until="networkidle", timeout=45000)
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            try:
+                page.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:  # manche Seiten (z. B. db.jobs) werden nie ruhig
+                pass
             page.wait_for_timeout(1500)
             return page.content()
         finally:
