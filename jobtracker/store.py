@@ -45,9 +45,13 @@ def merge_company(store: dict, company: str, found: list[dict], today: str, base
                 "company": company, "title": f["title"], "location": f["location"], "url": f["url"],
                 "first_seen": today, "last_seen": today, "status": "offen", "baseline": baseline,
             }
+            if f.get("posted"):
+                store[jid]["posted"] = f["posted"]
             stats["new"] += 1
         else:
             cur.update(title=f["title"], location=f["location"], url=f["url"], last_seen=today)
+            if f.get("posted"):
+                cur["posted"] = f["posted"]
             if cur["status"] == "geschlossen":
                 cur["status"] = "offen"
                 cur.pop("closed_at", None)

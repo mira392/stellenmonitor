@@ -5,10 +5,11 @@ from dataclasses import dataclass, field
 
 @dataclass(frozen=True)
 class RawJob:
-    """Eine vom Abruf gelieferte Stelle (nur Titel, Ort, Link)."""
+    """Eine vom Abruf gelieferte Stelle (Titel, Ort, Link, wenn bekannt Veröffentlichungsdatum)."""
     title: str
     location: str
     url: str
+    posted: str = field(default="", compare=False)   # JJJJ-MM-TT, leer = Quelle nennt keines
 
 
 @dataclass

@@ -108,3 +108,4 @@ minus:
 thresholds:
   hoch: 4
   mittel: 1
+  max_alter_tage: 61   # älter als 2 Monate: Passung "niedrig"

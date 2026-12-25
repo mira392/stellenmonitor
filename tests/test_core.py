@@ -314,3 +314,21 @@ def test_workday_location_from_path():
             return Antwort()
 
     assert fetch_ats(Fake(), "workday", "a/wd3/b")[0].location == "Bern (2 Standorte)"
+
+
+def test_posting_date_is_read():
+    assert extract.parse_date("2026-09-01T10:00:00+02:00") == "2026-09-01"
+    assert extract.parse_date("Tue, 01 Sep 2026 10:00:00 GMT") == "2026-09-01"
+    assert extract.parse_date("Posted 30+ Days Ago") == ""
+    data = [{"title": "QA Engineer", "url": "https://x/1", "datePosted": "2026-09-01"}]
+    assert extract.parse_json(json.dumps(data))[0].posted == "2026-09-01"
+
+
+def test_old_jobs_are_low_priority():
+    from datetime import date, timedelta
+    scorer = Scorer({"plus": {"*test": 4}, "thresholds": {"hoch": 4, "max_alter_tage": 61}}, {})
+    loc = Locator({"center": {"lat": 0, "lon": 0}, "cities": {"X": [0, 0]}})
+    base = {"title": "Tester", "location": "", "first_seen": date.today().isoformat()}
+    assert enrich(base, scorer, loc, "")["fit"] == "hoch"
+    old = enrich({**base, "posted": (date.today() - timedelta(days=90)).isoformat()}, scorer, loc, "")
+    assert old["fit"] == "niedrig" and old["old"]

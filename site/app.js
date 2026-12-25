@@ -65,6 +65,7 @@ function render() {
     const tr = el("tr", { class: (isNew(j) ? "new " : "") + (j.status === "geschlossen" ? "closed" : "") });
     const t = el("td", { class: "title" });
     if (isNew(j)) t.append(badge("b-new", "NEU"));
+    if (j.old) t.append(badge("b-misc", "älter als 2 Monate", j.posted ? "veröffentlicht am " + fmtDate(j.posted) : "erstmals gefunden am " + fmtDate(j.first_seen)));
     t.append(el("a", { href: safeUrl(j.url), target: "_blank", rel: "noopener noreferrer", text: j.title }));
     if (j.status === "geschlossen") t.append(badge("b-misc", "geschlossen " + fmtDate(j.closed_at)));
 

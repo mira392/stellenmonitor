@@ -5,7 +5,7 @@ import argparse
 import os
 import re
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from .browser import Browser
@@ -52,9 +52,14 @@ def enrich(job: dict, scorer: Scorer, locator: Locator, hint: str) -> dict | Non
         return None
     points, fit, hits = scorer.score(job["title"])
     loc = locator.analyze(job["location"], job["title"], hint)
+    # Alter ab Veröffentlichung; nennt die Quelle kein Datum, ab dem ersten Fund
+    since = job.get("posted") or job.get("first_seen")
+    old = bool(scorer.max_alter and since and (date.today() - date.fromisoformat(since)).days > scorer.max_alter)
+    if old:
+        fit, hits = "niedrig", hits + ["älter als 2 Monate"]
     return {
         **job,
-        "score": points, "fit": fit, "hits": hits,
+        "score": points, "fit": fit, "hits": hits, "old": old,
         "loc_tier": loc.tier, "remote": loc.remote, "loc_known": loc.known,
         "distance_km": loc.distance_km,
     }
@@ -129,7 +134,7 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
                     if scorer.is_excluded(r.title):
                         continue
                     found.append({"id": job_id(c.name, r.url), "title": r.title,
-                                  "location": r.location, "url": r.url})
+                                  "location": r.location, "url": r.url, "posted": r.posted})
                 previously_open = open_count(store, c.name)
                 if not found and previously_open:
                     entry["warning"] = (f"0 Stellen gefunden, vorher {previously_open} offen - "

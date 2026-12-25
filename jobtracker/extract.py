@@ -1,6 +1,8 @@
 """Stellen aus JSON, XML/RSS und HTML extrahieren (nur Titel, Ort, Link)."""
 from __future__ import annotations
 
+from datetime import date, datetime, timezone
+from email.utils import parsedate_to_datetime
 import json
 import re
 from urllib.parse import urljoin, urlparse
@@ -49,6 +51,32 @@ def _loc_str(v) -> str:
     return ""
 
 
+DATE_KEYS = ("dateposted", "publicationstartdate", "releaseddate", "createdat", "activatedon",
+             "first_published", "published_at", "posteddate", "pubdate", "published")
+
+
+def parse_date(v) -> str:
+    """Datum der Veröffentlichung als JJJJ-MM-TT; leer, wenn nicht lesbar oder in der Zukunft."""
+    d = None
+    try:
+        if isinstance(v, (int, float)):                       # Millisekunden seit 1970 (Lever)
+            d = datetime.fromtimestamp(v / 1000, timezone.utc).date()
+        elif isinstance(v, str) and v.strip():
+            s = v.strip()
+            if m := re.match(r"(\d{4})-(\d{2})-(\d{2})", s):
+                d = date(*map(int, m.groups()))
+            else:                                             # RSS: "Tue, 10 Nov 2026 10:00:00 GMT"
+                d = parsedate_to_datetime(s).date()
+    except (ValueError, TypeError, OverflowError, OSError):
+        return ""
+    return d.isoformat() if d and d <= date.today() else ""
+
+
+def date_from(d: dict) -> str:
+    low = {str(k).lower(): v for k, v in d.items()}
+    return next((x for x in (parse_date(low.get(k)) for k in DATE_KEYS) if x), "")
+
+
 # ---------------------------------------------------------------- JSON
 
 def _walk_json(obj, base: str, out: list[RawJob]) -> None:
@@ -63,7 +91,7 @@ def _walk_json(obj, base: str, out: list[RawJob]) -> None:
                 url = next((_http_url(low[k], base) for k in URL_KEYS if isinstance(low.get(k), str) and _http_url(low[k], base)), "")
                 if title and url:
                     loc = next((_loc_str(low[k]) for k in LOC_KEYS if k in low and _loc_str(low[k])), "")
-                    out.append(RawJob(title, loc, url))
+                    out.append(RawJob(title, loc, url, date_from(low)))
                     continue
             _walk_json(item, base, out)
     elif isinstance(obj, dict):
@@ -100,7 +128,7 @@ def parse_xml(text: str, base: str = "") -> list[RawJob]:
         url = _http_url(fields.get("link") or fields.get("url") or fields.get("guid", ""), base)
         loc = next((fields[k] for k in ("location", "city", "office", "standort") if k in fields), "")
         if title and url:
-            out.append(RawJob(title, loc, url))
+            out.append(RawJob(title, loc, url, date_from(fields)))
     return dedupe(out)
 
 
@@ -136,7 +164,7 @@ def _jsonld_jobs(soup: BeautifulSoup, base: str) -> list[RawJob]:
                     locs = o["jobLocation"] if isinstance(o["jobLocation"], list) else [o["jobLocation"]]
                     loc = "; ".join(x for x in (_loc_str((l or {}).get("address", {})) if isinstance(l, dict) else "" for l in locs) if x) or loc
                 if title and url:
-                    out.append(RawJob(title, loc, url))
+                    out.append(RawJob(title, loc, url, date_from(o)))
             for v in o.values():
                 if isinstance(v, (list, dict)):
                     visit(v)

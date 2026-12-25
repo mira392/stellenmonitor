@@ -102,7 +102,7 @@ def _bite(client: Client, key: str) -> list[RawJob]:
         raise ValueError("b-ite-Kennung muss aus 40 Hex-Zeichen bestehen")
     data = client.post_json("https://jobs.b-ite.com/api/v1/postings/search",
                             {"key": key, "channel": 0, "locale": "de", "page": {"offset": 0, "num": 1000}, "filter": {}}).json()
-    return [RawJob(extract._clean(p["title"]), extract._clean(p.get("jobSite")), p["url"])
+    return [RawJob(extract._clean(p["title"]), extract._clean(p.get("jobSite")), p["url"], extract.date_from(p))
             for p in data.get("jobPostings", []) if p.get("title") and str(p.get("url", "")).startswith("https://")]
 
 
@@ -116,7 +116,7 @@ def _phenom_jobs(postings: list, base: str) -> list[RawJob]:
     for p in postings:
         if p.get("title") and p.get("jobId"):
             loc = "; ".join(p.get("multi_location") or []) or p.get("location")
-            out.append(RawJob(extract._clean(p["title"]), extract._clean(loc), f"{base}/job/{p['jobId']}"))
+            out.append(RawJob(extract._clean(p["title"]), extract._clean(loc), f"{base}/job/{p['jobId']}", extract.date_from(p)))
     return out
 
 
@@ -191,13 +191,14 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
 
     if typ == "greenhouse":
         data = get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs").json()
-        return [RawJob(extract._clean(j.get("title")), extract._loc_str(j.get("location")), j["absolute_url"])
+        return [RawJob(extract._clean(j.get("title")), extract._loc_str(j.get("location")), j["absolute_url"],
+                       extract.date_from(j))
                 for j in data.get("jobs", []) if j.get("absolute_url") and j.get("title")]
 
     if typ == "lever":
         data = get(f"https://api.lever.co/v0/postings/{token}?mode=json").json()
         return [RawJob(extract._clean(j.get("text")), extract._loc_str((j.get("categories") or {}).get("location")),
-                       j["hostedUrl"]) for j in data if j.get("hostedUrl") and j.get("text")]
+                       j["hostedUrl"], extract.date_from(j)) for j in data if j.get("hostedUrl") and j.get("text")]
 
     if typ == "recruitee":
         data = get(f"https://{token}.recruitee.com/api/offers/").json()
@@ -205,7 +206,7 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
         for j in data.get("offers", []):
             loc = ", ".join(x for x in (j.get("city"), j.get("country")) if x)
             if j.get("careers_url") and j.get("title"):
-                out.append(RawJob(extract._clean(j["title"]), loc, j["careers_url"]))
+                out.append(RawJob(extract._clean(j["title"]), loc, j["careers_url"], extract.date_from(j)))
         return out
 
     if typ == "personio":
@@ -215,7 +216,8 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
         for pos in root.iter("position"):
             f = {extract._tag(c): extract._clean(c.text) for c in pos}
             if f.get("id") and f.get("name"):
-                out.append(RawJob(f["name"], f.get("office", ""), f"https://{token}.jobs.personio.de/job/{f['id']}"))
+                out.append(RawJob(f["name"], f.get("office", ""), f"https://{token}.jobs.personio.de/job/{f['id']}",
+                                  extract.date_from(f)))
         return out
 
     # smartrecruiters (paginiert)
@@ -224,7 +226,8 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
         data = get(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}{query}").json()
         for j in data.get("content", []):
             loc = extract._loc_str(j.get("location"))
-            out.append(RawJob(extract._clean(j.get("name")), loc, f"https://jobs.smartrecruiters.com/{token}/{j['id']}"))
+            out.append(RawJob(extract._clean(j.get("name")), loc, f"https://jobs.smartrecruiters.com/{token}/{j['id']}",
+                              extract.date_from(j)))
         offset += 100
         if offset >= int(data.get("totalFound", 0)) or offset > 2000:
             break

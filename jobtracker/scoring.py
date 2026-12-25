@@ -37,6 +37,7 @@ class Scorer:
         th = keywords.get("thresholds") or {}
         self.t_hoch = int(th.get("hoch", 4))
         self.t_mittel = int(th.get("mittel", 1))
+        self.max_alter = int(th.get("max_alter_tage", 0))   # ältere Stellen: Passung "niedrig" (0 = aus)
         self.excl = [re.compile(p, re.I) for p in exclusions.get("title_patterns", [])]
 
     def is_excluded(self, title: str) -> bool:
