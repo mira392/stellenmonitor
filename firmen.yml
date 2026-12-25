@@ -266,81 +266,109 @@ firmen:
     browser: nein
 
   - name: QualityMinds
-    aktiv: nein
-    karriereseite_url: "https://qualityminds.com/de/karriere/"
+    aktiv: ja
+    karriereseite_url: "https://qualityminds.com/de/jobs-in-der-it/stellenangebote/"
+    css_selektor: a.awsm-job-item
+    css_titel: h2
     standort_hinweis: Nürnberg
 
   - name: SimplyTest
-    aktiv: nein
-    karriereseite_url: "https://www.simplytest.de/"
+    aktiv: ja
+    karriereseite_url: "https://www.simplytest.de/jobs/"
+    css_selektor: 'article.stellenkachel:not(:has(h3:-soup-contains("Initiativ")))'
+    css_titel: h3.kachel-titel
     standort_hinweis: Nürnberg
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
 
   - name: MID
     aktiv: nein
     karriereseite_url: "https://www.mid.de/karriere"
     standort_hinweis: Nürnberg
+    notiz: "25.12.2026: keine lesbare Stellenliste gefunden; von Hand prüfen."
 
   - name: Solectrix
     aktiv: nein
     karriereseite_url: "https://www.solectrix.de/karriere"
     standort_hinweis: Fürth
+    notiz: "25.12.2026: laut Website sind alle Positionen besetzt."
 
   - name: Saab Deutschland
-    aktiv: nein
+    aktiv: ja
+    # Weltweite Liste in einer Seite; nur Einträge mit Ort Nürnberg oder Fürth.
     karriereseite_url: "https://www.saab.com/career/job-opportunities"
+    css_selektor: 'div.item:has(div.location:-soup-contains("Nürnberg", "Nuremberg", "Nuernberg", "Fürth"))'
+    css_titel: div.position a
+    css_ort: div.location
     standort_hinweis: Nürnberg
 
   - name: N-ERGIE
-    aktiv: nein
-    karriereseite_url: "https://www.n-ergie.de/karriere"
+    aktiv: ja
+    # Die Seite enthält alle Stellen als einfache Linkliste (ohne Ort).
+    karriereseite_url: "https://karriere.n-ergie.de/search"
+    css_selektor: 'li > a[href*="karriere.n-ergie.de/jobs/"]'
+    browser: nein
     standort_hinweis: Nürnberg
 
   - name: ALTEN
-    aktiv: nein
-    karriereseite_url: "https://jobs.smartrecruiters.com/ALTEN"
+    aktiv: ja
+    # Nur Deutschland, Ort Nürnberg (Filter der SmartRecruiters-Schnittstelle).
+    ats_typ: smartrecruiters
+    ats_kennung: "ALTEN?country=de&city=Nürnberg"
     standort_hinweis: Nürnberg
-    notiz: "Weltweites Portal; vor dem Aktivieren auf deutsche Standorte eingrenzen."
 
   - name: Baumüller
-    aktiv: nein
-    karriereseite_url: "https://www.baumueller.com/de/karriere"
+    aktiv: ja
+    # Standortfilter Nürnberg in der URL.
+    karriereseite_url: "https://www.baumueller.com/de/unternehmen/karriere/stellenangebote/filter/dl/bm/stellenangebote/category/bm/stellenangebote/job-standort/N%C3%BCrnberg"
+    css_selektor: 'a.el-item[href*="/stellenangebote/"]'
+    css_titel: h2
     standort_hinweis: Nürnberg
 
   - name: "ISCUE"
     aktiv: nein
     karriereseite_url: "https://iscue.com/"
     standort_hinweis: "Nürnberg"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "25.12.2026: Stellenanzeige nur als PDF auf iscue.com/wp/bewerber (Embedded Software); von Hand prüfen."
 
   - name: "SINTEC Informatik"
     aktiv: nein
     karriereseite_url: "https://www.sintec.de/karriere/"
     standort_hinweis: "Nürnberg"
-    notiz: "Link noch ungeprüft."
+    notiz: "Website untersagt automatische Abrufe (robots.txt); von Hand prüfen."
 
   - name: "Euros Embedded Systems"
     aktiv: nein
     karriereseite_url: "https://www.euros-embedded.com/"
     standort_hinweis: "Nürnberg"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "25.12.2026: keine einzelnen Stellen auf der Karriereseite, nur allgemeiner Aufruf."
 
   - name: "EASYCODE"
     aktiv: nein
     karriereseite_url: "https://www.easycode.de/"
     standort_hinweis: "Nürnberg"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+    notiz: "25.12.2026: keine Karriereseite gefunden."
 
-  - name: "ebm-papst"
-    aktiv: nein
-    karriereseite_url: "https://www.ebmpapst.com/de/de/company/career.html"
-    standort_hinweis: "Nürnberg"
+  - name: ebm-papst
+    aktiv: ja
+    # Cornerstone-Portal (JavaScript), Länderfilter Deutschland.
+    karriereseite_url: "https://ebmpapst.csod.com/ux/ats/careersite/4/home?c=ebmpapst&country=de"
+    css_selektor: 'div.p-panel:has(a[data-tag="displayJobTitle"])'
+    css_titel: 'a[data-tag="displayJobTitle"]'
+    css_ort: 'p[data-tag="displayJobLocation"]'
+    klick_selektor: 'button[aria-label^="Next Page"]'
+    max_seiten: 12
+    browser: ja
 
-  - name: "TÜV Rheinland"
-    aktiv: nein
-    karriereseite_url: "https://www.tuv.com/"
-    standort_hinweis: "Nürnberg"
-    notiz: "Link führt nur zur Startseite, Karriereseite noch suchen."
+  - name: TÜV Rheinland
+    aktiv: ja
+    # Jobportal mit Suche nach Nürnberg.
+    karriereseite_url: "https://jobs.tuv.com/de?search=N%C3%BCrnberg"
+    css_selektor: 'li:has(> a[href*="/job/"])'
+    css_titel: a p:nth-of-type(2)
+    css_ort: div.pointer-events-none
+    klick_selektor: 'button:has-text("Mehr laden")'
+    max_seiten: 10
+    browser: ja
+    standort_hinweis: Nürnberg
 
   - name: Deutsche Bahn
     aktiv: ja

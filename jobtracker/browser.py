@@ -37,6 +37,10 @@ class Browser:
             return False
 
     def render(self, url: str) -> str:
+        return self.render_klick(url, "", 1)[0]
+
+    def render_klick(self, url: str, klick: str, seiten: int) -> list[str]:
+        """HTML der Seite; mit `klick` zusätzlich der Stand nach jedem Klick (Blättern oder Nachladen)."""
         if not self.enabled:
             raise RuntimeError("Browser-Abruf deaktiviert (--no-browser)")
         if not self._start():
@@ -50,6 +54,17 @@ class Browser:
             except Exception:  # manche Seiten (z. B. db.jobs) werden nie ruhig
                 pass
             page.wait_for_timeout(1500)
-            return page.content()
+            states = [page.content()]
+            while klick and len(states) < seiten:
+                button = page.locator(klick)
+                if not button.count() or not button.first.is_enabled():
+                    break
+                button.first.evaluate("e => e.click()")  # auch wenn ein Cookie-Hinweis darüber liegt
+                page.wait_for_timeout(2500)
+                html = page.content()
+                if html == states[-1]:
+                    break
+                states.append(html)
+            return states
         finally:
             ctx.close()

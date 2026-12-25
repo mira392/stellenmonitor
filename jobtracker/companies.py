@@ -11,7 +11,7 @@ from .models import Company
 TRUE = {"ja", "j", "yes", "y", "true", "1", "x"}
 FIELDS = {
     "name", "aktiv", "karriereseite_url", "feed_url", "ats_typ", "ats_kennung",
-    "css_selektor", "css_titel", "css_ort", "weiter_selektor", "max_seiten", "browser",
+    "css_selektor", "css_titel", "css_ort", "weiter_selektor", "klick_selektor", "max_seiten", "browser",
     "standort_hinweis", "notiz",
 }
 MAX_PAGES_LIMIT = 50
@@ -65,6 +65,7 @@ def load_companies(path: Path) -> tuple[list[Company], list[str]]:
             url=good[0] if good else "",
             urls=good,
             weiter_selektor=_s(row.get("weiter_selektor")),
+            klick_selektor=_s(row.get("klick_selektor")),
             max_seiten=pages,
             feed_url=_s(row.get("feed_url")),
             ats_typ=_s(row.get("ats_typ")).lower(),

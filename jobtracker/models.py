@@ -23,6 +23,7 @@ class Company:
     css_ort: str = ""
     urls: list = field(default_factory=list)   # alle Karriereseiten-URLs (url = erste)
     weiter_selektor: str = ""                  # CSS-Selektor des "Weiter"-Links (Seitenblättern)
+    klick_selektor: str = ""                   # Button, den der Browser zum Blättern/Nachladen klickt
     max_seiten: int = 1                        # höchstens so viele Seiten pro URL
     browser: str = "auto"  # ja | nein | auto
     standort_hinweis: str = ""

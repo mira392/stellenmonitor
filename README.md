@@ -28,6 +28,7 @@ Pro Firma genügt **eine** der Quellen. Die Reihenfolge beim Abruf: Feed, ATS, H
 - `karriereseite_url`: normale Seite, oder eine Liste von Seiten (z. B. mehrere Suchen). Ohne Selektoren werden zuerst JSON-LD (`JobPosting`) und dann eine grobe Link-Heuristik genutzt
 - `css_selektor`, `css_titel`, `css_ort`: genauere Erkennung (empfohlen). Der Selektor wählt jede Stelle als Container, darin liegen Link, Titel und Ort
 - `weiter_selektor`, `max_seiten`: Blättern. Selektor des „Weiter“-Links und die Höchstzahl an Seiten pro URL (Standard 1, höchstens 50)
+- `klick_selektor`: für Seiten ohne „Weiter“-Link: Button, den der Headless-Browser bis zu `max_seiten` - 1 mal anklickt (Blättern oder „Mehr laden“)
 - `browser`: `auto` (nur wenn HTML nichts findet), `ja` (immer Headless-Browser), `nein`
 
 Die Seite zeigt unter „Lauf-Übersicht“, welche Firma funktioniert und welche Fehler hatte.
@@ -81,5 +82,5 @@ python -m http.server -d site 8000        # Seite unter http://localhost:8000
 
 robots.txt wird beachtet (nicht lesbar oder Serverfehler: kein Abruf), 2–4 s Pause pro Host, eindeutiger User-Agent,
 Feeds und ATS-Schnittstellen vor HTML, keine personenbezogenen Daten, nur Titel, Ort und Link werden gespeichert.
-Blättern funktioniert nur bei Seiten mit „Weiter“-Link (`weiter_selektor`); Seiten, die nur per Button/JavaScript blättern, werden nicht durchblättert.
+Blättern funktioniert nur bei Seiten mit „Weiter“-Link (`weiter_selektor`); für Buttons, die per JavaScript blättern, gibt es `klick_selektor`.
 Seiten, die Bots sperren (Fehler 403/429), werden nicht umgangen.

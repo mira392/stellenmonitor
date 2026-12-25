@@ -60,7 +60,7 @@ def fetch_company(c: Company, client: Client, browser: Browser) -> FetchResult:
     if c.ats_typ and c.ats_kennung and attempt(f"ats:{c.ats_typ}", lambda: fetch_ats(client, c.ats_typ, c.ats_kennung)):
         return res
     if c.urls:
-        if c.browser != "ja" and attempt("html", lambda: _crawl(c, lambda u: client.get(u).text)):
+        if c.browser != "ja" and not c.klick_selektor and attempt("html", lambda: _crawl(c, lambda u: client.get(u).text)):
             return res
 
         if c.browser != "nein":
@@ -69,7 +69,16 @@ def fetch_company(c: Company, client: Client, browser: Browser) -> FetchResult:
                     raise PermissionError(f"robots.txt verbietet Abruf: {u}")
                 client.pause(u)
                 return browser.render(u)
-            if attempt("browser", lambda: _crawl(c, render)):
+            def klicken() -> list[RawJob]:
+                jobs: list[RawJob] = []
+                for u in c.urls:
+                    if not client.allowed(u):
+                        raise PermissionError(f"robots.txt verbietet Abruf: {u}")
+                    client.pause(u)
+                    for html in browser.render_klick(u, c.klick_selektor, c.max_seiten):
+                        jobs += extract.parse_html(html, u, c.css_selektor, c.css_titel, c.css_ort)
+                return extract.dedupe(jobs)
+            if attempt("browser", klicken if c.klick_selektor else lambda: _crawl(c, render)):
                 return res
     if clean_run:
         res.method = "leer"

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import re
-from urllib.parse import unquote
+from urllib.parse import parse_qsl, quote, unquote
 
 from . import extract
 from .http import Client
@@ -151,6 +151,10 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
         return _workday(client, token)
     if typ == "phenom":
         return _phenom(client, token)
+    query = ""
+    if typ == "smartrecruiters":   # optionaler Filter: 'Firma?country=de&city=Nürnberg'
+        token, _, filt = token.partition("?")
+        query = "".join(f"&{k}={quote(v)}" for k, v in parse_qsl(filt) if k in ("country", "city"))
     if not TOKEN_RE.match(token):
         raise ValueError(f"ats_kennung '{token}' ungültig")
     if typ == "successfactors-sitemap":
@@ -190,7 +194,7 @@ def fetch_ats(client: Client, typ: str, token: str) -> list[RawJob]:
     # smartrecruiters (paginiert)
     out, offset = [], 0
     while True:
-        data = get(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}").json()
+        data = get(f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}{query}").json()
         for j in data.get("content", []):
             loc = extract._loc_str(j.get("location"))
             out.append(RawJob(extract._clean(j.get("name")), loc, f"https://jobs.smartrecruiters.com/{token}/{j['id']}"))
