@@ -1032,9 +1032,11 @@ firmen:
   # ===== 11. Weitere Regionen (Thüringen u. a.) =====
 
   - name: Adtran
-    aktiv: nein
-    karriereseite_url: "https://www.adtran.com/en/about-us/careers"
+    aktiv: ja
+    ats_typ: workday
+    ats_kennung: "adtran/wd3/ADTRAN?q=Meiningen"
     standort_hinweis: Meiningen
+    notiz: "Suche nach Meiningen."
 
   # ===== 12. Überregional (mehrere Standorte) =====
 
