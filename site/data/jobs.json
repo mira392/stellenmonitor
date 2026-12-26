@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:06:34+00:00",
+ "generated_at": "2026-12-26T20:42:00+00:00",
  "jobs": [
   {
    "baseline": true,
@@ -794,6 +794,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -816,7 +817,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Sales Manager m/w/d (Agenturleistungen)",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8471-sales-manager-m-w-d-agenturleistungen-1399"
   },
@@ -2760,6 +2761,34 @@
    "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebot/testingenieur-medizintechnik-m-w-d-69052261/"
   },
   {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "projektkoordinat +5",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "f987be2ad3e50eaa",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 6,
+   "status": "offen",
+   "title": "Projektkoordinator (m/w/d) Partner- und Vertragsmanagement",
+   "url": "https://karriere.medatixx.de/jobs/Projektkoordinator-mwd-Partner-und-Vertragsmanagement-de-j1048.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
    "baseline": true,
    "company": "Isar Aerospace",
    "desc": {
@@ -2789,6 +2818,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -2810,7 +2840,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Partner Manager / Channel Manager (m/w/d) – Digital Health",
    "url": "https://karriere.medatixx.de/jobs/Partner-Manager-Channel-Manager-mwd-Digital-Health-de-j1032.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -3090,6 +3120,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -3112,7 +3143,7 @@
    "old": false,
    "remote": false,
    "score": -6,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Lagerist m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8512-lagerist-m-w-d"
   },
@@ -4449,6 +4480,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -4470,7 +4502,7 @@
    "old": false,
    "remote": false,
    "score": -4,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Reinigungskraft m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8507-reinigungskraft-m-w-d"
   },
@@ -5180,6 +5212,33 @@
    "status": "offen",
    "title": "Testingenieur Hochfrequenztechnik für Elektronik (w/m/d)",
    "url": "https://careers.siemens-healthineers.com/global/en/job/P-102142"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "f3f70d7ac6ad9a87",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Partner Development Manager (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/Partner-Development-Manager-mwd-de-j1043.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -6258,6 +6317,31 @@
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4737987101"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "f0a8477b576e4a49",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Mitarbeiter im Sekretariat der Geschäftsführung m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8540-mitarbeiter-im-sekretariat-der-geschaeftsfuehrung-m-w-d"
+  },
+  {
    "baseline": true,
    "company": "sepp.med",
    "desc": {
@@ -6600,6 +6684,33 @@
    "status": "offen",
    "title": "Bauleiter / Obermonteur - elektrisch (m/w/d)",
    "url": "https://www.baumueller.com/de/unternehmen/karriere/stellenangebote/bauleiter-obermonteur-elektrisch-m-w-d"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "vertrieb -2"
+   ],
+   "id": "f01d3f172d5de17d",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Vertriebsmitarbeiter (m/w/d) für E-Health-Lösungen im Bestandskundenumfeld",
+   "url": "https://karriere.medatixx.de/jobs/Vertriebsmitarbeiter-mwd-fuer-E-Health-Loesungen-im-Bestan-de-j1023.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -7967,6 +8078,36 @@
    "status": "offen",
    "title": "Entwicklungsingenieur (m/w/d) für Radar-Signalverarbeitung in der Flugkörperentwicklung (Nachrichtentechnik, Informationstechnik, Elektrotechnik od...",
    "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-fuer-radar-signalverarbeitung-in-der-flugkoerperentwicklung-nachrichtentechnik-informationstechnik-elektrotechnik-od"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 1,
+    "hits": [
+     "testautomatisierung"
+    ],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "test +4",
+    "Anzeige: testautomatisierung"
+   ],
+   "id": "ec5de7315caed9ff",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 5,
+   "status": "offen",
+   "title": "Spezialist (m/w/d) Testautomatisierung",
+   "url": "https://karriere.medatixx.de/jobs/Spezialist-mwd-Testautomatisierung-de-j889.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -9506,6 +9647,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -9525,7 +9667,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Mitarbeiter (m/w/d) Datenmigration im Bereich E-Health",
    "url": "https://karriere.medatixx.de/jobs/Mitarbeiter-mwd-Datenmigration-im-Bereich-E-Health-de-j995.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -10751,6 +10893,33 @@
    "status": "offen",
    "title": "Lead DevSecOps Engineer - Full Managed Private Cloud Stack (m/w/d)",
    "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-devsecops-engineer-full-managed-private-cloud-stack-m-w-d-69196?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "e65ba27e6d4e412d",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Business Development Manager Fulfillment m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8554-business-development-manager-fulfillment-m-w-d"
   },
   {
    "baseline": true,
@@ -13472,6 +13641,34 @@
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/517328"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "product owner +6",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "dfab97698e97268d",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 7,
+   "status": "offen",
+   "title": "Product Owner m/w/d - Search & Customer Account",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8526-product-owner-m-w-d-search-customer-account"
+  },
+  {
    "baseline": true,
    "company": "OHB",
    "distance_km": 383,
@@ -13520,6 +13717,33 @@
    "status": "offen",
    "title": "IT Sales Representative",
    "url": "https://career.ti8m.com/offene-stellen/it-sales-representative/f04d860e-30b4-435c-819f-73f9e382be21"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "df9fea2226030dac",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Drucker m/w/d Offset - Marktheidenfeld Nordring",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8495-drucker-m-w-d-offset-marktheidenfeld-nordring-1409"
   },
   {
    "baseline": true,
@@ -14171,6 +14395,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -14192,7 +14417,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Mitarbeiter m/w/d Vertrieb",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8474-mitarbeiter-m-w-d-vertrieb"
   },
@@ -14627,6 +14852,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -14648,7 +14874,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Vertriebsmitarbeiter (m/w/d) für E-Health-Lösungen im Neukundenumfeld",
    "url": "https://karriere.medatixx.de/jobs/Vertriebsmitarbeiter-mwd-fuer-E-Health-Loesungen-im-Neukun-de-j864.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -15909,6 +16135,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -15931,7 +16158,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Senior Sales Manager m/w/d Region Stuttgart",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8538-senior-sales-manager-m-w-d-region-stuttgart"
   },
@@ -17810,6 +18037,33 @@
    "url": "https://jobs.hensoldt.net/job/Taufkirchen-System-Engineer-Tactical-Data-Link-%28wmd%29-82024/1381248955/"
   },
   {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "d45f15b60ca996eb",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "IT-Administrator (m/w/d) im Bereich technischer Support",
+   "url": "https://karriere.medatixx.de/jobs/IT-Administrator-mwd-im-Bereich-technischer-Support-de-j680.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
    "baseline": true,
    "company": "seca",
    "desc": {
@@ -19463,6 +19717,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -19484,7 +19739,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Datenschutzkoordinator (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Datenschutzkoordinator-mwd-de-j1041.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -20695,6 +20950,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -20716,7 +20972,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Drucker m/w/d Offset - Marktheidenfeld Nordring",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8495-drucker-m-w-d-offset-marktheidenfeld-nordring"
   },
@@ -21499,6 +21755,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -21521,7 +21778,7 @@
    "old": false,
    "remote": false,
    "score": 7,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Product Owner m/w/d - Search & Customer Account",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8526-product-owner-m-w-d-search-customer-account-1453"
   },
@@ -21564,6 +21821,33 @@
    "status": "offen",
    "title": "Consultant Adoption & Change Management Microsoft (all genders) NW",
    "url": "https://jobs.adesso-group.com/job/Aachen-Consultant-Adoption-&-Change-Management-Microsoft-%28all-genders%29-NW-52070/1356560155/"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "cc7d7fb8e20d731c",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Strategic Category Manager m/w/d Textil",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8534-strategic-category-manager-m-w-d-textil-1470"
   },
   {
    "baseline": true,
@@ -21934,6 +22218,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -21955,7 +22240,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Partner Development Manager (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Partner-Development-Manager-mwd-de-j1043.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -23183,6 +23468,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -23204,7 +23490,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "IT-System- und Netzwerktechniker (m/w/d) im Bereich E-Health Klinik/MVZ",
    "url": "https://karriere.medatixx.de/jobs/IT-System-und-Netzwerktechniker-mwd-im-Bereich-E-Health-Kl-de-j1038.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -24156,6 +24442,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -24177,7 +24464,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Content Manager m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8541-content-manager-m-w-d"
   },
@@ -24724,6 +25011,34 @@
    "url": "https://jobs.adesso-group.com/job/Dortmund-Teamleitung-Group-Controlling-%28all-genders%29-NW-44269/959858255/"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "quality assurance +4",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "c5769245b0651a65",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 5,
+   "status": "offen",
+   "title": "Manager of Quality Assurance m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8556-manager-of-quality-assurance-m-w-d"
+  },
+  {
    "baseline": true,
    "company": "msg",
    "desc": {
@@ -25196,6 +25511,34 @@
    "url": "https://www.softway.de/stellenangebot/fachinformatiker-anwendungsentwicklung/"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "project manage +5",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "c3e81e2aae253071",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 6,
+   "status": "offen",
+   "title": "Project Manager m/w/d Branchen & Customer Success",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8561-project-manager-m-w-d-branchen-customer-success-1500"
+  },
+  {
    "baseline": true,
    "company": "Diehl",
    "distance_km": 159,
@@ -25259,6 +25602,33 @@
    "status": "offen",
    "title": "Applikations-/Supportspezialist:in (m/w/d)",
    "url": "https://www.a-eberle.de/stellenangebote/applikations-supportspezialistin-im-bereich-power-quality-m-w-d/"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "c3b457b5494c1472",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Content Manager m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8541-content-manager-m-w-d-1457"
   },
   {
    "baseline": true,
@@ -25509,6 +25879,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -25530,7 +25901,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Mitarbeiter (m/w/d) Schulungs- und Konzeptentwicklung medatixx-akademie",
    "url": "https://karriere.medatixx.de/jobs/Mitarbeiter-mwd-Schulungs-und-Konzeptentwicklung-medatixx--de-j1027.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -26364,6 +26735,31 @@
    "status": "offen",
    "title": "Initiativbewerbung Würzburg Mergentheimer Straße Voll- oder Teilzeit Festanstellung",
    "url": "https://systhemis.jobs.personio.de/job/1685286"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "c119d3ee515a1541",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Debitorenbuchhalter (m/w/d) im Finanz- und Rechnungswesen",
+   "url": "https://karriere.medatixx.de/jobs/Debitorenbuchhalter-mwd-im-Finanz-und-Rechnungswesen-de-j1022.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -27704,6 +28100,34 @@
    "url": "https://jobs.stadlerrail.ch/offene-stellen/produktion/schienenfahrzeuginstandhalter-in-herne/49d98e1d-5c9a-4e9d-80e7-b8ad5b10d7d5"
   },
   {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "software +1",
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "bddf84aef286c9c5",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Schulungsmitarbeiter (m/w/d) Software-Support",
+   "url": "https://karriere.medatixx.de/jobs/Schulungsmitarbeiter-mwd-Software-Support-de-j1044.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
    "baseline": true,
    "company": "Testo",
    "distance_km": 294,
@@ -27858,6 +28282,33 @@
    "status": "offen",
    "title": "Mitarbeiter Lagerlogistik (m/w/d)",
    "url": "https://career.reinhausen.com/12259-mitarbeiter-lagerlogistik-m-w-d/job.html"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "produktion -3"
+   ],
+   "id": "bda888d3caeaa419",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Produktionsmitarbeiter m/w/d - Marktheidenfeld Dillberg",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5335-produktionsmitarbeiter-m-w-d-marktheidenfeld-dillberg"
   },
   {
    "baseline": true,
@@ -28116,6 +28567,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -28138,7 +28590,7 @@
    "old": false,
    "remote": false,
    "score": 2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Softwareentwickler (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Softwareentwickler-mwd-de-j1028.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -31533,6 +31985,37 @@
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8876?c=career-ohb&lang=de-DE"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 1,
+    "hits": [
+     "scrum"
+    ],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "software +1",
+    "Anzeige: scrum",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "b4e35b2fc42b2ad1",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 3,
+   "status": "offen",
+   "title": "Team Lead m/w/d Software Development",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8481-team-lead-m-w-d-software-development"
+  },
+  {
    "baseline": true,
    "company": "Stadler",
    "desc": {
@@ -32675,6 +33158,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -32694,7 +33178,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Mitarbeiter m/w/d Grünpflege & Gebäudeservice",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8514-mitarbeiter-m-w-d-gruenpflege-gebaeudeservice"
   },
@@ -36599,6 +37083,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -36620,9 +37105,37 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "IT-Sicherheitskoordinator (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/IT-Sicherheitskoordinator-mwd-de-j1045.html?sid=e142786a05d17dd75a4882d2736816a0"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "projektmanage +5",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "a81327dff677e447",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 6,
+   "status": "offen",
+   "title": "Projektmanager m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8535-projektmanager-m-w-d-1449"
   },
   {
    "baseline": true,
@@ -36911,6 +37424,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 1,
@@ -36935,7 +37449,7 @@
    "old": false,
    "remote": false,
    "score": 5,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Spezialist (m/w/d) Testautomatisierung",
    "url": "https://karriere.medatixx.de/jobs/Spezialist-mwd-Testautomatisierung-de-j889.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -39425,6 +39939,34 @@
    "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/3395?c=ebmpapst"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sales -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "9f9a84bbb1fbcb93",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Senior Sales Manager m/w/d Region Stuttgart",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8538-senior-sales-manager-m-w-d-region-stuttgart-1472"
+  },
+  {
    "baseline": true,
    "company": "ti&m",
    "desc": {
@@ -39965,6 +40507,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 1,
@@ -39990,7 +40533,7 @@
    "old": false,
    "remote": false,
    "score": 3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Team Lead m/w/d Software Development",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8481-team-lead-m-w-d-software-development-1481"
   },
@@ -40821,6 +41364,34 @@
    "url": "https://careers.siemens-healthineers.com/global/en/job/P-101904"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sales -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "9c039b60d5fd42d2",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Sales Consultant m/w/d Region Stuttgart",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8539-sales-consultant-m-w-d-region-stuttgart"
+  },
+  {
    "baseline": true,
    "company": "Airbus",
    "desc": {
@@ -41190,6 +41761,34 @@
    "status": "offen",
    "title": "eCommerce Domain Architect (f/m/d)",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530997"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "qualitätsmanagement +2",
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "9ab58bd33afa92ca",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -1,
+   "status": "offen",
+   "title": "Mitarbeiter m/w/d Qualitätsmanagement",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8493-mitarbeiter-m-w-d-qualitaetsmanagement"
   },
   {
    "baseline": true,
@@ -42792,6 +43391,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -42813,7 +43413,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "IT-Trainer / Schulungsmitarbeiter (m/w/d) im Bereich E-Health",
    "url": "https://karriere.medatixx.de/jobs/IT-Trainer-Schulungsmitarbeiter-mwd-im-Bereich-E-Health-de-j992.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -45349,6 +45949,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -45368,7 +45969,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Personalsachbearbeiter (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Personalsachbearbeiter-mwd-de-j1046.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -45450,6 +46051,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -45471,7 +46073,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Produktionsmitarbeiter m/w/d - Marktheidenfeld Dillberg",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5335-produktionsmitarbeiter-m-w-d-marktheidenfeld-dillberg-1458"
   },
@@ -45767,6 +46369,31 @@
    "status": "offen",
    "title": "Specialized Account Executive (m/w/d) - Simulation Software",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/522442"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "8ee5834fd2066463",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Cloud Administrator (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/Cloud-Administrator-mwd-de-j1029.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -46422,6 +47049,60 @@
    "url": "https://jobs.stadlerrail.ch/offene-stellen/einkauf/engineering-change-specialist/20de33ef-1691-4eec-bfd9-843847120f9c"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "8d4e600d286c1cff",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Manager of Branchen & Customer Consulting m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8557-manager-of-branchen-customer-consulting-m-w-d-1495"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "8d4434eb57382c98",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "IT-System- und Netzwerktechniker (m/w/d) im Bereich E-Health Klinik/MVZ",
+   "url": "https://karriere.medatixx.de/jobs/IT-System-und-Netzwerktechniker-mwd-im-Bereich-E-Health-Kl-de-j1038.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
    "baseline": true,
    "company": "Siemens",
    "distance_km": null,
@@ -46713,6 +47394,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -46734,7 +47416,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Mitarbeiter im Messebau m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8542-mitarbeiter-im-messebau-m-w-d-1476"
   },
@@ -48500,6 +49182,34 @@
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9229?c=career-ohb&lang=de-DE"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "lager -3",
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "886469845378cd0e",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -6,
+   "status": "offen",
+   "title": "Lagerist m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8512-lagerist-m-w-d-1492"
+  },
+  {
    "baseline": true,
    "company": "ti&m",
    "distance_km": 159,
@@ -48544,6 +49254,33 @@
    "status": "offen",
    "title": "Sachbearbeiter m/w/d Internal Organisation",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8612-sachbearbeiter-m-w-d-internal-organisation"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "software +1"
+   ],
+   "id": "885422b8334ac101",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 1,
+   "status": "offen",
+   "title": "Senior Software Developer m/w/d Backend",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8546-senior-software-developer-m-w-d-backend"
   },
   {
    "baseline": true,
@@ -48709,6 +49446,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -48728,7 +49466,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Mitarbeiter im Sekretariat der Geschäftsführung m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8540-mitarbeiter-im-sekretariat-der-geschaeftsfuehrung-m-w-d-1484"
   },
@@ -49166,6 +49904,62 @@
    "status": "offen",
    "title": "Cloud Engineer - Microsoft Teams & Collaboration",
    "url": "https://jobs.stadlerrail.ch/offene-stellen/informatik/cloud-engineer-microsoft-teams-collaboration/d8eb1e4b-e97f-4f4c-ba31-800dfa7f6b61"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "software +1",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "86bc5003a97a1d7e",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 2,
+   "status": "offen",
+   "title": "Softwareentwickler (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/Softwareentwickler-mwd-de-j1028.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "lager -3",
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "86afce2138370f7a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -6,
+   "status": "offen",
+   "title": "Lagerist m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8325-lagerist-m-w-d-1464"
   },
   {
    "baseline": true,
@@ -50378,6 +51172,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -50399,7 +51194,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Marketing Automation & CRO Manager (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Marketing-Automation-CRO-Manager-mwd-de-j1025.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -55130,6 +55925,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -55151,7 +55947,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Vertriebsmitarbeiter (m/w/d) für E-Health-Lösungen im Bestandskundenumfeld",
    "url": "https://karriere.medatixx.de/jobs/Vertriebsmitarbeiter-mwd-fuer-E-Health-Loesungen-im-Bestan-de-j1023.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -56886,6 +57682,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -56908,7 +57705,7 @@
    "old": false,
    "remote": false,
    "score": 3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Industrial Engineer m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8302-industrial-engineer-m-w-d"
   },
@@ -57117,6 +57914,33 @@
    "status": "offen",
    "title": "Maschinen- und Anlagenführer (m/w/d)",
    "url": "https://www.lamilux.de/karriere/jobs/maschinen-und-anlagenfuehrer.html"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "743a2f89db2a8d70",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Mitarbeiter (m/w/d) Schulungs- und Konzeptentwicklung medatixx-akademie",
+   "url": "https://karriere.medatixx.de/jobs/Mitarbeiter-mwd-Schulungs-und-Konzeptentwicklung-medatixx--de-j1027.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -57958,6 +58782,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -57979,7 +58804,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "E-Commerce Content & Experience Expert m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8482-e-commerce-content-experience-expert-m-w-d-1432"
   },
@@ -59787,6 +60612,33 @@
    "url": "https://jobs.stadlerrail.ch/offene-stellen/engineering/systemingenieur-in-antrieb-e-engineering/5269ebcf-0e5f-44bf-8971-d06482ef856f"
   },
   {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "6dc96831d85a51ff",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Datenschutzkoordinator (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/Datenschutzkoordinator-mwd-de-j1041.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
    "baseline": true,
    "company": "Diehl",
    "distance_km": null,
@@ -60278,6 +61130,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -60300,7 +61153,7 @@
    "old": false,
    "remote": false,
    "score": -6,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Lagerist m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8325-lagerist-m-w-d"
   },
@@ -61365,6 +62218,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -61386,7 +62240,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Manager of Branchen & Customer Success Operations m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8558-manager-of-branchen-customer-success-operations-m-w-d-1497"
   },
@@ -62694,6 +63548,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -62715,7 +63570,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Teamleiter m/w/d Lager",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8513-teamleiter-m-w-d-lager-1446"
   },
@@ -63371,6 +64226,31 @@
    "status": "offen",
    "title": "Senior AIT Ingenieur:in (m/w/d)",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8990?c=career-ohb&lang=de-DE"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "6438a1d5a2d1eb8b",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Cyber Security Analyst (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/Cyber-Security-Analyst-mwd-de-j986.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -64218,6 +65098,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -64240,7 +65121,7 @@
    "old": false,
    "remote": false,
    "score": 6,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Projektmanager m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8535-projektmanager-m-w-d"
   },
@@ -64807,6 +65688,33 @@
    "status": "offen",
    "title": "Fachkraft Qualitätssicherung (w/m/d) für Drehübertrager, Lauenstein",
    "url": "https://spinner-group.com/stellenangebote/fachkraft-qualitaetssicherung-w-m-d-fuer-drehuebertrager-lauenstein/"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "6161133c66e65523",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Strategic Category Manager m/w/d Give Aways",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8531-strategic-category-manager-m-w-d-give-aways-1466"
   },
   {
    "baseline": true,
@@ -65629,6 +66537,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -65650,7 +66559,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Business Development Manager Fulfillment m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8554-business-development-manager-fulfillment-m-w-d-1490"
   },
@@ -67627,6 +68536,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -67648,7 +68558,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "IT-Servicetechniker (m/w/d) – Systeme & Netzwerke im Außendienst",
    "url": "https://karriere.medatixx.de/jobs/IT-Servicetechniker-mwd-Systeme-Netzwerke-im-Aussendienst-de-j592.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -69150,6 +70060,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -69169,7 +70080,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Debitorenbuchhalter (m/w/d) im Finanz- und Rechnungswesen",
    "url": "https://karriere.medatixx.de/jobs/Debitorenbuchhalter-mwd-im-Finanz-und-Rechnungswesen-de-j1022.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -69313,6 +70224,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -69335,7 +70247,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Schulungsmitarbeiter (m/w/d) Software-Support",
    "url": "https://karriere.medatixx.de/jobs/Schulungsmitarbeiter-mwd-Software-Support-de-j1044.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -70069,6 +70981,33 @@
    "status": "offen",
    "title": "Initiativbewerbung bei Löwenstein Medical Technology GmbH + Co. KG (Hamburg, Karlsruhe)",
    "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebot/initiativbewerbung-bei-loewenstein-medical-technology-gmbh-co-kg-hamburg-karlsruhe-58216732/"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "vertrieb -2"
+   ],
+   "id": "542cfefb5e7e0119",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Mitarbeiter m/w/d Vertrieb",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8474-mitarbeiter-m-w-d-vertrieb-1396"
   },
   {
    "baseline": true,
@@ -71891,6 +72830,33 @@
    "url": "https://careers.kaeser.com/job/NL-Stuttgart-%2800018200%29-Servicemonteur-Drucklufttechnik-Gro%C3%9Fraum-Freiburg-im-Breisgau-L%C3%B6rrach-%28mwd%29-NL-S-NL-Stuttga/1444183033/"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "4f39c73f42f12443",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Stiftungsleitung m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8536-stiftungsleitung-m-w-d-1451"
+  },
+  {
    "baseline": true,
    "company": "OHB",
    "distance_km": 383,
@@ -73226,6 +74192,33 @@
    "url": "https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Hamburg-Area/A320-Flightline---Delivery-Avionic--d-f-m-_JR10249556"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "lager -3"
+   ],
+   "id": "4be1eb517b209888",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Teamleiter m/w/d Lager",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8513-teamleiter-m-w-d-lager"
+  },
+  {
    "baseline": true,
    "company": "InnoSenT",
    "desc": {
@@ -73557,6 +74550,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -73578,7 +74572,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Stiftungsleitung m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8536-stiftungsleitung-m-w-d"
   },
@@ -74099,6 +75093,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -74120,7 +75115,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Datenanalyst (m/w/d) für Healthcare-Daten und Transformation",
    "url": "https://karriere.medatixx.de/jobs/Datenanalyst-mwd-fuer-Healthcare-Daten-und-Transformation-de-j1039.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -76141,6 +77136,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -76160,7 +77156,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Cloud Administrator (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Cloud-Administrator-mwd-de-j1029.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -76583,6 +77579,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -76604,7 +77601,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Manager of Branchen & Customer Consulting m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8557-manager-of-branchen-customer-consulting-m-w-d"
   },
@@ -77131,6 +78128,31 @@
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7454?c=career-ohb&lang=de-DE"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "42362d37a241b37f",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Mitarbeiter m/w/d Grünpflege & Gebäudeservice",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8514-mitarbeiter-m-w-d-gruenpflege-gebaeudeservice-1438"
+  },
+  {
    "baseline": true,
    "company": "msg",
    "desc": {
@@ -77344,6 +78366,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -77363,7 +78386,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Cyber Security Analyst (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Cyber-Security-Analyst-mwd-de-j986.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -80173,6 +81196,61 @@
    "url": "https://m3maco.dvinci-hr.com/de/jobs/68/senior-manager-energiewirtschaft-wmd-fur-m3-austria"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "3ace4e1d8c84d892",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Master Data Officer m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8483-master-data-officer-m-w-d-1442"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "product owner +6",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "3acc9e3f435a524a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 7,
+   "status": "offen",
+   "title": "Product Owner m/w/d - Pricing",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8528-product-owner-m-w-d-pricing"
+  },
+  {
    "baseline": true,
    "company": "Siemens",
    "distance_km": 192,
@@ -80195,6 +81273,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -80217,7 +81296,7 @@
    "old": false,
    "remote": false,
    "score": 6,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Projektkoordinator (m/w/d) Partner- und Vertragsmanagement",
    "url": "https://karriere.medatixx.de/jobs/Projektkoordinator-mwd-Partner-und-Vertragsmanagement-de-j1048.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -81111,6 +82190,33 @@
    "url": "https://www.valentum.de/stellenanzeige/2182/kiel-senior-systems-engineer-comintcesmcecm.html"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "38a8fc7b22fd536a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Mitarbeiter im Messebau m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8542-mitarbeiter-im-messebau-m-w-d"
+  },
+  {
    "baseline": true,
    "company": "Diehl",
    "distance_km": null,
@@ -81308,6 +82414,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -81329,7 +82436,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Strategic Category Manager m/w/d Textil",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8534-strategic-category-manager-m-w-d-textil"
   },
@@ -82012,6 +83119,34 @@
    "url": "https://jobs.adesso-group.com/job/Berlin-Software-Architect-Frontend-%28all-genders%29-BE-10969/934398555/"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "engineer +2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "35af1221211a8fb7",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 3,
+   "status": "offen",
+   "title": "Industrial Engineer m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8302-industrial-engineer-m-w-d-1308"
+  },
+  {
    "baseline": true,
    "company": "Diehl",
    "distance_km": null,
@@ -82079,6 +83214,33 @@
    "status": "offen",
    "title": "Lead Expert SAP Cloud-Applikationsmanagement (m/w/d)",
    "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-expert-sap-cloud-applikationsmanagement-m-w-d-72280"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "3584bbc3a5b83b0a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Partner Manager / Channel Manager (m/w/d) – Digital Health",
+   "url": "https://karriere.medatixx.de/jobs/Partner-Manager-Channel-Manager-mwd-Digital-Health-de-j1032.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -82880,6 +84042,33 @@
    "status": "offen",
    "title": "Senior Project Engineer (Team Lead) Systems Engineering",
    "url": "https://jobs.smartrecruiters.com/Brainlab/744000167097909"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "vertrieb -2"
+   ],
+   "id": "32b83e46c993818e",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Vertriebsmitarbeiter (m/w/d) für E-Health-Lösungen im Neukundenumfeld",
+   "url": "https://karriere.medatixx.de/jobs/Vertriebsmitarbeiter-mwd-fuer-E-Health-Loesungen-im-Neukun-de-j864.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -84396,6 +85585,34 @@
    "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebote/kundenbetreuersachbearbeiter-im-innendienst-mwd-de-j1551.html"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sales -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "2ebe83944f5fd35c",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Sales Manager m/w/d (Agenturleistungen)",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8471-sales-manager-m-w-d-agenturleistungen"
+  },
+  {
    "baseline": true,
    "company": "Stadler",
    "distance_km": 178,
@@ -84617,6 +85834,33 @@
    "status": "offen",
    "title": "Director (m/w/d) Quality Werk Mulfingen",
    "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/4104?c=ebmpapst"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "2e1ebfcb53112f71",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Manager of Branchen & Customer Success Operations m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8558-manager-of-branchen-customer-success-operations-m-w-d"
   },
   {
    "baseline": true,
@@ -85338,6 +86582,33 @@
    "url": "https://wenglorsensoric.softgarden.io/job/66086688"
   },
   {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "2c3b75ffa993b144",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "IT-Sicherheitskoordinator (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/IT-Sicherheitskoordinator-mwd-de-j1045.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
    "baseline": true,
    "company": "TÜV SÜD",
    "desc": {
@@ -85683,6 +86954,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -85705,7 +86977,7 @@
    "old": false,
    "remote": false,
    "score": -1,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Mitarbeiter m/w/d Qualitätsmanagement",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8493-mitarbeiter-m-w-d-qualitaetsmanagement-1415"
   },
@@ -86313,6 +87585,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -86335,7 +87608,7 @@
    "old": false,
    "remote": false,
    "score": -2,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Sales Consultant m/w/d Region Stuttgart",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8539-sales-consultant-m-w-d-region-stuttgart-1474"
   },
@@ -86462,6 +87735,33 @@
    "status": "offen",
    "title": "Technische:r Berater:in für Qualität im Projektmanagement",
    "url": "https://db.jobs/de-de/Suche/Technische-r-Berater-in-fuer-Qualitaet-im-Projektmanagement-13732610?jobId=612744"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "295aa15cfc8c1200",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Datenanalyst (m/w/d) für Healthcare-Daten und Transformation",
+   "url": "https://karriere.medatixx.de/jobs/Datenanalyst-mwd-fuer-Healthcare-Daten-und-Transformation-de-j1039.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -87014,6 +88314,33 @@
    "status": "offen",
    "title": "IT Solution Architekt (m/w/d)",
    "url": "https://www.saab.com/career/job-opportunities/it-solution-architekt-mwd"
+  },
+  {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "reinigung -4"
+   ],
+   "id": "272c73d4b35fdad8",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -4,
+   "status": "offen",
+   "title": "Reinigungskraft m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8507-reinigungskraft-m-w-d-1434"
   },
   {
    "baseline": true,
@@ -89169,6 +90496,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -89191,12 +90519,13 @@
    "old": false,
    "remote": false,
    "score": 7,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Product Owner m/w/d - Pricing",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8528-product-owner-m-w-d-pricing-1486"
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -89218,7 +90547,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Strategic Category Manager m/w/d Werbetechnik",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8533-strategic-category-manager-m-w-d-werbetechnik-1468"
   },
@@ -89468,6 +90797,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -89489,7 +90819,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Strategic Category Manager m/w/d Give Aways",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8531-strategic-category-manager-m-w-d-give-aways"
   },
@@ -90490,6 +91820,33 @@
    "status": "offen",
    "title": "Senior Software Developer* Java",
    "url": "https://www.valentum.de/stellenanzeige/2168/hamburg-senior-software-developer-java.html"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "1e40b418c464be6d",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "IT-Servicetechniker (m/w/d) – Systeme & Netzwerke im Außendienst",
+   "url": "https://karriere.medatixx.de/jobs/IT-Servicetechniker-mwd-Systeme-Netzwerke-im-Aussendienst-de-j592.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -92457,6 +93814,33 @@
    "url": "https://jobs.msg.group/de/jobs/865/sap-public-cloud-integration-architect-all-genders"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "195960f428107fce",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "E-Commerce Content & Experience Expert m/w/d",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8482-e-commerce-content-experience-expert-m-w-d"
+  },
+  {
    "baseline": true,
    "company": "Diehl",
    "desc": {
@@ -92925,6 +94309,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -92947,7 +94332,7 @@
    "old": false,
    "remote": false,
    "score": 6,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Project Manager m/w/d Branchen & Customer Success",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8561-project-manager-m-w-d-branchen-customer-success"
   },
@@ -93558,6 +94943,31 @@
    "status": "offen",
    "title": "Application Engineer - NX CAM (F/M/D)",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/532838"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "16a8dc981ac66d13",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Personalsachbearbeiter (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/Personalsachbearbeiter-mwd-de-j1046.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -95626,6 +97036,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -95647,7 +97058,7 @@
    "old": false,
    "remote": false,
    "score": 0,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Master Data Officer m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8483-master-data-officer-m-w-d"
   },
@@ -96470,6 +97881,7 @@
   },
   {
    "baseline": false,
+   "closed_at": "2026-12-26",
    "company": "medatixx",
    "desc": {
     "bonus": 0,
@@ -96491,7 +97903,7 @@
    "old": false,
    "remote": false,
    "score": -3,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "IT-Administrator (m/w/d) im Bereich technischer Support",
    "url": "https://karriere.medatixx.de/jobs/IT-Administrator-mwd-im-Bereich-technischer-Support-de-j680.html?sid=e142786a05d17dd75a4882d2736816a0"
   },
@@ -97270,6 +98682,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -97291,7 +98704,7 @@
    "old": false,
    "remote": false,
    "score": 1,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Senior Software Developer m/w/d Backend",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8546-senior-software-developer-m-w-d-backend-1482"
   },
@@ -99309,6 +100722,7 @@
   },
   {
    "baseline": true,
+   "closed_at": "2026-12-26",
    "company": "FLYERALARM",
    "desc": {
     "bonus": 0,
@@ -99331,7 +100745,7 @@
    "old": false,
    "remote": false,
    "score": 5,
-   "status": "offen",
+   "status": "geschlossen",
    "title": "Manager of Quality Assurance m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8556-manager-of-quality-assurance-m-w-d-1499"
   },
@@ -101020,6 +102434,33 @@
    "url": "https://db.jobs/de-de/Suche/-Senior-Planungsingenieur-in-Tele-Kommunikationstechnik-14092912?jobId=644880"
   },
   {
+   "baseline": false,
+   "company": "FLYERALARM",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 68,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "03f253a999ab7534",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Strategic Category Manager m/w/d Werbetechnik",
+   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8533-strategic-category-manager-m-w-d-werbetechnik"
+  },
+  {
    "baseline": true,
    "company": "Micro-Epsilon",
    "desc": {
@@ -101676,6 +103117,33 @@
    "status": "offen",
    "title": "B1 Licensed Aircraft Engineer – Engine Shop",
    "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=132505"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "marketing -2"
+   ],
+   "id": "0274822cbcf53d94",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Marketing Automation & CRO Manager (m/w/d)",
+   "url": "https://karriere.medatixx.de/jobs/Marketing-Automation-CRO-Manager-mwd-de-j1025.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
@@ -102448,6 +103916,31 @@
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/513069"
   },
   {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "00d1cce5907e58a9",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Mitarbeiter (m/w/d) Datenmigration im Bereich E-Health",
+   "url": "https://karriere.medatixx.de/jobs/Mitarbeiter-mwd-Datenmigration-im-Bereich-E-Health-de-j995.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
    "baseline": true,
    "company": "Hensoldt",
    "desc": {
@@ -102500,6 +103993,33 @@
    "status": "offen",
    "title": "Zollspezialist | Specialist Customs & Export Control (w/m/d)",
    "url": "https://www.dallmeier.com/de/ueber-uns/karriere/zollspezialist-specialist-customs-export-control-w/m/d"
+  },
+  {
+   "baseline": false,
+   "company": "medatixx",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 0,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "002dda2ecb841dd0",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "",
+   "old": false,
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "IT-Trainer / Schulungsmitarbeiter (m/w/d) im Bereich E-Health",
+   "url": "https://karriere.medatixx.de/jobs/IT-Trainer-Schulungsmitarbeiter-mwd-im-Bereich-E-Health-de-j992.html?sid=a427e0669ff0cc1179f252d19fbead66"
   },
   {
    "baseline": true,
