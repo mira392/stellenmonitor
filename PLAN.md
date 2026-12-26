@@ -36,7 +36,7 @@ Pro Region: wirtschaftliche Lage prüfen, Abruf einrichten und testen, danach Pa
 - Über die noch unentschiedenen Firmen aus vorschlaege.md entscheiden.
 
 ## Entscheidungen
-- Passung nur anhand des Titels (Titel, Ort, Link werden erfasst).
+- Passung anhand des Titels. In den Wunschregionen geben Merkmale der Beschreibung höchstens 3 Zusatzpunkte; gespeichert werden nur die Treffer, nicht der Text. Studium plus Berufserfahrung gibt +1, reine Ausbildungsstellen -3. Pro Lauf höchstens 300 Anzeigen (neue zuerst); alles auf einmal per `python -m jobtracker details --alle`.
 - Scoring wird bei jedem Lauf für alle Stellen neu berechnet, Config-Änderungen wirken sofort.
 - Ortsstufe 1 = <= 150 km um Bamberg (radius_km in config/locations.yml), Stufe 2 = Wunschstadt (inkl. München), Remote und "Ort unbekannt" als eigene Labels.
 - Leere Ergebnisse einer Firma schließen keine Stellen (Schutz gegen kaputte Parser).

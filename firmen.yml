@@ -102,6 +102,12 @@ firmen:
     standort_hinweis: "Bamberg"
     notiz: "25.12.2026: keine Stellen ausgeschrieben, nur Initiativbewerbung."
 
+  - name: "Bayernwerk Netz"
+    aktiv: nein
+    karriereseite_url: "https://www.bayernwerk-netz.de/de/karriere.html"
+    standort_hinweis: Bamberg
+    notiz: "Karriereseite weist automatische Abrufe ab (403)."
+
   # ===== 2. Erlangen und Herzogenaurach (inkl. Bubenreuth, Röttenbach) =====
 
   - name: Siemens Healthineers
@@ -385,6 +391,20 @@ firmen:
     browser: ja
     standort_hinweis: Nürnberg
 
+  - name: "A. Eberle"
+    aktiv: ja
+    karriereseite_url: "https://www.a-eberle.de/ueber-uns/karriere/"
+    css_selektor: div.highlight-wrapper
+    css_titel: b
+    standort_hinweis: Nürnberg
+
+  - name: "duagon"
+    aktiv: ja
+    karriereseite_url: "https://careers.duagon.com/search/?q=&locationsearch="
+    css_selektor: 'a[class*="jobCardTitle"]'
+    browser: ja
+    standort_hinweis: Nürnberg
+
   # ===== 4. Oberfranken (Coburg, Bayreuth, Kulmbach) =====
 
   - name: HUK-COBURG
@@ -547,6 +567,25 @@ firmen:
     css_titel: a.jobTitle-link
     css_ort: span.jobLocation span.jobLocation
     standort_hinweis: Würzburg
+
+  - name: "FLYERALARM"
+    aktiv: ja
+    karriereseite_url: "https://www.flyeralarm.com/karriere/de/alle-jobs"
+    css_selektor: 'a[href*="/alle-jobs/"]'
+    standort_hinweis: Würzburg
+
+  - name: "SYSTHEMIS"
+    aktiv: ja
+    karriereseite_url: "https://systhemis.jobs.personio.de/"
+    css_selektor: 'a[href*="/job/"]'
+    browser: ja
+    standort_hinweis: Würzburg
+
+  - name: "IBIS Prof. Thome"
+    aktiv: nein
+    karriereseite_url: "https://www.prof-thome-gruppe.de/karriere/#ibis"
+    standort_hinweis: Würzburg
+    notiz: "Keine einzeln verlinkten Stellen, selbst sichten."
 
   # ===== 6. München =====
 
@@ -844,6 +883,26 @@ firmen:
     browser: nein
     standort_hinweis: "Regensburg"
 
+  - name: "Valentum Engineering"
+    aktiv: ja
+    karriereseite_url: "https://www.valentum.de/karriere/stellenangebote.html"
+    css_selektor: div.par-ad-item
+    css_titel: h3.par-ad-title
+    css_ort: div.par-ad-more-info
+    standort_hinweis: Regensburg
+
+  - name: "Tieto"
+    aktiv: ja
+    # Konzernweiter Stellenabbau 2026 (620 Stellen).
+    karriereseite_url: "https://careers.tieto.com/jobs?q=Regensburg"
+    css_selektor: div.attrax-vacancy-tile
+    css_titel: a.attrax-vacancy-tile__title
+    css_ort: '.attrax-vacancy-tile__location-freetext .attrax-vacancy-tile__item-value'
+    browser: ja
+    klick_selektor: 'a[aria-label*="Next"]'
+    max_seiten: 5
+    standort_hinweis: Regensburg
+
   # ===== 8. Freiburg =====
 
   - name: "Haufe Group"
@@ -1060,3 +1119,8 @@ firmen:
     css_titel: h3
     css_ort: p.icon--start-location_on
     browser: nein
+
+  - name: "XITASO"
+    aktiv: ja
+    ats_typ: personio
+    ats_kennung: xitaso

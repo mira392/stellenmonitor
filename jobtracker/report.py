@@ -7,6 +7,7 @@ import re
 from datetime import date, datetime
 from html import escape
 from pathlib import Path
+from urllib.parse import quote, quote_plus
 from zoneinfo import ZoneInfo
 
 from .geo import Locator, haversine_km
@@ -14,6 +15,9 @@ from .geo import Locator, haversine_km
 OUTLINES = Path(__file__).with_name("laender.json")
 MAP_FILE = "00_Karte.html"
 NEW_DAYS = 3
+# "Initiativbewerbung", "initiativ", aber nicht "Initiative ..."; ohne Angebote nur für Schüler/Studierende
+_INITIATIV = re.compile(r"initiativ(?!e)|speculative application|unsolicited application", re.I)
+_STUDENTS = re.compile(r"schüler|studentisch|studierende(?!.*professionals)", re.I)
 FIT_RANK = {"hoch": 0, "mittel": 1, "niedrig": 2}
 FRANKEN = (10.3, 11.9, 49.25, 50.45)      # Ausschnitt: West, Ost, Süd, Nord
 GERMANY = (5.5, 15.3, 45.9, 55.2)
@@ -71,6 +75,8 @@ padding:14px;color:inherit;text-decoration:none}.card:hover{box-shadow:0 4px 16p
 .card h3{margin:8px 0;font-size:1.02rem}.card p{margin:0;font-size:.9rem}
 .tag{display:inline-block;font-size:.75rem;border-radius:99px;padding:2px 10px;margin-right:6px;background:#77808f;color:#fff}
 .tag.hoch{background:#1e8e4e}.tag.mittel{background:#a96f00}.tag.neu{background:#2563b8}
+.self{background:var(--card);border:2px dashed var(--dot);border-radius:10px;padding:4px 18px;margin:18px 0}
+.self h2{margin-top:12px}
 table{width:100%;border-collapse:collapse;background:var(--card);font-size:.9rem}
 th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left}summary{cursor:pointer;font-size:1.2rem;margin-top:30px}
 .maps{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}.maps figure{margin:0;flex:1 1 420px}
@@ -96,6 +102,11 @@ def _badges(job: dict, today: date) -> str:
         out += '<span class="tag neu">NEU</span>'
     if job.get("old"):
         out += '<span class="tag">älter als 2 Monate</span>'
+    desc = job.get("desc")
+    if desc:
+        out += f'<span class="tag">{"Anzeige geprüft" if desc.get("ok") else "Anzeige nicht geöffnet"}</span>'
+    if desc and desc.get("profil"):
+        out += f'<span class="tag">{"Studium + Erfahrung" if desc["profil"] == "studium" else "nur Ausbildung"}</span>'
     return out
 
 
@@ -103,8 +114,57 @@ def _place(job: dict, hint: str) -> str:
     return escape(job["location"] or (f"{hint} (laut Firma)" if hint else "Ort unbekannt"))
 
 
-def region_page(region: dict, jobs: list[dict], hints: dict[str, str], stand: str, today: date) -> str:
+def _table(jobs: list[dict], hints: dict[str, str], today: date) -> str:
+    rows = "".join(
+        f'<tr><td><a href="{_url(j["url"])}" target="_blank" rel="noopener">{escape(j["title"])}</a></td>'
+        f'<td>{escape(j["company"])}</td><td>{_place(j, hints.get(j["company"], ""))}</td>'
+        f"<td>{_badges(j, today)}</td></tr>" for j in jobs)
+    return f"<table>{rows}</table>"
+
+
+SEARCH_TERMS = ("Projektleiter", "Product Owner", "Testmanager", "Testingenieur", "Softwaretester")
+
+
+def portal_links(city: str, ch: bool) -> list[tuple[str, str]]:
+    """Fertige Suchen auf Portalen, die das Tool nicht abruft."""
+    out = []
+    for term in SEARCH_TERMS:
+        q, o = quote_plus(term), quote_plus(city)
+        if ch:
+            out += [(f"jobs.ch: {term}", f"https://www.jobs.ch/de/stellenangebote/?term={q}&location={o}"),
+                    (f"Indeed: {term}", f"https://ch.indeed.com/jobs?q={q}&l={o}")]
+        else:
+            out += [(f"StepStone: {term}", f"https://www.stepstone.de/jobs/{quote(term.lower().replace(' ', '-'))}/in-{quote(city.lower())}"),
+                    (f"Indeed: {term}", f"https://de.indeed.com/jobs?q={q}&l={o}"),
+                    (f"Arbeitsagentur: {term}", f"https://www.arbeitsagentur.de/jobsuche/suche?was={q}&wo={o}&umkreis=25")]
+    return out
+
+
+def _self_check(region: dict, firms: list[tuple[str, str, str]]) -> str:
+    """Kasten mit allem, was selbst zu sichten ist: Portal-Suchen und nicht abrufbare Firmen."""
+    ch = "Bern" in region.get("suche", [])
+    out = ""
+    for city in region.get("suche", []):
+        rows: dict[str, list[str]] = {}
+        for label, u in portal_links(city, ch):
+            portal, term = label.split(": ", 1)
+            rows.setdefault(portal, []).append(f'<a href="{_url(u)}" target="_blank" rel="noopener">{escape(term)}</a>')
+        out += f"<p><b>Portale {escape(city)}</b><br>" + "<br>".join(
+            f"{portal}: {' · '.join(links)}" for portal, links in rows.items()) + "</p>"
+    if firms:
+        items = "".join(f'<li><a href="{_url(u)}" target="_blank" rel="noopener">{escape(n)}</a>'
+                        f' <span class="mu">{escape(why)}</span></li>' for n, u, why in firms)
+        out += f"<p><b>Firmen, die das Tool nicht abruft ({len(firms)}):</b></p><ul>{items}</ul>"
+    if not out:
+        return ""
+    return f'<div class="self" id="selbst"><h2>Selbst sichten</h2>{out}</div>'
+
+
+def region_page(region: dict, jobs: list[dict], hints: dict[str, str], stand: str, today: date,
+                firms: list = ()) -> str:
     title = f'Region {region["nr"]}: {region["name"]}'
+    open_apps = [j for j in jobs if _INITIATIV.search(j["title"]) and not _STUDENTS.search(j["title"])]
+    jobs = [j for j in jobs if not _INITIATIV.search(j["title"])]
     good = [j for j in jobs if j["fit"] != "niedrig"]
     body = [f'<p><a href="{MAP_FILE}">← Zur Karte</a></p><h1>{escape(title)}</h1>',
             f'<p class="mu">Stand {stand} · {len(jobs)} offene Stellen, davon {len(good)} passend · '
@@ -117,15 +177,20 @@ def region_page(region: dict, jobs: list[dict], hints: dict[str, str], stand: st
                 f'<h3>{escape(j["title"])}</h3><p><b>{escape(j["company"])}</b><br>'
                 f'{_place(j, hints.get(j["company"], ""))}</p></a>' for j in part)
             body.append(f'<h2>Passung {fit} ({len(part)})</h2><div class="grid">{cards}</div>')
-    low = [j for j in jobs if j["fit"] == "niedrig"]
+    if open_apps:
+        body.append(f"<h2>Initiativbewerbung möglich ({len(open_apps)})</h2>{_table(open_apps, hints, today)}")
+    body.append(_self_check(region, list(firms)))
+    unopened = [j for j in jobs if j["fit"] == "niedrig" and j.get("desc") and not j["desc"].get("ok")]
+    low = [j for j in jobs if j["fit"] == "niedrig" and j not in unopened]
     if low:
-        rows = "".join(
-            f'<tr><td><a href="{_url(j["url"])}" target="_blank" rel="noopener">{escape(j["title"])}</a></td>'
-            f'<td>{escape(j["company"])}</td><td>{_place(j, hints.get(j["company"], ""))}</td>'
-            f"<td>{_badges(j, today)}</td></tr>" for j in low)
+        unchecked = sum(not j.get("desc") for j in low)
         body.append(f"<details><summary>Passung niedrig ({len(low)}), zum Selbst-Sichten</summary>"
-                    f"<table>{rows}</table></details>")
-    if not jobs:
+                    f'<p class="mu">Davon {unchecked} nur nach Titel bewertet (Beschreibung nicht geprüft).</p>'
+                    f"{_table(low, hints, today)}</details>")
+    if unopened:
+        body.append(f"<details><summary>Nicht geöffnet ({len(unopened)}): Beschreibung konnte nicht geladen werden"
+                    f"</summary>{_table(unopened, hints, today)}</details>")
+    if not jobs and not open_apps:
         body.append("<p>Zurzeit keine offenen Stellen.</p>")
     return _page(title, "\n".join(body))
 
@@ -171,7 +236,7 @@ def _in_box(region: dict, box: tuple) -> bool:
 
 
 def map_page(regions: list[dict], by_region: dict, center: tuple, radius_km: float,
-             stand: str, today: date) -> str:
+             stand: str, today: date, manual: dict = {}) -> str:
     counts = {r["nr"]: sum(j["fit"] != "niedrig" for j in by_region[r["nr"]]) for r in regions}
     placed = [r for r in regions if r.get("karte")]
     most = max([counts[r["nr"]] for r in placed] + [1])
@@ -193,7 +258,8 @@ def map_page(regions: list[dict], by_region: dict, center: tuple, radius_km: flo
     rows = "".join(
         f'<tr><td>{r["nr"]}</td><td><a href="{_file(r)}">{escape(r["name"])}</a></td>'
         f'<td>{counts[r["nr"]]}</td><td>{sum(j["fit"] == "hoch" for j in by_region[r["nr"]])}</td>'
-        f'<td>{sum(_is_new(j, today) for j in by_region[r["nr"]])}</td><td>{len(by_region[r["nr"]])}</td></tr>'
+        f'<td>{sum(_is_new(j, today) for j in by_region[r["nr"]])}</td><td>{len(by_region[r["nr"]])}</td>'
+        f'<td><a href="{_file(r)}#selbst">Portale + {len(manual.get(r["nr"], []))} Firmen</a></td></tr>'
         for r in regions)
 
     def svg(p: _Projection, inner: str, label: str) -> str:
@@ -207,12 +273,12 @@ def map_page(regions: list[dict], by_region: dict, center: tuple, radius_km: flo
             f'<figure id="franken"><figcaption>Ausschnitt Franken</figcaption>'
             f'{svg(zoom, zmarks, "Karte Franken")}</figure></div>'
             f"<h2>Alle Regionen</h2><table><tr><th>Nr.</th><th>Region</th><th>passend</th><th>davon hoch</th>"
-            f"<th>neu</th><th>offen gesamt</th></tr>{rows}</table>")
+            f"<th>neu</th><th>offen gesamt</th><th>selbst sichten</th></tr>{rows}</table>")
     return _page("Stellenangebote: Karte der Regionen", body)
 
 
 def write_report(out_dir: Path, data: dict, regions: list[dict], locator: Locator,
-                 hints: dict[str, str], homes: dict[str, int]) -> int:
+                 hints: dict[str, str], homes: dict[str, int], manual_firms: list = ()) -> int:
     """Schreibt Karte und Regionsseiten aus den Website-Daten; gibt die Zahl der offenen Stellen zurück."""
     generated = datetime.fromisoformat(data["generated_at"]).astimezone(ZoneInfo("Europe/Berlin"))
     stand, today = f"{generated:%d.%m.%Y %H:%M}", datetime.now(ZoneInfo("Europe/Berlin")).date()
@@ -223,9 +289,12 @@ def write_report(out_dir: Path, data: dict, regions: list[dict], locator: Locato
         for nr in assign(j, regions, locator, hints.get(j["company"], ""), homes.get(j["company"])):
             by_region[nr].append(j)
 
+    manual: dict[int, list] = {}
+    for name, url, why in manual_firms:
+        manual.setdefault(homes.get(name, regions[-1]["nr"]), []).append((name, url, why))
     out_dir.mkdir(parents=True, exist_ok=True)
-    pages = {_file(r): region_page(r, by_region[r["nr"]], hints, stand, today) for r in regions}
-    pages[MAP_FILE] = map_page(regions, by_region, locator.center, locator.radius, stand, today)
+    pages = {_file(r): region_page(r, by_region[r["nr"]], hints, stand, today, manual.get(r["nr"], [])) for r in regions}
+    pages[MAP_FILE] = map_page(regions, by_region, locator.center, locator.radius, stand, today, manual)
     for name, html in pages.items():
         (out_dir / name).write_text(html, encoding="utf-8")
     return len(jobs)

@@ -12,6 +12,7 @@ import yaml
 
 from .browser import Browser
 from .companies import load_companies
+from . import details
 from .config import COMPANIES_FILE, DATA_DIR, REPORT_DIR, SITE_DIR, load_yaml
 from .fetch import fetch_company
 from .geo import Locator
@@ -20,6 +21,7 @@ from .report import company_regions, write_report
 from .scoring import Scorer
 from .store import job_id, load_json, merge_company, open_count, save_json, today_str
 
+MAX_DETAILS = 300     # Anzeigen pro Lauf; neue zuerst, der Rest folgt in späteren Läufen
 JOBS = DATA_DIR / "jobs.json"
 STATUS = DATA_DIR / "status.json"
 SCHEDULE_HOURS = {7, 8, 14, 15}   # Berliner Ortszeit (+1 h Cron-Verzögerung)
@@ -53,7 +55,12 @@ def enrich(job: dict, scorer: Scorer, locator: Locator, hint: str) -> dict | Non
     """Berechnet Passung und Ortsstufe; None, wenn der Titel ausgeschlossen ist."""
     if scorer.is_excluded(job["title"]):
         return None
-    points, fit, hits = scorer.score(job["title"])
+    desc = job.get("desc") or {}
+    points, fit, hits = scorer.score(job["title"], desc.get("bonus", 0), desc.get("profil", ""))
+    hits = hits + [f"Anzeige: {h}" for h in desc.get("hits", [])]
+    label = {"studium": "Studium + Berufserfahrung", "ausbildung": "nur Ausbildung verlangt"}.get(desc.get("profil"))
+    if label:
+        hits.append(f"Anzeige: {label}")
     loc = locator.analyze(job["location"], job["title"], hint)
     # Alter ab Veröffentlichung; nennt die Quelle kein Datum, ab dem ersten Fund
     since = job.get("posted") or job.get("first_seen")
@@ -104,6 +111,23 @@ def write_outputs(store: dict, status: dict, scorer: Scorer, locator: Locator, h
     save_json(SITE_DIR / "data" / "status.json", status)
 
 
+def manual_firms(entries: list[dict], status: dict) -> list[tuple[str, str, str]]:
+    """(Firma, Link, Grund) für alles, was das Tool nicht oder zuletzt erfolglos abgerufen hat."""
+    out = []
+    for e in entries:
+        inactive = str(e.get("aktiv", "ja")).lower() in ("nein", "false")
+        if not inactive and not status.get(e["name"], {}).get("error"):
+            continue
+        url = e.get("karriereseite_url") or e.get("feed_url") or ""
+        url = url[0] if isinstance(url, list) else url
+        if not url and e.get("ats_typ") == "workday":
+            tenant, wd, site = str(e["ats_kennung"]).split("?")[0].split("/")[:3]
+            url = f"https://{tenant}.{wd}.myworkdayjobs.com/{site}"
+        why = (e.get("notiz") or "wird nicht abgerufen") if inactive else "letzter Abruf fehlgeschlagen"
+        out.append((e["name"], url, why))
+    return out
+
+
 def cmd_report() -> int:
     """Schreibt Karte und Regionsseiten in den Ordner Stellenangebote, ohne Abruf."""
     data = load_json(SITE_DIR / "data" / "jobs.json", None)
@@ -115,7 +139,8 @@ def cmd_report() -> int:
     entries = yaml.safe_load(firmen)["firmen"]
     hints = {e["name"]: e.get("standort_hinweis") or "" for e in entries}
     n = write_report(REPORT_DIR, data, load_yaml("regions.yml")["regionen"],
-                     Locator(load_yaml("locations.yml")), hints, company_regions(firmen))
+                     Locator(load_yaml("locations.yml")), hints, company_regions(firmen),
+                     manual_firms(entries, load_json(STATUS, {})))
     print(f"{n} offene Stellen nach Regionen in {REPORT_DIR} geschrieben.")
     return 0
 
@@ -170,11 +195,36 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
             # Zwischenstand sichern, falls der Lauf später abbricht
             write_outputs(store, {**status, "_meta": status.get("_meta", {})}, scorer, locator, hints)
 
+        ids = details.candidates(store, scorer, locator, hints, alle=True)
+        if only:
+            ids = [i for i in ids if store[i]["company"].lower() == only.lower()]
+        ids.sort(key=lambda i: bool(store[i].get("baseline")))
+        ids = ids[:MAX_DETAILS]
+        if ids:
+            read, unread = details.check(store, ids, scorer, client, browser)
+            print(f"Beschreibungen: {read} gelesen, {unread} nicht geöffnet")
+
     status["_meta"] = {"last_run": now_utc().isoformat(timespec="seconds"), "ok": ok, "failed": failed}
     write_outputs(store, status, scorer, locator, hints)
     print(f"Fertig: {ok} Firmen ok, {failed} mit Fehler, {len(store)} Stellen im Bestand.")
     cmd_report()
     return 0
+
+
+def cmd_details(alle: bool, limit: int | None, no_browser: bool) -> int:
+    """Lädt Beschreibungen nach (ohne neuen Stellenabruf) und bewertet neu."""
+    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
+    locator = Locator(load_yaml("locations.yml"))
+    companies, _ = load_companies(COMPANIES_FILE)
+    hints = {c.name: c.standort_hinweis for c in companies}
+    store = load_json(JOBS, {})
+    ids = details.candidates(store, scorer, locator, hints, alle)[:limit]
+    print(f"{len(ids)} Anzeigen werden geprüft ...", flush=True)
+    with Browser(enabled=not no_browser) as browser:
+        read, unread = details.check(store, ids, scorer, Client(), browser)
+    print(f"Beschreibungen: {read} gelesen, {unread} nicht geöffnet")
+    write_outputs(store, load_json(STATUS, {}), scorer, locator, hints)
+    return cmd_report()
 
 
 def cmd_rescore() -> int:
@@ -199,7 +249,13 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--force", action="store_true")
     sub.add_parser("rescore", help="Passung neu berechnen, ohne Abruf")
     sub.add_parser("report", help="Karte und Regionsseiten in Stellenangebote/ schreiben")
+    d = sub.add_parser("details", help="Stellenbeschreibungen der Wunschregionen prüfen")
+    d.add_argument("--alle", action="store_true", help="auch ältere Stellen, nicht nur neue")
+    d.add_argument("--limit", type=int, help="höchstens so viele Anzeigen")
+    d.add_argument("--no-browser", action="store_true", help="Playwright nicht verwenden")
     a = ap.parse_args(argv)
+    if a.cmd == "details":
+        return cmd_details(a.alle, a.limit, a.no_browser)
     if a.cmd == "guard":
         return cmd_guard(a.force)
     if a.cmd == "rescore":

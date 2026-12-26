@@ -43,6 +43,8 @@ def test_full_run(tmp_path, monkeypatch):
     monkeypatch.setattr(m, "JOBS", data / "jobs.json")
     monkeypatch.setattr(m, "STATUS", data / "status.json")
     monkeypatch.setattr(m, "SITE_DIR", site)
+    monkeypatch.setattr(m, "REPORT_DIR", tmp_path / "report")   # echte Regionsseiten nicht überschreiben
+    monkeypatch.setattr(m, "MAX_DETAILS", 0)                    # kein echtes Internet
     monkeypatch.setattr(m, "Client", lambda: Client(delay=(0, 0)))
 
     try:

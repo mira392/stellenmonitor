@@ -42,8 +42,13 @@ plus:
   "requirements": 3
   "anforderung": 3
   "business analyst": 2
-  "projektmanage": 2
-  "projektleit": 2
+  "projektmanage": 4
+  "*projektleit": 4
+  "projektkoordinat": 4
+  "project manage": 4
+  "project coordinat": 4
+  "project lead": 4
+  "pmo!": 4
   # Systems Engineering
   "systems engineer": 5
   "system engineer": 5
@@ -103,6 +108,29 @@ minus:
   "elektriker": -4
   "fahrer!": -3
   "reinigung": -4
+
+# Merkmale in der Stellenbeschreibung (nur Wunschregionen). Zusatzpunkte auf den Titel,
+# zusammen höchstens max_bonus: ein Titel ohne Treffer kommt damit höchstens auf "mittel".
+beschreibung:
+  max_bonus: 3
+  merkmale:
+    "automotive spice": 2
+    "aspice": 2
+    "pi-planning": 2
+    "pi planning": 2
+    "backlog": 2
+    "istqb": 2
+    "polarion": 2
+    "canoe": 2
+    "user stor": 1
+    "scrum": 1
+    "releaseplan": 1
+    "release-plan": 1
+    "requirements engineering": 1
+    "anforderungsmanagement": 1
+    "testautomatisierung": 1
+    "test automation": 1
+    "infotainment": 1
 
 # Punktgrenzen für die drei Stufen (Summe der Gewichte)
 thresholds:

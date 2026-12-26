@@ -263,6 +263,22 @@
   "title": "Account Manager",
   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=137389"
  },
+ "01bbb543db8ca40a": {
+  "baseline": true,
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Produktmanager:in (m/w/d)",
+  "url": "https://www.a-eberle.de/stellenangebote/produktmanagerin-mwd-im-bereich-power-quality-system/"
+ },
  "01bf3a8410dd06f2": {
   "baseline": true,
   "company": "Siemens",
@@ -415,6 +431,17 @@
   "title": "Entwicklungsingenieur (m/w/d) im Bereich Robotik für unbemannte Landsysteme",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-im-bereich-robotik-fuer-unbemannte-landsysteme"
  },
+ "02c94fac7bd0f73e": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2026-07-23",
+  "status": "offen",
+  "title": "Security Engineer (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/2725968"
+ },
  "02db547f30743bf6": {
   "baseline": true,
   "company": "Diehl",
@@ -424,6 +451,22 @@
   "status": "offen",
   "title": "Trainee (m/w/d) technischer Einkauf",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/trainee-m-w-d-technischer-einkauf"
+ },
+ "02e3d2e4d43bc287": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Digitaldrucker m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8577-digitaldrucker-m-w-d"
  },
  "02f8c05017ef59cb": {
   "baseline": true,
@@ -679,6 +722,17 @@
   "title": "Kfz Mechatroniker (mwd) am Standort Ingolstadt",
   "url": "https://jobs.man.eu/job/Ingolstadt-Kfz-Mechatroniker-%28mwd%29-am-Standort-Ingolstadt-85055/1132611601/"
  },
+ "04eca4ddf802da13": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin",
+  "posted": "2026-07-20",
+  "status": "offen",
+  "title": "Business Development Manager Public Sector (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/2719209"
+ },
  "0503a1a76080ee49": {
   "baseline": true,
   "company": "Krones",
@@ -739,6 +793,16 @@
   "status": "offen",
   "title": "Entwicklungsingenieur (m/w/d) IT-Sicherheit / Cyberabwehr - 260607 Überlingen",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-it-sicherheit-cyberabwehr-260607-ueberlingen"
+ },
+ "0552cbedd37719ca": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Baden-Württemberg | Metzingen | Young Professionals",
+  "status": "offen",
+  "title": "FPGA-Entwickler* | Xilinx Spartan / Zynq",
+  "url": "https://www.valentum.de/stellenanzeige/2157/metzingen-fpga-entwickler-xilinx-spartan-zynq.html"
  },
  "05738ba59f52b288": {
   "baseline": true,
@@ -1011,6 +1075,16 @@
   "title": "FPGA / Embedded Software Engineer (all genders) - eMoSys GmbH",
   "url": "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/fpga-/-embedded-software-engineer-all-genders-emosys-gmbh/"
  },
+ "0771d315e91d3dfd": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Schleswig-Holstein | Kiel | Experten",
+  "status": "offen",
+  "title": "Project Lead* / Project Manager* Software Development",
+  "url": "https://www.valentum.de/stellenanzeige/2069/kiel-project-lead-project-manager-software-development.html"
+ },
  "078dbaee59fbf499": {
   "baseline": true,
   "company": "PPI",
@@ -1020,6 +1094,22 @@
   "status": "offen",
   "title": "Cloud Platform Developer (m/w/d)",
   "url": "https://www.ppi-group.eu/de/karriere/jobfinder/ausschreibung/1238451797-cloud-platform-developer-m-w-d.html"
+ },
+ "0794070b1ce623f2": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Manager of Quality Assurance m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8556-manager-of-quality-assurance-m-w-d-1499"
  },
  "0796763581b5859d": {
   "baseline": true,
@@ -1082,6 +1172,22 @@
   "status": "offen",
   "title": "Steinecker - Sachbearbeiter (m/w/d)* Transportmanagement",
   "url": "https://jobs.krones.group/de/jobs/72334/steinecker-sachbearbeiter-mwd-transportmanagement"
+ },
+ "07c42de3deb6f1cf": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior SAP FI/CO Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-fi-co-consultant-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-2893"
  },
  "07ce7aa80d9cccc8": {
   "baseline": true,
@@ -1620,6 +1726,22 @@
   "title": "Estágio Profissional - Microsoft 365 Information Governance (m/fd)",
   "url": "https://jobs.testo.com/4564-estagio-profissional-microsoft-365-information-governance-m-fd/de/job.html"
  },
+ "0bb65234aa2f9e07": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior AI Engineer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-ai-engineer-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-2833"
+ },
  "0bd9099c4890f842": {
   "baseline": true,
   "company": "TenneT",
@@ -1699,6 +1821,33 @@
   "status": "offen",
   "title": "Test Automation Engineer (m/w/d)",
   "url": "https://imbus.dvinci-hr.com/de/jobs/184/test-automation-engineer-mwd"
+ },
+ "0c6743f9cd62b58b": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Senior Software Developer m/w/d Backend",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8546-senior-software-developer-m-w-d-backend-1482"
+ },
+ "0c688deea5eeb459": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2023-06-02",
+  "status": "offen",
+  "title": "Senior Agile Coach (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/1140391"
  },
  "0c6f2494e737d483": {
   "baseline": true,
@@ -2052,6 +2201,23 @@
   "title": "Senior IT Service & Process Manager:in (m/w/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8534?c=career-ohb&lang=de-DE"
  },
+ "0eeb1c40728630f0": {
+  "baseline": true,
+  "closed_at": "2026-12-26",
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "geschlossen",
+  "title": "weiterlesen",
+  "url": "https://www.a-eberle.de/stellenangebote/werkstudentin-im-bereich-mess-und-regelungstechnik-mwd/"
+ },
  "0f4cbdb0ca501e40": {
   "baseline": true,
   "company": "SPL Powerlines",
@@ -2071,6 +2237,16 @@
   "status": "offen",
   "title": "Frontend Entwickler Angular (w/m/d)",
   "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10727/?keyword=Test"
+ },
+ "0f5a57b8c29f5e39": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Baden-Württemberg | Stuttgart | Experten",
+  "status": "offen",
+  "title": "Project Manager* Customer Projects",
+  "url": "https://www.valentum.de/stellenanzeige/2176/stuttgart-project-manager-customer-projects.html"
  },
  "0f8aec8922e7957b": {
   "baseline": true,
@@ -2295,6 +2471,22 @@
   "status": "offen",
   "title": "Hardware Engineer in Test Systems (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/hardware-engineer-in-test-systems-m-w-d"
+ },
+ "10cba297ee7ce10f": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Master Data Officer m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8483-master-data-officer-m-w-d"
  },
  "10d9d566470c1755": {
   "baseline": true,
@@ -2760,6 +2952,17 @@
   "title": "Controller (m/f/d)",
   "url": "https://b-plus.jobs.personio.de/job/2821941"
  },
+ "15157712756b7b0e": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2025-07-02",
+  "status": "offen",
+  "title": "Business Development Manager - Individualsoftware (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/2207628"
+ },
  "151799402f3eab6b": {
   "baseline": true,
   "company": "SPIRIT-TESTING",
@@ -3191,6 +3394,22 @@
   "title": "Bauleiter | Construction Manager, PV / BESS / Charging (m/w/d) – Deutschland & Österreich (Schwerpunkt Deutschland)",
   "url": "https://jobs.powerlines-group.com/Vacancies/1227/Description/1"
  },
+ "17ebdf8ab8b6081e": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Project Manager m/w/d Branchen & Customer Success",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8561-project-manager-m-w-d-branchen-customer-success"
+ },
  "17fc5eda9f46c634": {
   "baseline": true,
   "company": "Diehl",
@@ -3343,6 +3562,16 @@
   "title": "SAP Public Cloud Integration Architect (all genders)",
   "url": "https://jobs.msg.group/de/jobs/865/sap-public-cloud-integration-architect-all-genders"
  },
+ "196d64f1b0ac329e": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "Senior CX/CIM Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-cx-cim-consultant-m-f-d-tieto-tech-consulting-in-vienna-austria-jid-2998"
+ },
  "196f99dca4b7dd16": {
   "baseline": true,
   "company": "SPL Powerlines",
@@ -3467,6 +3696,22 @@
   "title": "Junior SOC Analyst (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/junior-soc-analyst-m-w-d"
  },
+ "1a92d919c71ec1cf": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Customer Solution Consultant m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8463-customer-solution-consultant-m-w-d"
+ },
  "1a940689ebbb804d": {
   "baseline": true,
   "company": "MTU Aero Engines",
@@ -3526,6 +3771,22 @@
   "status": "offen",
   "title": "Kfz Elektriker (mwd) am Standort Sangerhausen",
   "url": "https://jobs.man.eu/job/Sangerhausen-Kfz-Elektriker-%28mwd%29-am-Standort-Sangerhausen-06526/1457439433/"
+ },
+ "1ab6a2ab47440b1f": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Sales Executive - Tieto Banktech (m/f/d)",
+  "url": "https://careers.tieto.com/job/sales-executive-tieto-banktech-m-f-d-in-regensburg-germany-jid-3488"
  },
  "1ad923a9320077db": {
   "baseline": true,
@@ -3638,6 +3899,16 @@
   "title": "Freiberufliche Unterstützung – Software‑Testautomatisierung",
   "url": "https://www.simplytest.de/jobs/freiberufliche-unterstuetzung-software-testautomatisierung/"
  },
+ "1b7708cc05d7976c": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "Senior SAP Logistics Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-logistics-consultant-m-f-d-tieto-tech-consulting-in-linz-austria-jid-2971"
+ },
  "1b7713267dab746b": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -3739,6 +4010,22 @@
   "title": "Systemingenieur:in (m/w/d) Requirements Engineering für Satellitenkommunikationssysteme",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9239?c=career-ohb&lang=de-DE"
  },
+ "1c5d44f83b9ea7dd": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "System Engineer m/w/d Linux",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7816-system-engineer-m-w-d-linux"
+ },
  "1c5db02b219a1b51": {
   "baseline": true,
   "company": "Brainlab",
@@ -3749,6 +4036,16 @@
   "status": "offen",
   "title": "SAP Platform Engineer (m/w/d) – BTP, BDC, Cloud & AI",
   "url": "https://jobs.smartrecruiters.com/Brainlab/744000167705798"
+ },
+ "1c7078cbee7f6a08": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "SAP Solution Architect (m/f/d) [Full-time / part-time] - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/sap-solution-architect-m-f-d-full-time-part-time-tieto-tech-consulting-in-vienna-austria-jid-702"
  },
  "1c7bd5da97be093d": {
   "baseline": true,
@@ -4032,6 +4329,22 @@
   "status": "offen",
   "title": "Serviceberater (mwd) am Standort Hirschberg",
   "url": "https://jobs.man.eu/job/Hirschberg-Serviceberater-%28mwd%29-am-Standort-Hirschberg-69493/1417737233/"
+ },
+ "1e44625002640c8e": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Hamburg | Hamburg | Experten",
+  "status": "offen",
+  "title": "Senior Software Developer* Java",
+  "url": "https://www.valentum.de/stellenanzeige/2168/hamburg-senior-software-developer-java.html"
  },
  "1e5e25287c5a2fcd": {
   "baseline": false,
@@ -4325,6 +4638,22 @@
   "title": "Chef de projet",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/chef-de-projet2"
  },
+ "20cdf9f5a060a1b4": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Strategic Category Manager m/w/d Give Aways",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8531-strategic-category-manager-m-w-d-give-aways"
+ },
  "20e66aef83540cea": {
   "baseline": true,
   "company": "Testo",
@@ -4447,6 +4776,38 @@
   "status": "offen",
   "title": "Designer - Kids Apparel - temp. until 31.12.2027 - BU Lifestyle (m/f/d)",
   "url": "https://jobs.adidas-group.com/job/Herzogenaurach-Designer-Kids-Apparel-temp_-until-31_12_2027-BU-Lifestyle-%28mfd%29-BY/1467185233/"
+ },
+ "21c11b2121cac49b": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Strategic Category Manager m/w/d Werbetechnik",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8533-strategic-category-manager-m-w-d-werbetechnik-1468"
+ },
+ "21cefbd0d82243dd": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Product Owner m/w/d - Pricing",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8528-product-owner-m-w-d-pricing-1486"
  },
  "21f01e4dceb6fe56": {
   "baseline": true,
@@ -5034,6 +5395,22 @@
   "title": "Senior System Architect (m/w/d) Integration, Verification & Validation",
   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/senior-system-architect-m-w-d-integration-verification-validation_251563-1696192.html"
  },
+ "2548348171433edc": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Lagerist m/w/d mit gelegentlicher Fahrtätigkeit bis 7,5 t",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8320-lagerist-m-w-d-mit-gelegentlicher-fahrtaetigkeit-bis-7-5-t"
+ },
  "257aaa01ba8719a8": {
   "baseline": true,
   "company": "MTU Aero Engines",
@@ -5526,6 +5903,22 @@
   "title": "Cyber Security Manager (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9182?c=career-ohb&lang=de-DE"
  },
+ "2995316d6701f33a": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Sales Consultant m/w/d Region Stuttgart",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8539-sales-consultant-m-w-d-region-stuttgart-1474"
+ },
  "29983b1aad33f3df": {
   "baseline": true,
   "company": "Omterra",
@@ -5565,6 +5958,16 @@
   "status": "offen",
   "title": "Kfz Mechatroniker (mwd) am Standort Kirchheim (Hessen)",
   "url": "https://jobs.man.eu/job/Kirchheim-Kfz-Mechatroniker-%28mwd%29-am-Standort-Kirchheim-%28Hessen%29-36275/1008365101/"
+ },
+ "29d0e0e78f2ac181": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Senior SAP Solution Sales Manager (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-solution-sales-manager-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-3165"
  },
  "29ed6ba29530fa26": {
   "baseline": true,
@@ -5710,6 +6113,16 @@
   "title": "Projektleiter (m/w/d) Trägerfahrzeuge für Luftverteidigungssysteme",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/projektleiter-m-w-d-traegerfahrzeuge-fuer-luftverteidigungssysteme"
  },
+ "2aff61eb7006ece4": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "Technical SAP Consultant (m/f/d) SAP Business AI - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/technical-sap-consultant-m-f-d-sap-business-ai-tieto-tech-consulting-in-graz-austria-jid-3126"
+ },
  "2b0d415758feaf1b": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -5740,6 +6153,22 @@
   "status": "offen",
   "title": "Inbetriebsetzung (w/m/d) Sicherheitstechnik",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/532586"
+ },
+ "2b4ef1dfd869ebe2": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Mitarbeiter m/w/d Qualitätsmanagement",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8493-mitarbeiter-m-w-d-qualitaetsmanagement-1415"
  },
  "2b7f0e05a0dc94d9": {
   "baseline": true,
@@ -6054,6 +6483,16 @@
   "status": "offen",
   "title": "Inhouse Consultant (m/w/d) Strategische Programme & Operating Models",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/inhouse-consultant-m-w-d-strategische-programme-operating-models"
+ },
+ "2de0ba94e7792765": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "Senior SAP FI/CO Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-fi-co-consultant-m-f-d-tieto-tech-consulting-in-graz-austria-jid-2892"
  },
  "2de5f8571edebf43": {
   "baseline": true,
@@ -6650,6 +7089,16 @@
   "title": "Zerspanungsmechaniker / CNC-Fräser (m/w/d)",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4636046101"
  },
+ "3218fa5e9ecb0ad6": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Memmingen | Young Professionals | Experten",
+  "status": "offen",
+  "title": "Hardwareentwickler* Elektronik",
+  "url": "https://www.valentum.de/stellenanzeige/2172/memmingen-hardwareentwickler-elektronik.html"
+ },
  "324ed8d8fd870835": {
   "baseline": true,
   "company": "Lufthansa Technik",
@@ -6691,6 +7140,17 @@
   "status": "offen",
   "title": "Elektrotechnik Ingenieur (w/m/d) für Inbetriebnahmen in der Energieversorgung",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533312"
+ },
+ "329627a4777df5b1": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Pozuelo de Alarcón (Madrid)",
+  "posted": "2026-05-13",
+  "status": "offen",
+  "title": "Senior Software Engineer für unsere Standorte in Spanien (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/2633040"
  },
  "32cb7ef404fdf881": {
   "baseline": true,
@@ -6772,6 +7232,16 @@
   "status": "offen",
   "title": "Systemmanager (m/w/d) Smart Factory",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/systemmanager-m-w-d-smart-factory"
+ },
+ "33a3c2dbc318c7f1": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "(Senior) Fullstack Developer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-fullstack-developer-m-f-d-tieto-tech-consulting-in-vienna-austria-jid-2740"
  },
  "33bd5e3e48f35268": {
   "baseline": true,
@@ -7230,6 +7700,22 @@
   "title": "Logistikplaner (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/logistikplaner-m-w-d3"
  },
+ "37dabe0c195102de": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Strategic Category Manager m/w/d Textil",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8534-strategic-category-manager-m-w-d-textil"
+ },
  "381faff1a9cf84c4": {
   "baseline": true,
   "company": "Siemens",
@@ -7280,6 +7766,16 @@
   "status": "offen",
   "title": "Gestionnaire Moyens Généraux (F/H)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/gestionnaire-moyens-generaux-f-h2"
+ },
+ "38ab4265fe64b33d": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Schleswig-Holstein | Kiel | Experten",
+  "status": "offen",
+  "title": "Senior Systems Engineer* COMINT/CESM/CECM",
+  "url": "https://www.valentum.de/stellenanzeige/2182/kiel-senior-systems-engineer-comintcesmcecm.html"
  },
  "38b0340e1153c2bc": {
   "baseline": true,
@@ -7413,6 +7909,22 @@
   "title": "Syndikusrechtsanwältin Senior Legal Counsel AI (w/m/d)",
   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101726"
  },
+ "39922fff03eb7d0e": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Mitarbeiter Steuerabteilung m/w/d in Voll- oder Teilzeit",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7188-mitarbeiter-steuerabteilung-m-w-d-in-voll-oder-teilzeit"
+ },
  "39c62b64c9e0d676": {
   "baseline": true,
   "company": "TenneT",
@@ -7483,6 +7995,32 @@
   "title": "Projektleiter (m/w/d) Luftwaffensysteme IRIS-T SLX",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/projektleiter-m-w-d-luftwaffensysteme-iris-t-slx"
  },
+ "3a399f501e571eee": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Produktionsmitarbeiter m/w/d - Kesselsdorf",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5329-produktionsmitarbeiter-m-w-d-kesselsdorf"
+ },
+ "3a4931e6ffc5429a": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Technical SAP Consultant (m/f/d) SAP Business AI - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/technical-sap-consultant-m-f-d-sap-business-ai-tieto-tech-consulting-in-berlin-germany-jid-3237"
+ },
  "3a4cff5e94b057f4": {
   "baseline": true,
   "company": "SPL Powerlines",
@@ -7534,6 +8072,32 @@
   "status": "offen",
   "title": "Support Engineer - 3rd Level (m/w/d) Elternzeitvertretung",
   "url": "https://karriere.akdb.de/karriere/Support-Engineer-3rd-Level-mwd-Elternzeitvertretung-de-j1184.html"
+ },
+ "3ab27786c1857426": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "AI & Data Architect (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/ai-and-data-architect-m-f-d-tieto-tech-consulting-in-vienna-austria-jid-2081"
+ },
+ "3ac25aeabbb6fdf9": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München | Experten",
+  "status": "offen",
+  "title": "IT-Projektleiter* für gebäudenahe IT-Infrastruktur",
+  "url": "https://www.valentum.de/stellenanzeige/2163/muenchen-it-projektleiter-fuer-gebaeudenahe-it-infrastruktur.html"
  },
  "3ac99987f69632dd": {
   "baseline": true,
@@ -7990,6 +8554,22 @@
   "title": "Technical Supervisor Substations",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=5348089&jobId=119507"
  },
+ "3dded611f9fda4e3": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Global Senior Sales Manager – Telecom | Europe",
+  "url": "https://careers.tieto.com/job/global-senior-sales-manager-telecom-europe-in-regensburg-germany-jid-3339"
+ },
  "3de10d5448f328dd": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -8408,6 +8988,22 @@
   "title": "Servicetechniker (wmd) Schwerpunkt Kalibrierung und Wartung",
   "url": "https://careers.endress.com/Germany/job/Frankfurt-Servicetechniker-%28wmd%29-Schwerpunkt-Kalibrierung-und-Wartung-60487/1468324133/"
  },
+ "4071dc501870bd62": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior Sales Manager for Financial Services (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sales-manager-for-financial-services-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-1058"
+ },
  "407a0de4be5c0900": {
   "baseline": true,
   "company": "Löwenstein Medical",
@@ -8764,6 +9360,16 @@
   "title": "Senior Manager (m/w/d) – Teamlead Fachteam Telekommunikation",
   "url": "https://m3maco.dvinci-hr.com/de/jobs/61/senior-manager-mwd-teamlead-fachteam-telekommunikation"
  },
+ "42f788b34f43ef43": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "Technical SAP Consultant (m/f/d) SAP Business AI - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/technical-sap-consultant-m-f-d-sap-business-ai-tieto-tech-consulting-in-vienna-austria-jid-3124"
+ },
  "42ff2014c80456b9": {
   "baseline": true,
   "company": "Lufthansa Technik",
@@ -8785,6 +9391,17 @@
   "title": "DevSecOps Engineer Kubernetes & AI-Platform-Security (m/w/d)",
   "url": "https://karriere.akdb.de/karriere/DevSecOps-Engineer-Kubernetes-AI-Platform-Security-mwd-de-j1140.html"
  },
+ "4301eee6abbeca72": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Pozuelo de Alarcón (Madrid)",
+  "posted": "2025-04-10",
+  "status": "offen",
+  "title": "Unsolicited application for our offices in Spain",
+  "url": "https://xitaso.jobs.personio.de/job/2052593"
+ },
  "430df6c36180581d": {
   "baseline": true,
   "company": "OHB",
@@ -8804,6 +9421,22 @@
   "status": "offen",
   "title": "Eisenbahnbetriebsleiter (w/m/d)",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/527634"
+ },
+ "438a3a56acba00c2": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Manager of Branchen & Customer Consulting m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8557-manager-of-branchen-customer-consulting-m-w-d"
  },
  "43997f44f5d7e2c5": {
   "baseline": true,
@@ -8875,6 +9508,22 @@
   "status": "offen",
   "title": "FACTS Installation Cost & Tender Engineer (f/m/d)",
   "url": "https://jobs.omterra.com/de_DE/jobs/FolderDetail/FACTS-Installation-Cost-Tender-Engineer-f-m-d/299667"
+ },
+ "44157d3422e4305d": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Produktionsmitarbeiter m/w/d Würzburg - Heuchelhof",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5333-produktionsmitarbeiter-m-w-d-wuerzburg-heuchelhof"
  },
  "442a30320b68635e": {
   "baseline": true,
@@ -9059,6 +9708,17 @@
   "title": "Software Ingenieur:in (m/w/d) für Erdbeobachtungssatelliten – On-Board Software",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9076?c=career-ohb&lang=de-DE"
  },
+ "45c4a29c2103f162": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2025-12-18",
+  "status": "offen",
+  "title": "DevOps & Cloud Engineer (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/2466709"
+ },
  "45d685253e9b1f2c": {
   "baseline": true,
   "company": "Diehl",
@@ -9068,6 +9728,16 @@
   "status": "offen",
   "title": "Duális képzés (Nyírbátor)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/dualis-kepzes-nyirbator"
+ },
+ "45d85da88cbfe973": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "Senior SAP FI/CO Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-fi-co-consultant-m-f-d-tieto-tech-consulting-in-vienna-austria-jid-2890"
  },
  "45e04842bcfdadab": {
   "baseline": true,
@@ -9100,6 +9770,25 @@
   "status": "offen",
   "title": "UI Designer for Healthcare/MedTech Products (f/m/d)",
   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101496"
+ },
+ "45f4775a78816c6f": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 3,
+   "hits": [
+    "backlog",
+    "scrum"
+   ],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Product Owner m/w/d Corporate Shops & Punchout",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7620-product-owner-m-w-d-corporate-shops-punchout"
  },
  "45f8692ce51509a7": {
   "baseline": true,
@@ -9192,6 +9881,22 @@
   "status": "offen",
   "title": "Sachbearbeiter Travel Management (m/w/d)",
   "url": "https://www.saab.com/career/job-opportunities/sachbearbeiter-travel-management-mwd"
+ },
+ "46a5c05902f9d900": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Maschinenbediener m/w/d - Marktheidenfeld Dillberg",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5334-maschinenbediener-m-w-d-marktheidenfeld-dillberg"
  },
  "46aec1f358d3ccd1": {
   "baseline": true,
@@ -9332,6 +10037,22 @@
   "status": "offen",
   "title": "Initiativbewerbungen - Herbolzheim",
   "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/3796?c=ebmpapst"
+ },
+ "47d29e8f7c920524": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München | Experten",
+  "status": "offen",
+  "title": "Senior IT Prozessmanager und IT Business Architekt*",
+  "url": "https://www.valentum.de/stellenanzeige/2165/muenchen-senior-it-prozessmanager-und-it-business-architekt.html"
  },
  "47e5858c46f67002": {
   "baseline": true,
@@ -9565,6 +10286,16 @@
   "title": "Head of Finance & Controlling",
   "url": "https://jobs.haag-streit.com/jobposting/2392423113d7d78dc8d0efb24eeb25e3e48e7ad90"
  },
+ "499e84309d23d7ce": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Memmingen | Test / Testautomatisierung | Young Professionals | Experten",
+  "status": "offen",
+  "title": "Testingenieur HF-Technik und Systemverifikation*",
+  "url": "https://www.valentum.de/stellenanzeige/2174/memmingen-testingenieur-hf-technik-und-systemverifikation.html"
+ },
  "49d340051ef0ae6e": {
   "baseline": true,
   "company": "Diehl",
@@ -9696,6 +10427,32 @@
   "status": "offen",
   "title": "Trainee Vertrieb (m/w/d)",
   "url": "https://careers.kaeser.com/job/NL-Stuttgart-%2800018200%29-Trainee-Vertrieb-%28mwd%29-NL-S-NL-Stuttga/1440370433/"
+ },
+ "4a93a5559076c156": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Neu-Ulm | Entwicklung Hardware | Experten",
+  "status": "offen",
+  "title": "Hardwareentwickler* Elektronik",
+  "url": "https://www.valentum.de/stellenanzeige/2127/neu-ulm-hardwareentwickler-elektronik.html"
+ },
+ "4af89bd553ea7043": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Stiftungsleitung m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8536-stiftungsleitung-m-w-d"
  },
  "4af946bd9914f696": {
   "baseline": true,
@@ -9868,6 +10625,16 @@
   "status": "offen",
   "title": "Senior Testingenieur für HIL & PHIL Leistungselektronik (m/w/d)",
   "url": "https://career.reinhausen.com/11896-senior-testingenieur-fuer-hil-phil-leistungselektronik-m-w-d/job.html"
+ },
+ "4c3d30bd75e32de2": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "(Senior) Fullstack Developer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-fullstack-developer-m-f-d-tieto-tech-consulting-in-graz-austria-jid-2742"
  },
  "4c61e72887348d0f": {
   "baseline": true,
@@ -10569,6 +11336,17 @@
   "title": "Außendienstmitarbeiter/Sales Manager – Berlin & Brandenburg (m/w/d)",
   "url": "https://jobs.testo.com/4454-aussendienstmitarbeiter-sales-manager-berlin-brandenburg-m-w-d/de/job.html"
  },
+ "506b5506ed017664": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2024-02-07",
+  "status": "offen",
+  "title": "Lead Software Engineer (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/1418212"
+ },
  "50ae1a57dcd257ef": {
   "baseline": true,
   "company": "NewTec",
@@ -10589,6 +11367,16 @@
   "status": "offen",
   "title": "IT Project Manager SAP (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/it-project-manager-sap-m-w-d"
+ },
+ "50e9a904c752b3a5": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Memmingen | Entwicklung Software | Young Professionals | Experten",
+  "status": "offen",
+  "title": "Softwareentwickler* für automatisierte Mess- und Prüfsysteme",
+  "url": "https://www.valentum.de/stellenanzeige/2187/memmingen-softwareentwickler-fuer-automatisierte-mess-und-pruefsysteme.html"
  },
  "5122392b0ca2f253": {
   "baseline": true,
@@ -10810,6 +11598,22 @@
   "status": "offen",
   "title": "Responsable Finance H/F",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/responsable-finance-h-f"
+ },
+ "52afa6eee6a3be71": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "System Engineer m/w/d Windows",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7978-system-engineer-m-w-d-windows"
  },
  "52c10845b36ead59": {
   "baseline": true,
@@ -11064,6 +11868,16 @@
   "title": "Laborant*in Produktanalytik Anorganik (w/m/d)",
   "url": "https://jobs.tuv.com/de/job/Laborantin-Produktanalytik-Anorganik-w_m_d-Nuernberg/22526"
  },
+ "54ace3a8ad924271": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "Senior CX/CIM Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-cx-cim-consultant-m-f-d-tieto-tech-consulting-in-graz-austria-jid-3000"
+ },
  "54adaa590b93fe2f": {
   "baseline": true,
   "company": "OHB",
@@ -11276,6 +12090,16 @@
   "title": "Project Engineer for Clinical Affairs",
   "url": "https://jobs.smartrecruiters.com/Brainlab/744000166956059"
  },
+ "55d0dc0ad42c09b6": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "(Senior) Fullstack Developer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-fullstack-developer-m-f-d-tieto-tech-consulting-in-linz-austria-jid-2741"
+ },
  "55f682e3b512fc22": {
   "baseline": true,
   "company": "Isar Aerospace",
@@ -11347,6 +12171,16 @@
   "title": "Systemingenieur:in (m/w/d) Funkschnittstelle Space to Ground für Satellitenkommunikationssysteme",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9255?c=career-ohb&lang=de-DE"
  },
+ "56802ec62d2d689a": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "AI & Data Architect (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/ai-and-data-architect-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-2773"
+ },
  "569cfe8e7cb44d04": {
   "baseline": true,
   "company": "KAESER Kompressoren",
@@ -11376,6 +12210,22 @@
   "status": "offen",
   "title": "Testautomatisierer für Backend-Systeme",
   "url": "https://www.simplytest.de/jobs/testautomatisierer-fuer-backend-systeme/"
+ },
+ "56b107a0be78aa98": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München | Experten",
+  "status": "offen",
+  "title": "Senior System Engineer SCCM/PSADT*",
+  "url": "https://www.valentum.de/stellenanzeige/2164/muenchen-senior-system-engineer-sccmpsadt.html"
  },
  "56b25d9633ceec9e": {
   "baseline": true,
@@ -11558,6 +12408,22 @@
   "status": "offen",
   "title": "Senior System Engineer mit Schwerpunkt Kubernetes / OpenShift",
   "url": "https://career.ti8m.com/offene-stellen/senior-system-engineer-mit-schwerpunkt-kubernetes-openshift/e9ece763-1f3e-4d64-a5bf-209d7c319212"
+ },
+ "57d0d7a12c5bd88c": {
+  "baseline": true,
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Applikations-/Supportspezialist:in (m/w/d)",
+  "url": "https://www.a-eberle.de/stellenangebote/technikerin-im-bereich-niederspannungsregelung-m-w-d/"
  },
  "57e4b2e2aabee049": {
   "baseline": true,
@@ -11763,6 +12629,16 @@
   "status": "offen",
   "title": "Lead Systemingenieur:in (m/w/d) Raumsegment für Satellitenkommunikationssysteme",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9242?c=career-ohb&lang=de-DE"
+ },
+ "5a4254ca6b42c411": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "Senior CX/CIM Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-cx-cim-consultant-m-f-d-tieto-tech-consulting-in-linz-austria-jid-2999"
  },
  "5a67e47691b7d27d": {
   "baseline": false,
@@ -12026,6 +12902,22 @@
   "status": "offen",
   "title": "Senior Customs Compliance Professional (f/m/d)",
   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101594"
+ },
+ "5bec026110021b34": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Instandhaltungsmechaniker m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7938-instandhaltungsmechaniker-m-w-d"
  },
  "5bfb50acce11dcc8": {
   "baseline": true,
@@ -12393,6 +13285,16 @@
   "title": "Leiter Einkauf (m/w/d)",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebot/leiter-einkauf-m-w-d-68265676/"
  },
+ "5e0cc7a428b5e2e1": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Senior Sales Manager for Financial Services (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sales-manager-for-financial-services-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-2008"
+ },
  "5e35daf81a9ce62c": {
   "baseline": true,
   "company": "Omterra",
@@ -12515,6 +13417,22 @@
   "status": "offen",
   "title": "IT-Security Architekt / Engineer (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/it-security-architekt-engineer-m-w-d3"
+ },
+ "5f13fb92acfff70f": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Business Development Manager Fulfillment m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8554-business-development-manager-fulfillment-m-w-d-1490"
  },
  "5f242b1d0857de07": {
   "baseline": true,
@@ -12648,6 +13566,16 @@
   "status": "offen",
   "title": "Kfz Mechatroniker (mwd) am Standort Itzehoe",
   "url": "https://jobs.man.eu/job/D%C3%A4geling-Kfz-Mechatroniker-%28mwd%29-am-Standort-Itzehoe-25578/1008097101/"
+ },
+ "606d9b62085b796b": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Hessen | Marburg | IT Services / Infrastruktur | Experten",
+  "status": "offen",
+  "title": "Salesforce-Administrator* (Hybrid)",
+  "url": "https://www.valentum.de/stellenanzeige/2169/marburg-salesforce-administrator-hybrid.html"
  },
  "609755e5718836cb": {
   "baseline": true,
@@ -12814,6 +13742,16 @@
   "title": "Koordinator (m/w/divers) in der Beschaffungslogistik",
   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=137029"
  },
+ "61df884a4c5fb57b": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "Senior SAP Project Manager (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-project-manager-m-f-d-tieto-tech-consulting-in-vienna-austria-jid-2198"
+ },
  "61e2e2e292f3c6c5": {
   "baseline": true,
   "company": "Testo",
@@ -12885,6 +13823,22 @@
   "title": "(Senior) SAC Planning Consultant (all genders)",
   "url": "https://jobs.msg.group/de/jobs/857/senior-sac-planning-consultant-all-genders"
  },
+ "6261146cde19f2fb": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Initiativ",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/initiativbewerbung"
+ },
  "6261fd8fd2d6ad19": {
   "baseline": true,
   "company": "Diehl",
@@ -12945,6 +13899,22 @@
   "title": "Systemarchitekt für Lenkflugkörper (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/systemarchitekt-fuer-lenkflugkoerper-m-w-d"
  },
+ "6299c94192bcad2f": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Projektmanager m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8535-projektmanager-m-w-d"
+ },
  "62b4f6c283c8a78c": {
   "baseline": true,
   "company": "medatixx",
@@ -12974,6 +13944,24 @@
   "status": "offen",
   "title": "Enterprise Architect - Cybersecurity (m/w/d)",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=4088345&jobId=113523"
+ },
+ "63250b3a1887018a": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 1,
+   "hits": [
+    "scrum"
+   ],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior SAP Project Manager (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-project-manager-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-2230"
  },
  "6336a2663b0ce985": {
   "baseline": true,
@@ -13046,6 +14034,16 @@
   "status": "offen",
   "title": "Senior Treasury Manager Liquidity & Subsidiary Financing (f/m/d)",
   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101163"
+ },
+ "638b1e1c3cbbca1f": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "Technical SAP Consultant (m/f/d) SAP Business AI - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/technical-sap-consultant-m-f-d-sap-business-ai-tieto-tech-consulting-in-linz-austria-jid-3125"
  },
  "63994799a1c4cc87": {
   "baseline": true,
@@ -13138,6 +14136,16 @@
   "title": "Fertigungs- / Prozessingenieur (m/w/d) Vakuumtechnik & Thermische Prozesse",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530998"
  },
+ "63e1b6fb5c0725e2": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Baden-Württemberg | Stuttgart | Experten",
+  "status": "offen",
+  "title": "Security Architect* / Specialist*",
+  "url": "https://www.valentum.de/stellenanzeige/2124/stuttgart-security-architect-specialist.html"
+ },
  "63edb654f66f2501": {
   "baseline": true,
   "company": "OHB",
@@ -13157,6 +14165,22 @@
   "status": "offen",
   "title": "Entwicklungsingenieur (m/w/d) Antriebssysteme für Lenkflugkörper",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-antriebssysteme-fuer-lenkflugkoerper"
+ },
+ "6406a83961e7b028": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Lagermitarbeiter m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8486-lagermitarbeiter-m-w-d"
  },
  "6408f400a51d3cef": {
   "baseline": true,
@@ -13391,6 +14415,22 @@
   "title": "Initiativbewerbung Mulfingen - Informationstechnik, Wirtschaftsinformatik",
   "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/2186?c=ebmpapst"
  },
+ "658aa8fecd82998a": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Ingolstadt | Experten",
+  "status": "offen",
+  "title": "Senior Development Engineer* Telemetrie- und Flugabbruchsysteme",
+  "url": "https://www.valentum.de/stellenanzeige/2096/ingolstadt-senior-development-engineer-telemetrie-und-flugabbruchsysteme.html"
+ },
  "65a3e3ba3b3c3fb4": {
   "baseline": true,
   "company": "SPL Powerlines",
@@ -13442,6 +14482,22 @@
   "title": "Servicetechniker Bus (mwd) im Außendienst am Standort Osnabrück",
   "url": "https://jobs.man.eu/job/Osnabr%C3%BCck-Servicetechniker-Bus-%28mwd%29-im-Au%C3%9Fendienst-am-Standort-Osnabr%C3%BCck-49090/1450593633/"
  },
+ "65cf09e57943c656": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Teamleiter m/w/d Lager",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8513-teamleiter-m-w-d-lager-1446"
+ },
  "65e6140ff254c648": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -13451,6 +14507,16 @@
   "status": "offen",
   "title": "Studium Digital Engineering Maschinenbau im Praxisverbund (wmd) im Werk Salzgitter 2027",
   "url": "https://jobs.man.eu/job/Salzgitter-Studium-Digital-Engineering-Maschinenbau-im-Praxisverbund-%28wmd%29-im-Werk-Salzgitter-2027-38239/1428121533/"
+ },
+ "65e77aad6e68035b": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "Senior SAP Project Manager (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-project-manager-m-f-d-tieto-tech-consulting-in-graz-austria-jid-2200"
  },
  "66345e4d8c71f10b": {
   "baseline": true,
@@ -13642,6 +14708,22 @@
   "status": "offen",
   "title": "Electrical Technician (f/m/d) Factory Acceptance Test",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531056"
+ },
+ "674547f05be1d68c": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München | Experten",
+  "status": "offen",
+  "title": "TPRM Expert* Protection & Resilience",
+  "url": "https://www.valentum.de/stellenanzeige/2185/muenchen-tprm-expert-protection-resilience.html"
  },
  "6753cd23dce2d5d3": {
   "baseline": true,
@@ -13888,6 +14970,38 @@
   "status": "offen",
   "title": "Senior Consultant / Manager Meldewesen / Banking (all genders)",
   "url": "https://jobs.msg.group/de/jobs/973/senior-consultant-manager-meldewesen-banking-all-genders"
+ },
+ "6942570a66266afd": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Manager of Branchen & Customer Success Operations m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8558-manager-of-branchen-customer-success-operations-m-w-d-1497"
+ },
+ "69458b2a72e41eb0": {
+  "baseline": true,
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Elektrotechniker:in (m/w/d) im technischen Vertrieb",
+  "url": "https://www.a-eberle.de/stellenangebote/elektrotechnikerin-m-w-d-im-technischen-vertrieb-fuer-den-bereich-niederspannungsregelung/"
  },
  "697e2fc574a86994": {
   "baseline": true,
@@ -14196,6 +15310,16 @@
   "title": "Senior Fullstack Engineer (Java & Angular)",
   "url": "https://career.ti8m.com/offene-stellen/senior-fullstack-engineer-java-angular/9feefbec-a75c-4822-82a8-f9141ce4d24d"
  },
+ "6be4a54e3e9e2921": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Augsburg | Experten",
+  "status": "offen",
+  "title": "IBMi Developer*",
+  "url": "https://www.valentum.de/stellenanzeige/2150/augsburg-ib-mi-developer.html"
+ },
  "6bee875d6bd1639d": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -14247,6 +15371,41 @@
   "status": "offen",
   "title": "Storage Administrator (all genders)",
   "url": "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/storage-administrator-all-genders/"
+ },
+ "6c5aafadbc2ca890": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 2,
+   "hits": [
+    "requirements engineering",
+    "test automation"
+   ],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior Sales Manager - Nordic Defence & Public Safety - Tieto Tech Consulting (m/f/d)",
+  "url": "https://careers.tieto.com/job/senior-sales-manager-nordic-defence-and-public-safety-tieto-tech-consulting-m-f-d-in-regensburg-germany-jid-3337"
+ },
+ "6c75387b2743b043": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Lagerist m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8325-lagerist-m-w-d"
  },
  "6cc566161224a5f8": {
   "baseline": true,
@@ -14622,6 +15781,22 @@
   "title": "Testingenieur Systemintegration und Testautomatisierung (m/w/d)",
   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/testingenieur-systemintegration-und-testautomatisierung-m-w-d_251563-1699904.html"
  },
+ "6fe826d75dde2561": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Ingolstadt | Experten",
+  "status": "offen",
+  "title": "Senior Systems Engineer* Entwicklung von Hochfrequenzbaugruppen",
+  "url": "https://www.valentum.de/stellenanzeige/2095/ingolstadt-senior-systems-engineer-entwicklung-von-hochfrequenzbaugruppen.html"
+ },
  "6ff5bee4ab9372db": {
   "baseline": true,
   "company": "KAESER Kompressoren",
@@ -14733,6 +15908,22 @@
   "status": "offen",
   "title": "(Senior) IT Consultant AI-Driven DevOps & Platform Engineering (all genders)",
   "url": "https://jobs.msg.group/de/jobs/951/senior-it-consultant-ai-driven-devops-platform-engineering-all-genders"
+ },
+ "706cc24eb2f33443": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Product Manager m/w/d Druckprodukte",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8003-product-manager-m-w-d-druckprodukte"
  },
  "706dc1fad438428d": {
   "baseline": true,
@@ -15007,6 +16198,22 @@
   "status": "offen",
   "title": "Ingenieur (m/w/d) für Systeme und Projekte für den Bereich Systemtechnik Navy 1",
   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/ingenieur-m-w-d-fuer-systeme-und-projekte-fuer-den-bereich-systemtechnik-navy-1_251563-1725125.html"
+ },
+ "71f538e6a6d10292": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "E-Commerce Content & Experience Expert m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8482-e-commerce-content-experience-expert-m-w-d-1432"
  },
  "72267eaf135f44b6": {
   "baseline": true,
@@ -15370,6 +16577,16 @@
   "title": "Senior Platform Engineer - Connectivity (m/f/d)",
   "url": "https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Platform-Engineer-Connectivity-%28mfd%29-BY/1447549933/"
  },
+ "746cbca52819c48a": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin | Berlin | Experten",
+  "status": "offen",
+  "title": "Senior IT Project Manager*",
+  "url": "https://www.valentum.de/stellenanzeige/2186/berlin-senior-it-project-manager.html"
+ },
  "7478e01f15f65422": {
   "baseline": true,
   "company": "SPL Powerlines",
@@ -15409,6 +16626,33 @@
   "status": "offen",
   "title": "Product Owner Data & AI (wmd) AI Impact Accelerator",
   "url": "https://jobs.man.eu/job/M%C3%BCnchen-Product-Owner-Data-&-AI-%28wmd%29-AI-Impact-Accelerator-80995/1460555933/"
+ },
+ "74cdaab93a70c7d9": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Industrial Engineer m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8302-industrial-engineer-m-w-d"
+ },
+ "74d02f0f1b292828": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin",
+  "posted": "2023-06-01",
+  "status": "offen",
+  "title": "Senior Software Engineer für unsere Standorte in Deutschland (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/1139164"
  },
  "7521e49b16cf45fd": {
   "baseline": true,
@@ -15848,6 +17092,22 @@
   "title": "Agentic AI Engineer (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/agentic-ai-engineer-m-w-d2"
  },
+ "78e9577a7d096e3e": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Unterföhring | Experten",
+  "status": "offen",
+  "title": "PMO Support* External Workforce Management",
+  "url": "https://www.valentum.de/stellenanzeige/2177/unterfoehring-pmo-support-external-workforce-management.html"
+ },
  "78ed90adf4de86d8": {
   "baseline": true,
   "company": "Siemens Healthineers",
@@ -16255,6 +17515,22 @@
   "title": "Schweißfachingenieur (m/w/d) – Schweißaufsicht (m/w/d) nach DIN EN ISO 14731",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/schweissfachingenieur-m-w-d-schweissaufsicht-m-w-d-nach-din-en-iso-14731"
  },
+ "7b0bf4da054a9edd": {
+  "baseline": true,
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Business Development Manager:in International (m/w/d)",
+  "url": "https://www.a-eberle.de/stellenangebote/business-development-managerin-international-m-w-d-im-bereich-power-quality/"
+ },
  "7b1015884a6d60ac": {
   "baseline": true,
   "company": "Diehl",
@@ -16416,6 +17692,16 @@
   "title": "Kfz Mechatroniker (mwd) am Standort Euskirchen",
   "url": "https://jobs.man.eu/job/Euskirchen-Kfz-Mechatroniker-%28mwd%29-am-Standort-Euskirchen-53879/1010578001/"
  },
+ "7bfb00e8d93f0959": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Memmingen | Entwicklung Software | Young Professionals | Experten",
+  "status": "offen",
+  "title": "Embedded Softwareentwickler* für komplexe Echtzeitsysteme",
+  "url": "https://www.valentum.de/stellenanzeige/2188/memmingen-embedded-softwareentwickler-fuer-komplexe-echtzeitsysteme.html"
+ },
  "7c0b360bc9b7cb82": {
   "baseline": true,
   "company": "Diehl",
@@ -16569,6 +17855,16 @@
   "title": "Serviceberater (mwd) am Standort Ampfing",
   "url": "https://jobs.man.eu/job/Ampfing-Serviceberater-%28mwd%29-am-Standort-Ampfing-84539/1378108633/"
  },
+ "7d3f8687b1b655fe": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "Senior SAP FI/CO Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-fi-co-consultant-m-f-d-tieto-tech-consulting-in-linz-austria-jid-2891"
+ },
  "7d55dc8f4456a07e": {
   "baseline": true,
   "company": "msg",
@@ -16700,6 +17996,22 @@
   "status": "offen",
   "title": "Expert Enterprise Architect (m/w/d) (Vollzeit 40 h oder Teilzeit 32 h)",
   "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nrnberg/Expert-Enterprise-Architect--m-w-d---Vollzeit-40-h-oder-Teilzeit-32-h-_ID15801"
+ },
+ "7e106415c3730a46": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior SAP Logistics Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-logistics-consultant-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-3105"
  },
  "7e21b7a2c7b38c9d": {
   "baseline": true,
@@ -16990,6 +18302,22 @@
   "title": "Kfz Elektriker (mwd) am Standort Altenkirchen",
   "url": "https://jobs.man.eu/job/Altenkirchen-Kfz-Elektriker-%28mwd%29-am-Standort-Altenkirchen-57610/1272240001/"
  },
+ "7f4999eb7f61c952": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Senior Fullstack Developer m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7676-senior-fullstack-developer-m-w-d"
+ },
  "7f52a0ae8c13be23": {
   "baseline": true,
   "company": "Siemens",
@@ -16999,6 +18327,22 @@
   "status": "offen",
   "title": "Entwicklungsingenieur (w/m/d) Konstruktion & Innovation mit Siemens NX",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533358"
+ },
+ "7f69b183323c2354": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Ingolstadt | Experten",
+  "status": "offen",
+  "title": "Senior Systems Engineer* für militärische Kommunikationssysteme",
+  "url": "https://www.valentum.de/stellenanzeige/2097/ingolstadt-senior-systems-engineer-fuer-militaerische-kommunikationssysteme.html"
  },
  "7fa1af6996121acb": {
   "baseline": true,
@@ -17029,6 +18373,22 @@
   "status": "offen",
   "title": "Monteur Vormontage (m/w/d)",
   "url": "https://www.waldrich-coburg.de/job/monteur-vormontage-m-w-d/"
+ },
+ "7ff8beddc5ca8d0f": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Controller m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8578-controller-m-w-d"
  },
  "80199427db04cf25": {
   "baseline": true,
@@ -17557,6 +18917,16 @@
   "title": "Entwicklungsingenieur (m/w/d) Elektronik & HF-Technik",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-elektronik-hf-technik"
  },
+ "834622d01118472f": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin | Berlin | Experten",
+  "status": "offen",
+  "title": "Senior Software Developer* Test Automation",
+  "url": "https://www.valentum.de/stellenanzeige/2148/berlin-senior-software-developer-test-automation.html"
+ },
  "8353a82c5552d55c": {
   "baseline": true,
   "company": "Siemens",
@@ -17942,6 +19312,16 @@
   "title": "Spezialist (m/w/d) Testautomatisierung",
   "url": "https://karriere.medatixx.de/jobs/Spezialist-mwd-Testautomatisierung-de-j889.html?sid=2d0bef12b3051fb537b325d710ff7a80"
  },
+ "85f14939a579545e": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Memmingen | Entwicklung Hardware | Berufseinsteiger | Young Professionals",
+  "status": "offen",
+  "title": "Hardwareentwickler* für HF-Schaltungen",
+  "url": "https://www.valentum.de/stellenanzeige/2171/memmingen-hardwareentwickler-fuer-hf-schaltungen.html"
+ },
  "85f60304112e6914": {
   "baseline": true,
   "company": "Siemens Healthineers",
@@ -18156,6 +19536,22 @@
   "title": "Exportsachbearbeiter (m/w/d)",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebote/exportsachbearbeiter-mwd-de-j1613.html"
  },
+ "87c9a42e78440789": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Mitarbeiter im Sekretariat der Geschäftsführung m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8540-mitarbeiter-im-sekretariat-der-geschaeftsfuehrung-m-w-d-1484"
+ },
  "87d74a0a8d1e4868": {
   "baseline": true,
   "company": "OHB",
@@ -18195,6 +19591,22 @@
   "status": "offen",
   "title": "Ferienjob für Technikfans - Aushilfe (w/m/d) im Customer Service",
   "url": "https://jobs.testo.com/4500-ferienjob-fuer-technikfans-aushilfe-w-m-d-im-customer-service/de/job.html"
+ },
+ "881274d745ef907a": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Sales Executive - Tieto Banktech (m/f/d)",
+  "url": "https://careers.tieto.com/job/sales-executive-tieto-banktech-m-f-d-in-regensburg-germany-jid-3446"
  },
  "8818d40b41e5bf13": {
   "baseline": true,
@@ -18236,6 +19648,22 @@
   "title": "Head of Laser Warning Engineering (w/m/d)",
   "url": "https://jobs.hensoldt.net/job/Taufkirchen-Head-of-Laser-Warning-Engineering-%28wmd%29-82024/1380581055/"
  },
+ "885a388c3f9493eb": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Sachbearbeiter m/w/d Internal Organisation",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8612-sachbearbeiter-m-w-d-internal-organisation"
+ },
  "885d08ada4fb016a": {
   "baseline": true,
   "company": "ti&m",
@@ -18256,6 +19684,22 @@
   "title": "Head of Department (m/f/d) System Architecture, Management & Verification",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9229?c=career-ohb&lang=de-DE"
  },
+ "887b143be694b59a": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "AI & Data Architect (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/ai-and-data-architect-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-2169"
+ },
  "88883089b361d58b": {
   "baseline": true,
   "company": "embeX",
@@ -18275,6 +19719,22 @@
   "status": "offen",
   "title": "Aushilfe Oracle Datenbankadministration (w/m/d)",
   "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11034/?keyword=Test"
+ },
+ "8895bfde35e08e7d": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Teamleiter m/w/d Produktion",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8477-teamleiter-m-w-d-produktion"
  },
  "88a8a4dbe2d2ed6e": {
   "baseline": true,
@@ -18368,6 +19828,16 @@
   "status": "offen",
   "title": "Senior Legal Counsel Arbeitsrecht (w/m/d) Erlangen / Berlin",
   "url": "https://jobs.omterra.com/de_DE/jobs/FolderDetail/Senior-Legal-Counsel-Arbeitsrecht-w-m-d-Erlangen-Berlin/306109"
+ },
+ "894e6fe559bfa6e6": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Neu-Ulm | Entwicklung Hardware | Experten",
+  "status": "offen",
+  "title": "FPGA Ingenieur*",
+  "url": "https://www.valentum.de/stellenanzeige/2128/neu-ulm-fpga-ingenieur.html"
  },
  "895abe24c54ea560": {
   "baseline": true,
@@ -18581,6 +20051,22 @@
   "title": "Operativer Einkaufer (Debrecen)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/operativer-einkaufer-debrecen"
  },
+ "8a63c6b00874e647": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München | Experten",
+  "status": "offen",
+  "title": "IT Workplace Coordinator*",
+  "url": "https://www.valentum.de/stellenanzeige/2184/muenchen-it-workplace-coordinator.html"
+ },
  "8a7ef2a50eadd1af": {
   "baseline": true,
   "company": "BLS",
@@ -18662,6 +20148,22 @@
   "title": "Junior Sachverständige*r für die Möbelprüfung (w/m/d)",
   "url": "https://jobs.tuv.com/de/job/Junior-Sachverstaendiger-fuer-die-Moebelpruefung-w_m_d-Nuernberg/21824"
  },
+ "8b7fc33fc7d5d1d6": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Technical SAP Consultant (m/f/d) SAP Business AI - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/technical-sap-consultant-m-f-d-sap-business-ai-tieto-tech-consulting-in-regensburg-germany-jid-3236"
+ },
  "8ba3ab1e74189087": {
   "baseline": true,
   "company": "Diehl",
@@ -18722,6 +20224,22 @@
   "title": "Mitarbeiter Chemielager (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/mitarbeiter-chemielager-m-w-d"
  },
+ "8bff661e2a9a0d13": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Referent m/w/d der Geschäftsleitung",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8576-referent-m-w-d-der-geschaeftsleitung"
+ },
  "8c33dd3289e8f732": {
   "baseline": true,
   "company": "Waldrich Coburg",
@@ -18742,6 +20260,22 @@
   "status": "offen",
   "title": "(Advanced / Senior) Project Engineer for Systems Engineering",
   "url": "https://jobs.smartrecruiters.com/Brainlab/744000155234674"
+ },
+ "8c618f7103910d61": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Mitarbeiter im Messebau m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8542-mitarbeiter-im-messebau-m-w-d-1476"
  },
  "8c6a1d69dc583f6d": {
   "baseline": true,
@@ -18813,6 +20347,17 @@
   "status": "offen",
   "title": "Mitarbeiter Bandbetreuung/Serviceteam (m/w/d) im Hause unseres Kunden AUDI in Neckarsulm",
   "url": "https://www.leoni-germany.com/stellenportal/detail/mitarbeiter-bandbetreuung-serviceteam-m-w-d-im-hause-unseres-kunden-audi-in-neckarsulm-sr744000164548068"
+ },
+ "8cf112c35a6baa08": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2023-06-21",
+  "status": "offen",
+  "title": "Initiativbewerbung für unsere deutschen Standorte",
+  "url": "https://xitaso.jobs.personio.de/job/1160963"
  },
  "8d0003144631eca9": {
   "baseline": true,
@@ -19017,6 +20562,17 @@
   "title": "Senior Project Manager - Ground Systems Infrastructure (m/f/d)",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4756747101"
  },
+ "8ecbcbdba8c1406d": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bilbao",
+  "posted": "2026-12-09",
+  "status": "offen",
+  "title": "Industrial Solutions Architect und Office Representative für unser neues Büro in Bilbao (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/2928393"
+ },
  "8ecbf7dcc9bd227a": {
   "baseline": true,
   "company": "Maschinenfabrik Reinhausen",
@@ -19158,6 +20714,22 @@
   "status": "offen",
   "title": "Vertriebsmitarbeiter für Servicedienstleistungen im Außendienst (m/w/d)",
   "url": "https://careers.kaeser.com/job/NL-Frankfurt-%2800018400%29-Vertriebsmitarbeiter-f%C3%BCr-Servicedienstleistungen-im-Au%C3%9Fendienst-%28mwd%29-NL-F-NL-Frankfu/1227539301/"
+ },
+ "8fa0ae8d6888e9cc": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Produktionsmitarbeiter m/w/d - Marktheidenfeld Dillberg",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5335-produktionsmitarbeiter-m-w-d-marktheidenfeld-dillberg-1458"
  },
  "8ff01208d6f4d0df": {
   "baseline": true,
@@ -19685,6 +21257,22 @@
   "title": "Systemingenieur (m/w/d) für Signalerfassungssysteme",
   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/systemingenieur-m-w-d-fuer-signalerfassungssysteme_251563-1732096.html"
  },
+ "939998328034a065": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Produktionsmitarbeiter m/w/d - Klipphausen",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5331-produktionsmitarbeiter-m-w-d-klipphausen"
+ },
  "93b5049d6c0b62ed": {
   "baseline": true,
   "company": "Endress+Hauser",
@@ -19958,6 +21546,22 @@
   "title": "Servicetechniker Kalibrierung Luft- und Raumfahrt (m/w/d)",
   "url": "https://jobs.testo.com/4490-servicetechniker-kalibrierung-luft-und-raumfahrt-m-w-d/de/job.html"
  },
+ "95549544f2f52231": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Techniker m/w/d Instandhaltung",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8212-techniker-m-w-d-instandhaltung"
+ },
  "956cd9d554bafcac": {
   "baseline": true,
   "company": "OHB",
@@ -20141,6 +21745,22 @@
   "title": "Kfz Mechatroniker (mwd) am Standort Reutlingen",
   "url": "https://jobs.man.eu/job/Kirchentellinsfurt-Kfz-Mechatroniker-%28mwd%29-am-Standort-Reutlingen-72138/1176472801/"
  },
+ "967c318236407097": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Senior CRM Engineer m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8488-senior-crm-engineer-m-w-d"
+ },
  "9689b3608d9b153f": {
   "baseline": true,
   "company": "Diehl",
@@ -20160,6 +21780,22 @@
   "status": "offen",
   "title": "Legal Counsel (w/m/d) - Corporate Law",
   "url": "https://jobs.omterra.com/de_DE/jobs/FolderDetail/Legal-Counsel-f-m-d-Corporate-Law/298542"
+ },
+ "970f32b7f6775a70": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Produktionsmitarbeiter m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8580-produktionsmitarbeiter-m-w-d"
  },
  "97260a11dc43813b": {
   "baseline": true,
@@ -20750,6 +22386,22 @@
   "title": "Kfz Elektriker (mwd) am Standort Magdeburg",
   "url": "https://jobs.man.eu/job/Barleben-Kfz-Elektriker-%28mwd%29-am-Standort-Magdeburg-39179/1063994801/"
  },
+ "9bd4b1bfe4eaf75c": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München oder Augsburg | Experten",
+  "status": "offen",
+  "title": "AI Tech Lead",
+  "url": "https://www.valentum.de/stellenanzeige/2146/muenchen-oder-augsburg-ai-tech-lead.html"
+ },
  "9c0842373dd9c91e": {
   "baseline": true,
   "company": "Siemens Healthineers",
@@ -20931,6 +22583,16 @@
   "title": "Obermonteur im Bahnbau / Oberleitung (m/w/d) – Bayern / Süd-Deutschland",
   "url": "https://jobs.powerlines-group.com/Vacancies/1096/Description/1"
  },
+ "9d13d9fdebe529bc": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Vienna, Austria",
+  "status": "offen",
+  "title": "Senior SAP Logistics Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-logistics-consultant-m-f-d-tieto-tech-consulting-in-vienna-austria-jid-2970"
+ },
  "9d40e142f605c204": {
   "baseline": true,
   "company": "Diehl",
@@ -20961,6 +22623,16 @@
   "status": "offen",
   "title": "AI Strategy Lead (w/m/d)",
   "url": "https://jobs.hensoldt.net/job/Ulm-AI-Strategy-Lead-%28wmd%29-89077/1380960955/"
+ },
+ "9d7539ab0199b0eb": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "SAP Solution Architect (m/f/d) [Full-time / part-time] - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/sap-solution-architect-m-f-d-full-time-part-time-tieto-tech-consulting-in-berlin-germany-jid-1361"
  },
  "9d8c897665fdef61": {
   "baseline": true,
@@ -21053,6 +22725,24 @@
   "title": "(Senior) Consultant / Manager Banksteuerung (m/w/d)",
   "url": "https://www.ppi-group.eu/de/karriere/jobfinder/ausschreibung/1239334348-senior-consultant-manager-banksteuerung-m-w-d.html"
  },
+ "9e0d715613fe9244": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 1,
+   "hits": [
+    "scrum"
+   ],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Team Lead m/w/d Software Development",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8481-team-lead-m-w-d-software-development-1481"
+ },
  "9e146c785bd62618": {
   "baseline": true,
   "company": "ebm-papst",
@@ -21082,6 +22772,16 @@
   "status": "offen",
   "title": "Technischer Vertriebsmitarbeiter Tageslichtsysteme – Dortmund / Südwestfalen (m/w/d)",
   "url": "https://www.lamilux.de/karriere/jobs/technischer-vertriebsmitarbeiter-tageslichtsysteme-dortmund-suedwestfalen.html"
+ },
+ "9e6ac2090a6ec4d4": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "SAP Solution Architect (m/f/d) [Full-time / part-time] - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/sap-solution-architect-m-f-d-full-time-part-time-tieto-tech-consulting-in-linz-austria-jid-703"
  },
  "9e6ac68e373b315c": {
   "baseline": true,
@@ -21164,6 +22864,16 @@
   "status": "offen",
   "title": "Leiter (m/w/d) GBAD Support Center arabische Region",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/leiter-m-w-d-gbad-support-center-arabische-region"
+ },
+ "9f1e7970e5df888e": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Schleswig-Holstein | Kiel | Experten",
+  "status": "offen",
+  "title": "DevOps Engineer* Testing Naval IT Systems",
+  "url": "https://www.valentum.de/stellenanzeige/2180/kiel-dev-ops-engineer-testing-naval-it-systems.html"
  },
  "9f3569b2bbdfdef5": {
   "baseline": true,
@@ -21417,6 +23127,22 @@
   "status": "offen",
   "title": "Strategischer Einkäufer / Procurement Partner IT-Services und Beratung (m/w/d)",
   "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nrnberg/Strategischer-Einkufer---Procurement-Partner-IT-Services-und-Beratung--m-w-d-_ID15878"
+ },
+ "a0d085e9f595e650": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Kampagnenmanager m/w/d Digital Advertising in Teilzeit",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8319-kampagnenmanager-m-w-d-digital-advertising-in-teilzeit"
  },
  "a0e16b66e59a08a0": {
   "baseline": true,
@@ -21752,6 +23478,22 @@
   "status": "offen",
   "title": "Senior Consultant IT-Projekte / Banking (all genders)",
   "url": "https://jobs.msg.group/de/jobs/868/senior-consultant-it-projekte-banking-all-genders"
+ },
+ "a3d41bafbf9c0d78": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Frontend Software Developer m/f/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7926-frontend-software-developer-m-f-d"
  },
  "a3eebcd04ab1e9fc": {
   "baseline": true,
@@ -22367,6 +24109,16 @@
   "title": "Projektmanager (m/w/d) im Bidmanagement",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/projektmanager-m-w-d-im-bidmanagement"
  },
+ "a969ce1e0d3ed6c7": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "Senior SAP Logistics Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-logistics-consultant-m-f-d-tieto-tech-consulting-in-graz-austria-jid-2972"
+ },
  "a99175f4b2f4154a": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -22416,6 +24168,32 @@
   "status": "offen",
   "title": "Mitarbeiter (m/w/d) in der Elektronikfertigung - Schwerpunkt Kabelkonfektionierung - befristet 24 Monate",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/mitarbeiter-m-w-d-in-der-elektronikfertigung-schwerpunkt-kabelkonfektionierung-befristet-24-monate"
+ },
+ "aa0dd65ff7af449c": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Maschinenbediener m/w/d Würzburg - Heuchelhof",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5332-maschinenbediener-m-w-d-wuerzburg-heuchelhof"
+ },
+ "aa0f516d4bdc5c7b": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Senior SAP Logistics Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-logistics-consultant-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-3106"
  },
  "aa6f2eca8421c078": {
   "baseline": true,
@@ -22580,6 +24358,22 @@
   "title": "Projektsteuerer S-Bahnausbau Nordbayern (w/m/d)",
   "url": "https://db.jobs/de-de/Suche/Projektsteuerer-S-Bahnausbau-Nordbayern-w-m-d--14090638?jobId=644028"
  },
+ "ab64ea9617436db7": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München -Unterföhring | Experten",
+  "status": "offen",
+  "title": "AWS & SAS Migration Specialist* Snowflake Data Warehouse & Migration Coordination",
+  "url": "https://www.valentum.de/stellenanzeige/2154/muenchen-unterfoehring-aws-sas-migration-specialist-snowflake-data-warehouse-migration-coordination.html"
+ },
  "ab6abbfad3e413c7": {
   "baseline": true,
   "company": "msg",
@@ -22700,6 +24494,16 @@
   "status": "offen",
   "title": "Mitarbeiter Konfektion/Umspulen (m/w/d)",
   "url": "https://leonhardkurz.hr4you.org/job/view/991/mitarbeiter-konfektion-umspulen-m-w-d?page_lang=de"
+ },
+ "ac1363895828ec96": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Memmingen | Entwicklung Hardware | Young Professionals | Experten",
+  "status": "offen",
+  "title": "Hardwareentwickler* für analoge Hochfrequenzschaltungen",
+  "url": "https://www.valentum.de/stellenanzeige/2170/memmingen-hardwareentwickler-fuer-analoge-hochfrequenzschaltungen.html"
  },
  "ac13ff4849023839": {
   "baseline": true,
@@ -23188,6 +24992,22 @@
   "title": "Senior Systemarchitekt Führungsfunk / Technical Design Authority (m/w/d)",
   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/senior-systemarchitekt-fuehrungsfunk-technical-design-authority-m-w-d_251563-1700868.html"
  },
+ "af9b0921576a68c1": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Maschinenbediener m/w/d Klipphausen",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5330-maschinenbediener-m-w-d-klipphausen"
+ },
  "afb8322838ff5705": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -23451,6 +25271,22 @@
   "title": "Test Engineer (f/m/d) – Realtime Image Analytics",
   "url": "https://careers.siemens-healthineers.com/global/en/job/P-100876"
  },
+ "b101fb53ee9e5cb0": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "(Senior) Fullstack Developer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-fullstack-developer-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-2793"
+ },
  "b10b6e128db2df9e": {
   "baseline": true,
   "company": "Krones",
@@ -23500,6 +25336,22 @@
   "status": "offen",
   "title": "Ferienjobs für Studierende und Schüler (m/w/d) - in Osterburken",
   "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/3725?c=ebmpapst"
+ },
+ "b1838153712e64df": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Mitarbeiter m/w/d Grünpflege & Gebäudeservice",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8514-mitarbeiter-m-w-d-gruenpflege-gebaeudeservice"
  },
  "b1901a99c1c94edf": {
   "baseline": true,
@@ -23581,6 +25433,22 @@
   "status": "offen",
   "title": "Event Koch (mwd)",
   "url": "https://jobs.man.eu/job/M%C3%BCnchen-Event-Koch-%28mwd%29-80995/1202892201/"
+ },
+ "b23572b9f4e39bce": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Teamleiter Fuhrpark m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8380-teamleiter-fuhrpark-m-w-d"
  },
  "b2386576c99eab32": {
   "baseline": true,
@@ -23682,6 +25550,16 @@
   "status": "offen",
   "title": "Betriebsleiter (mwd) am Standort Würzburg",
   "url": "https://jobs.man.eu/job/W%C3%BCrzburg-Betriebsleiter-%28mwd%29-am-Standort-W%C3%BCrzburg-97076/1414809333/"
+ },
+ "b30d6467dee042ca": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Memmingen | Young Professionals | Experten",
+  "status": "offen",
+  "title": "Entwicklungsingenieur* Embedded Software",
+  "url": "https://www.valentum.de/stellenanzeige/2173/memmingen-entwicklungsingenieur-embedded-software.html"
  },
  "b361a3a0b2dce305": {
   "baseline": true,
@@ -23804,6 +25682,22 @@
   "title": "Project Coordinator",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=5067008&jobId=119022"
  },
+ "b41718e848c1da45": {
+  "baseline": true,
+  "company": "duagon",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Embedded Software Engineer",
+  "url": "https://careers.duagon.com/job/Embedded-Software-Engineer/1144-de_DE"
+ },
  "b4464835a404cecd": {
   "baseline": true,
   "company": "sepp.med",
@@ -23913,6 +25807,16 @@
   "status": "offen",
   "title": "Simulator Software Engineer (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8876?c=career-ohb&lang=de-DE"
+ },
+ "b4ee7334e1f5e1fb": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "SAP Solution Architect (m/f/d) [Full-time / part-time] - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/sap-solution-architect-m-f-d-full-time-part-time-tieto-tech-consulting-in-graz-austria-jid-704"
  },
  "b4f5852e22e9da35": {
   "baseline": true,
@@ -24544,6 +26448,22 @@
   "status": "offen",
   "title": "Serviceingenieur Energietechnik (m/w/d)",
   "url": "https://career.reinhausen.com/6508-serviceingenieur-energietechnik-m-w-d/job.html"
+ },
+ "b91738e134a7f59d": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Produktionsmitarbeiter m/w/d Würzburg - Dürrbachau",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5623-produktionsmitarbeiter-m-w-d-wuerzburg-duerrbachau"
  },
  "b92fed2b2e616c0f": {
   "baseline": true,
@@ -25345,6 +27265,16 @@
   "title": "Vedoucí týmu testování automobilové elektroniky (Automotive E/E Test & Lab Engineer Lead)",
   "url": "https://micronova.jobs.personio.de/job/2871056"
  },
+ "be55d26611d7ac75": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "Senior SAP Project Manager (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-project-manager-m-f-d-tieto-tech-consulting-in-linz-austria-jid-2199"
+ },
  "be5eab21d7e06aff": {
   "baseline": true,
   "company": "Isar Aerospace",
@@ -25637,6 +27567,22 @@
   "title": "NDT Inspector (m/f/d)",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4940784101"
  },
+ "c12e0b67bbfb3293": {
+  "baseline": true,
+  "company": "SYSTHEMIS",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Initiativbewerbung Würzburg Mergentheimer Straße Voll- oder Teilzeit Festanstellung",
+  "url": "https://systhemis.jobs.personio.de/job/1685286"
+ },
  "c155271c48ea7918": {
   "baseline": true,
   "company": "Diehl",
@@ -25667,6 +27613,22 @@
   "status": "offen",
   "title": "Launcher Assembly Technician (m/f/d)",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974490101"
+ },
+ "c183f4dc1f7cfc3f": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Ingolstadt | Experten",
+  "status": "offen",
+  "title": "Techniker* Fahrzeugtechnik & Prototypenbau",
+  "url": "https://www.valentum.de/stellenanzeige/2149/ingolstadt-techniker-fahrzeugtechnik-prototypenbau.html"
  },
  "c19e9205735a254d": {
   "baseline": true,
@@ -25728,6 +27690,22 @@
   "title": "System Engineer Earth Observation Applications & Data Processing (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9042?c=career-ohb&lang=de-DE"
  },
+ "c24a1339aa713b75": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "System Engineer m/w/d Network & Infrastructure",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8544-system-engineer-m-w-d-network-infrastructure"
+ },
  "c27bf6fbf81ad175": {
   "baseline": true,
   "company": "Siemens",
@@ -25737,6 +27715,22 @@
   "status": "offen",
   "title": "Automatisierungsingenieur / System-Ingenieur (w/m/d) Fahrzeugsteuerung für Hochgeschwindigkeitszüge",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530300"
+ },
+ "c29e7fe61f8c55c2": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior Data Engineer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-data-engineer-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-3238"
  },
  "c29eadb02cdf82c5": {
   "baseline": true,
@@ -25757,6 +27751,22 @@
   "status": "offen",
   "title": "Lagermitarbeiter (m/w/d) Warenausgang",
   "url": "https://jobs.scanlab.de/jobportal/scanlab/viewAusschreibung/2026-125.html"
+ },
+ "c2c48f189d3b501a": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Client Concierge m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8568-client-concierge-m-w-d"
  },
  "c2ce252421ac127a": {
   "baseline": true,
@@ -25818,6 +27828,16 @@
   "title": "OMTS Systemingenieur:in Instrumente (m/w/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9024?c=career-ohb&lang=de-DE"
  },
+ "c35e602c4367129a": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Fürstenfeldbruck | Test / Testautomatisierung | Young Professionals",
+  "status": "offen",
+  "title": "✈️ Test Engineer | Electrical Systems / Aerospace (m/w/d)",
+  "url": "https://www.valentum.de/stellenanzeige/2175/fuerstenfeldbruck-test-engineer-electrical-systems-aerospace-mwd.html"
+ },
  "c36b5cac6986164a": {
   "baseline": true,
   "company": "embeX",
@@ -25857,6 +27877,22 @@
   "status": "offen",
   "title": "Qualitätsingenieur (mwd) Elektronikbaugruppen und Endgeräte",
   "url": "https://careers.endress.com/Germany/job/Gerlingen-Qualit%C3%A4tsingenieur-%28mwd%29-Elektronikbaugruppen-und-Endger%C3%A4te-70839/1456754433/"
+ },
+ "c3ce51981039dd6b": {
+  "baseline": true,
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Applikations-/Supportspezialist:in (m/w/d)",
+  "url": "https://www.a-eberle.de/stellenangebote/applikations-supportspezialistin-im-bereich-power-quality-m-w-d/"
  },
  "c3e029c015b7b908": {
   "baseline": true,
@@ -25988,6 +28024,16 @@
   "title": "Elektroniker für Gefahrenmeldeanlagen (w/m/d)",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531861"
  },
+ "c4fbf9a7726c27d3": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Linz, Austria",
+  "status": "offen",
+  "title": "AI & Data Architect (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/ai-and-data-architect-m-f-d-tieto-tech-consulting-in-linz-austria-jid-2771"
+ },
  "c52fe12c46b4072a": {
   "baseline": true,
   "company": "Diehl",
@@ -26090,6 +28136,22 @@
   "title": "Projektleitung (w/m/d) Rail Solutions",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/526775"
  },
+ "c6141e6e8c3db2f7": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Senior Cloud Engineer m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7982-senior-cloud-engineer-m-w-d"
+ },
  "c6209e8bd4af326a": {
   "baseline": true,
   "company": "Leonhard Kurz",
@@ -26179,6 +28241,22 @@
   "status": "offen",
   "title": "Sales & Marketing Manager (m/w/d) EuroSpike GmbH",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/sales-marketing-manager-m-w-d-eurospike-gmbh"
+ },
+ "c6d954433f412a71": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Content Manager m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8541-content-manager-m-w-d"
  },
  "c6dc49eeba5358bd": {
   "baseline": true,
@@ -26926,6 +29004,16 @@
   "title": "Global Industrialization Manager (wmd)",
   "url": "https://careers.endress.com/Germany/job/Maulburg-Global-Industrialization-Manager-%28wmd%29-79689/1464602633/"
  },
+ "cb55e3fac4182abb": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Graz, Austria",
+  "status": "offen",
+  "title": "AI & Data Architect (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/ai-and-data-architect-m-f-d-tieto-tech-consulting-in-graz-austria-jid-2772"
+ },
  "cb64ef43b2498d01": {
   "baseline": true,
   "company": "PPI",
@@ -27027,6 +29115,22 @@
   "status": "offen",
   "title": "KFZ MechanikerInMechatronikerIn (mwd)",
   "url": "https://jobs.man.eu/job/Villach-KFZ-MechanikerInMechatronikerIn-%28mwd%29-9500/1016444201/"
+ },
+ "cccf0d62cc85f76c": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Product Owner m/w/d - Search & Customer Account",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8526-product-owner-m-w-d-search-customer-account-1453"
  },
  "cce061f9ff3d3450": {
   "baseline": true,
@@ -27247,6 +29351,22 @@
   "status": "offen",
   "title": "Mitarbeiter Bandbetreuung/Serviceteam (m/w/d) im Hause unseres Kunden AUDI in Ingolstadt",
   "url": "https://www.leoni-germany.com/stellenportal/detail/mitarbeiter-bandbetreuung-serviceteam-m-w-d-im-hause-unseres-kunden-audi-in-ingolstadt-sr744000164546185"
+ },
+ "ce8caa13ba83afc4": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Drucker m/w/d Offset - Marktheidenfeld Nordring",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8495-drucker-m-w-d-offset-marktheidenfeld-nordring"
  },
  "ce8fe1e507a30cd3": {
   "baseline": true,
@@ -27560,6 +29680,22 @@
   "title": "Fachplaner:in Oberbau",
   "url": "https://db.jobs/de-de/Suche/Fachplaner-in-Oberbau-14012626?jobId=635950"
  },
+ "d0534157aa29d2a8": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Digitaldrucker m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7939-digitaldrucker-m-w-d"
+ },
  "d05b971abc09d815": {
   "baseline": true,
   "company": "Siemens",
@@ -27590,6 +29726,22 @@
   "status": "geschlossen",
   "title": "Einkäufer / Procurement Partner Software & Communications (m/w/d)",
   "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nrnberg/Procurement-Partner-Software-IT-Einkauf--m-w-d-_ID15674"
+ },
+ "d0b5cb68d58a5421": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Inhouse Steuerberater m/w/d | Würzburg",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8460-inhouse-steuerberater-m-w-d-wuerzburg"
  },
  "d0d2155ee908350b": {
   "baseline": true,
@@ -27936,6 +30088,22 @@
   "title": "Senior Electrical Engineer (w/m/d) - Elektroplanung",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/512913"
  },
+ "d2c39da67bc05582": {
+  "baseline": true,
+  "company": "duagon",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Business Controller (w/m/d)",
+  "url": "https://careers.duagon.com/job/Business-Controller-%28wmd%29/1116-de_DE"
+ },
  "d2cbb5417e4aeccb": {
   "baseline": true,
   "company": "LEONI",
@@ -28016,6 +30184,22 @@
   "status": "offen",
   "title": "Kfz Mechatroniker (mwd) am Standort Dortmund",
   "url": "https://jobs.man.eu/job/Dortmund-Kfz-Mechatroniker-%28mwd%29-am-Standort-Dortmund-44143/1009508301/"
+ },
+ "d32e4e22d00d9fdb": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | München | Experten",
+  "status": "offen",
+  "title": "Embedded Software Developer* Software Defined Radio",
+  "url": "https://www.valentum.de/stellenanzeige/2160/muenchen-embedded-software-developer-software-defined-radio.html"
  },
  "d33ba5415b96f3df": {
   "baseline": true,
@@ -28383,6 +30567,16 @@
   "title": "Specialista testování automobilové elektroniky (Automotive E/E Test & Lab Engineer)",
   "url": "https://micronova.jobs.personio.de/job/2870957"
  },
+ "d58a1f072c7ee4dd": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Senior AI Engineer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-ai-engineer-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-2834"
+ },
  "d58b8ccb2e174cd0": {
   "baseline": true,
   "company": "Siemens Healthineers",
@@ -28537,6 +30731,17 @@
   "status": "offen",
   "title": "Junior Supply Chain Manager (m/w/d)",
   "url": "https://www.raumedic.com/de/karriere/stelle/junior-supply-chain-manager-m-w-d"
+ },
+ "d701f6b9a2f38529": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2023-06-02",
+  "status": "offen",
+  "title": "Product Owner (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/1140517"
  },
  "d709c30d06f46e75": {
   "baseline": true,
@@ -28697,6 +30902,17 @@
   "status": "offen",
   "title": "Cloud Infrastruktur Engineer (m/w/d)",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebot/cloud-infrastruktur-engineer-m-w-d-68867145/"
+ },
+ "d831f34583657656": {
+  "baseline": true,
+  "company": "XITASO",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Augsburg",
+  "posted": "2026-12-08",
+  "status": "offen",
+  "title": "AI Researcher mit Promotionsmöglichkeit (all genders)",
+  "url": "https://xitaso.jobs.personio.de/job/2926429"
  },
  "d84925119c4b00e6": {
   "baseline": true,
@@ -28933,6 +31149,22 @@
   "title": "Kfz Mechatroniker (mwd) mit Schwerpunkt System und Hochvolttechnik am Standort Nürnberg",
   "url": "https://jobs.man.eu/job/N%C3%BCrnberg-Kfz-Mechatroniker-%28mwd%29-mit-Schwerpunkt-System-und-Hochvolttechnik-am-Standort-N%C3%BCrnberg-90441/1380413433/"
  },
+ "d98ba43c89561116": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Senior Sales Manager m/w/d Region Stuttgart",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8538-senior-sales-manager-m-w-d-region-stuttgart"
+ },
  "d9ac82a85ef98a56": {
   "baseline": true,
   "company": "msg",
@@ -28962,6 +31194,22 @@
   "status": "offen",
   "title": "Initiativ für IT",
   "url": "https://datev.wd3.myworkdayjobs.com/Datev_Careers/job/Nrnberg/Initiativ-fr-IT_ID01007"
+ },
+ "da09d1b57c3907ea": {
+  "baseline": true,
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Applikations-/Supportspezialist:in (m/w/d)",
+  "url": "https://www.a-eberle.de/stellenangebote/applikations-supportspezialistin-im-bereich-spannungsregelung-m-w-d/"
  },
  "da13b58754dfca8d": {
   "baseline": true,
@@ -29360,6 +31608,16 @@
   "title": "Aushilfsfahrer Hol und Bringdienst (mwd) am Standort Hirschberg",
   "url": "https://jobs.man.eu/job/Hirschberg-Aushilfsfahrer-Hol-und-Bringdienst-%28mwd%29-am-Standort-Hirschberg-69493/1400261233/"
  },
+ "dd2f8ba8fb98045c": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Schleswig-Holstein | Kiel | Young Professionals",
+  "status": "offen",
+  "title": "Junior Systems Engineer* COMINT/CESM/CECM",
+  "url": "https://www.valentum.de/stellenanzeige/2183/kiel-junior-systems-engineer-comintcesmcecm.html"
+ },
  "dd35f60ee741473a": {
   "baseline": true,
   "closed_at": "2026-12-16",
@@ -29512,6 +31770,16 @@
   "title": "Mitarbeiter (m/w/d) Lagerlogistik",
   "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/3757?c=ebmpapst"
  },
+ "de326e44d620768c": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Senior Data Engineer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-data-engineer-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-3239"
+ },
  "de3f35ed8813c056": {
   "baseline": true,
   "company": "MicroNova",
@@ -29563,6 +31831,22 @@
   "status": "offen",
   "title": "Senior Systemarchitekt (m/w/d)",
   "url": "https://career.seca.com/Senior-Systemarchitekt-mwd-de-j52.html"
+ },
+ "de75f475a11b1103": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Mitarbeiter m/w/d Vertrieb",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8474-mitarbeiter-m-w-d-vertrieb"
  },
  "de7d1a0a93364b47": {
   "baseline": true,
@@ -29747,6 +32031,22 @@
   "status": "offen",
   "title": "Subsystems Engineer (m/f/d) – Electrical Power Systems",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8478?c=career-ohb&lang=de-DE"
+ },
+ "df9b5eca168a6c0a": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "Senior SAP Solution Sales Manager (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-solution-sales-manager-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-3164"
  },
  "df9d1387f5ecab6f": {
   "baseline": true,
@@ -30233,6 +32533,22 @@
   "title": "Software Development Engineer in Test (SDET) ( BI / ZH / BE )",
   "url": "https://www.akros.ch/jobs/software-development-engineer-in-test/biel/"
  },
+ "e2a1f7e0751acfc4": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Bayern | Nürnberg | Young Professionals",
+  "status": "offen",
+  "title": "Elektrokonstrukteur* Automatisierungstechnik / Intralogistik",
+  "url": "https://www.valentum.de/stellenanzeige/2130/nuernberg-elektrokonstrukteur-automatisierungstechnik-intralogistik.html"
+ },
  "e2b1f9b1f9f44523": {
   "baseline": true,
   "company": "Diehl",
@@ -30252,6 +32568,16 @@
   "status": "offen",
   "title": "IT-Security Compliance Officer (m/w/d) & Consultant (m/w/d) - Röthenbach an der Pegnitz",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/it-security-compliance-officer-m-w-d-consultant-m-w-d-roethenbach-an-der-pegnitz"
+ },
+ "e2f59560e944ea85": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Sachsen-Anhalt | Dresden | Experten",
+  "status": "offen",
+  "title": "DevOps Engineer*",
+  "url": "https://www.valentum.de/stellenanzeige/2060/dresden-dev-ops-engineer.html"
  },
  "e2fa5c671a0e66cc": {
   "baseline": true,
@@ -30292,6 +32618,22 @@
   "status": "offen",
   "title": "Laborant*in im chemischen Labor für Bedarfsgegenstände (w/m/d)",
   "url": "https://jobs.tuv.com/de/job/Laborantin-im-chemischen-Labor-fuer-Bedarfsgegenstaende-w_m_d-Nuernberg/21232"
+ },
+ "e360e1bc4e1c381e": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Projektmanager m/w/d Versand- und Fördertechnik",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8452-projektmanager-m-w-d-versand-und-foerdertechnik"
  },
  "e3638292003ca589": {
   "baseline": true,
@@ -30668,6 +33010,22 @@
   "title": "Material Manager MRO / Materialdisponentin / Material Managerin Supply Chain & Disposition (uvGE)",
   "url": "https://career.vincorion.com/jobposting/b1282b452ff5bc0191b30ab65ccbd9dfb66e7dc00?ref=homepage"
  },
+ "e60e20bf35e13930": {
+  "baseline": true,
+  "company": "A. Eberle",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Elektrotechniker:in / Energietechniker:in (m/w/d) im technischen Vertrieb",
+  "url": "https://www.a-eberle.de/stellenangebote/elektrotechnikerin-energietechnikerin-m-w-d-im-technischen-vertrieb-fuer-regelungstechnik-in-umspannwerken/"
+ },
  "e62b0ecb2cbb1f1f": {
   "baseline": true,
   "company": "Diehl",
@@ -31019,6 +33377,26 @@
   "title": "Hilfstätigkeit Hauswart (mwd) am Standort Hannover Laatzen",
   "url": "https://jobs.man.eu/job/Laatzen-Hilfst%C3%A4tigkeit-Hauswart-%28mwd%29-am-Standort-Hannover-Laatzen-30880/1183745101/"
  },
+ "e82370abd9d54317": {
+  "baseline": true,
+  "company": "Valentum Engineering",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin | Berlin | Young Professionals | Experten",
+  "status": "offen",
+  "title": "Digital Learning Manager* Articulate / Storyline / LMS",
+  "url": "https://www.valentum.de/stellenanzeige/2153/berlin-digital-learning-manager-articulate-storyline-lms.html"
+ },
+ "e846cf7939847c9b": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Senior SAP Project Manager (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-project-manager-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-2231"
+ },
  "e84849874946a4c4": {
   "baseline": true,
   "company": "Siemens",
@@ -31038,6 +33416,22 @@
   "status": "offen",
   "title": "Kfz Mechatroniker (mwd) am Standort Wiesbaden",
   "url": "https://jobs.man.eu/job/Wiesbaden-Kfz-Mechatroniker-%28mwd%29-am-Standort-Wiesbaden-55252/1009195701/"
+ },
+ "e87002831ca5a3b3": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Product Manager m/w/d Werbetechnik",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8326-product-manager-m-w-d-werbetechnik"
  },
  "e87332279caa1aa4": {
   "baseline": true,
@@ -31432,6 +33826,22 @@
   "title": "Fachliche Teamleitung (m/w/d) im Bereich Network",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/fachliche-teamleitung-m-w-d-im-bereich-network"
  },
+ "eadf829697d4916b": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Berufskraftfahrer / LKW-Fahrer m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7486-berufskraftfahrer-lkw-fahrer-m-w-d"
+ },
  "eae48d8f2c4e37eb": {
   "baseline": true,
   "company": "Lufthansa Technik",
@@ -31819,6 +34229,16 @@
   "title": "Überführungsfahrer (mwd) am Standort Wildau",
   "url": "https://jobs.man.eu/job/Wildau-%C3%9Cberf%C3%BChrungsfahrer-%28mwd%29-am-Standort-Wildau-15745/1161089901/"
  },
+ "edb85d9e40ad9744": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "Senior SAP FI/CO Consultant (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-sap-fi-co-consultant-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-2894"
+ },
  "edc2e5280b148ed1": {
   "baseline": true,
   "company": "Löwenstein Medical",
@@ -31838,6 +34258,16 @@
   "status": "offen",
   "title": "Technical Project Manager Earth Observation Missions (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7655?c=career-ohb&lang=de-DE"
+ },
+ "edf339ba856ac937": {
+  "baseline": true,
+  "company": "Tieto",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Berlin, Germany",
+  "status": "offen",
+  "title": "(Senior) Fullstack Developer (m/f/d) - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/senior-fullstack-developer-m-f-d-tieto-tech-consulting-in-berlin-germany-jid-2794"
  },
  "edfd7c99d1689377": {
   "baseline": true,
@@ -31928,6 +34358,22 @@
   "status": "offen",
   "title": "Geschäftsfeldleitung Projekt- und Baumanagement (w/m/d)",
   "url": "https://jobs.tuv.com/de/job/Geschaeftsfeldleitung-Projekt-und-Baumanagement-w_m_d-Nuernberg/21940"
+ },
+ "eeb0c2b4e6c4333f": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Maschinenbediener m/w/d Kesselsdorf",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/5328-maschinenbediener-m-w-d-kesselsdorf"
  },
  "eeb108657771cee3": {
   "baseline": true,
@@ -32989,6 +35435,22 @@
   "title": "Elektroniker (m/w/d) für Geräte und Systeme - befristet 24 Monate",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/elektroniker-m-w-d-fuer-geraete-und-systeme-befristet-24-monate"
  },
+ "f5af5fcc08458657": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Reinigungskraft m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8507-reinigungskraft-m-w-d"
+ },
  "f5c6465e7d72204e": {
   "baseline": true,
   "closed_at": "2026-12-26",
@@ -33343,6 +35805,22 @@
   "title": "Projektleiter (w/m/d) Brandmeldetechnik",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531064"
  },
+ "f82906b2d7aec0b6": {
+  "baseline": true,
+  "company": "Tieto",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "Regensburg, Germany",
+  "status": "offen",
+  "title": "SAP Solution Architect (m/f/d) [Full-time / part-time] - Tieto Tech Consulting",
+  "url": "https://careers.tieto.com/job/sap-solution-architect-m-f-d-full-time-part-time-tieto-tech-consulting-in-regensburg-germany-jid-1557"
+ },
  "f82f0207cb07ac64": {
   "baseline": true,
   "company": "Testo",
@@ -33452,6 +35930,22 @@
   "status": "offen",
   "title": "Zerspanungsmechaniker Großteilefertigung (m/w/d)",
   "url": "https://www.waldrich-coburg.de/job/zerspanungsmechaniker-grossteilefertigung-m-w-d/"
+ },
+ "f8bdeff2f8e699bd": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Lagerist m/w/d",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8512-lagerist-m-w-d"
  },
  "f8ceef6c735ab501": {
   "baseline": true,
@@ -33811,6 +36305,22 @@
   "status": "offen",
   "title": "Product Manager (m/w/d) Energy Efficiency Solutions",
   "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/3980?c=ebmpapst"
+ },
+ "fb1288f44194af9c": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "System Engineer m/w/d Network & Cloud",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7981-system-engineer-m-w-d-network-cloud"
  },
  "fb2706b43e0affb9": {
   "baseline": true,
@@ -34287,6 +36797,22 @@
   "status": "offen",
   "title": "Mitarbeiter (m/w/d) für den Bereich Montage/Reparatur - befristet für 24 Monate",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/mitarbeiter-m-w-d-fuer-den-bereich-montage-reparatur-befristet-fuer-24-monate"
+ },
+ "fe5165265387ba0e": {
+  "baseline": true,
+  "company": "FLYERALARM",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "",
+  "status": "offen",
+  "title": "Sales Manager m/w/d (Agenturleistungen)",
+  "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8471-sales-manager-m-w-d-agenturleistungen-1399"
  },
  "fe73c0dc14aad376": {
   "baseline": true,

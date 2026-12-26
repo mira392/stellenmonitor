@@ -42,7 +42,7 @@ def test_not_excluded(scorer, title):
     ("Softwaretester HIL", "hoch"),
     ("Systems Engineer Antrieb", "hoch"),
     ("QA Engineer", "hoch"),
-    ("Projektleiter Entwicklung", "mittel"),
+    ("Projektleiter Entwicklung", "hoch"),
     ("Konstrukteur Mechanik (m/w/d)", "niedrig"),
     ("Mitarbeiter Fertigung Montage", "niedrig"),
     ("Buchhalter", "niedrig"),
