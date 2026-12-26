@@ -39,3 +39,7 @@ regionen:
      anker: [[47.42, 9.38, 30]]}
   - {nr: 18, suche: ["Basel"], name: "Basel (Schweiz)", datei: Basel, karte: [47.56, 7.59],
      anker: [[47.56, 7.59, 20]]}
+  - {nr: 19, suche: [Ulm], name: "Ulm", datei: Ulm, karte: [48.4, 9.99],
+     anker: [[48.4, 9.99, 30]]}
+  - {nr: 20, suche: [Friedrichshafen, Konstanz], name: "Bodensee", datei: Bodensee, karte: [47.66, 9.45],
+     anker: [[47.654, 9.479, 30], [47.678, 9.173, 30], [47.546, 9.684, 15]]}

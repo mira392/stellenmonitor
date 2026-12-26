@@ -405,6 +405,12 @@ firmen:
     browser: ja
     standort_hinweis: Nürnberg
 
+  - name: "Bundesagentur für Arbeit (IT-Systemhaus)"
+    aktiv: nein
+    karriereseite_url: "https://recruiting.arbeitsagentur.de/ba-karriere/stellensuche/index.html#/search"
+    standort_hinweis: Nürnberg
+    notiz: "Öffentlicher Arbeitgeber; Stellenportal nicht automatisch abrufbar, nach IT-Systemhaus suchen."
+
   # ===== 4. Oberfranken (Coburg, Bayreuth, Kulmbach) =====
 
   - name: HUK-COBURG
@@ -813,6 +819,19 @@ firmen:
     standort_hinweis: "München"
     notiz: "25.12.2026: Jobportal noch nicht angebunden; von Hand prüfen."
 
+  - name: "MaibornWolff"
+    aktiv: ja
+    karriereseite_url: "https://jobs.maibornwolff.de/"
+    css_selektor: 'a[href^="/o/"]:not([href*="?"])'
+    browser: ja
+    standort_hinweis: München
+
+  - name: "iteratec"
+    aktiv: ja
+    karriereseite_url: "https://jobs.iteratec.com/"
+    css_selektor: 'a[href*="-de-j"]'
+    standort_hinweis: München
+
   # ===== 7. Regensburg und Oberpfalz =====
 
   - name: "Samhammer"
@@ -1124,6 +1143,22 @@ firmen:
     aktiv: ja
     ats_typ: personio
     ats_kennung: xitaso
+
+  - name: "BWI"
+    aktiv: ja
+    # IT-Dienstleister der Bundeswehr (öffentlich).
+    karriereseite_url: "https://www.bwi.de/karriere/stellenangebote"
+    css_selektor: a.jobTeaserLink
+    css_titel: span.jobTeaserTitle
+    css_ort: span.jobTeaserLocation
+    browser: ja
+    klick_selektor: button.loadMoreJobs
+    max_seiten: 30
+
+  - name: "adesso"
+    aktiv: ja
+    ats_typ: successfactors-sitemap
+    ats_kennung: jobs.adesso-group.com
 
   # ===== 13. Ingolstadt =====
 

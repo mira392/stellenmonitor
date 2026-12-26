@@ -151,6 +151,11 @@ def _self_check(region: dict, firms: list[tuple[str, str, str]]) -> str:
             rows.setdefault(portal, []).append(f'<a href="{_url(u)}" target="_blank" rel="noopener">{escape(term)}</a>')
         out += f"<p><b>Portale {escape(city)}</b><br>" + "<br>".join(
             f"{portal}: {' · '.join(links)}" for portal, links in rows.items()) + "</p>"
+    if region.get("suche") and not ch:
+        out += ("<p><b>Öffentlicher Dienst</b><br>"
+                '<a href="https://www.service.bund.de/Content/DE/Stellen/Suche/Formular.html" target="_blank" '
+                'rel="noopener">service.bund.de</a> · <a href="https://interamt.de/" target="_blank" '
+                'rel="noopener">Interamt</a></p>')
     if firms:
         items = "".join(f'<li><a href="{_url(u)}" target="_blank" rel="noopener">{escape(n)}</a>'
                         f' <span class="mu">{escape(why)}</span></li>' for n, u, why in firms)

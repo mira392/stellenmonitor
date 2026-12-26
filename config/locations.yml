@@ -6,7 +6,7 @@ center:
 radius_km: 150
 
 # Wunschstädte (müssen unter "cities" stehen)
-wish_cities: [Bern, Freiburg, Regensburg, Würzburg, Nürnberg, Hamburg, München, Ingolstadt, Rosenheim, Passau, Zürich, "St. Gallen", Basel]
+wish_cities: [Bern, Freiburg, Regensburg, Würzburg, Nürnberg, Hamburg, München, Ingolstadt, Rosenheim, Passau, Zürich, "St. Gallen", Basel, Ulm, Friedrichshafen, Konstanz, Überlingen]
 # Orte bis zu dieser Entfernung (Luftlinie) zählen wie die Wunschstadt; sie müssen unter "cities" stehen
 wish_radius_km: 20
 
@@ -175,6 +175,10 @@ cities:
   Ittigen: [46.9747, 7.4783]
   Zollikofen: [46.9972, 7.4575]
   # Baden-Württemberg
+  Überlingen: [47.7678, 9.1716]
+  Immenstaad: [47.6656, 9.3664]
+  Ravensburg: [47.7819, 9.6106]
+  Lindau: [47.5460, 9.6843]
   Ulm: [48.3984, 9.9916]
   Stuttgart: [48.7758, 9.1829]
   Heilbronn: [49.1427, 9.2109]
