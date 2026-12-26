@@ -1,4 +1,4 @@
-"""Kommandozeile: `python -m jobtracker run | rescore | guard`."""
+"""Kommandozeile: `python -m jobtracker run | rescore | report | guard`."""
 from __future__ import annotations
 
 import argparse
@@ -8,12 +8,15 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import yaml
+
 from .browser import Browser
 from .companies import load_companies
-from .config import COMPANIES_FILE, DATA_DIR, SITE_DIR, load_yaml
+from .config import COMPANIES_FILE, DATA_DIR, REPORT_DIR, SITE_DIR, load_yaml
 from .fetch import fetch_company
 from .geo import Locator
 from .http import Client
+from .report import company_regions, write_report
 from .scoring import Scorer
 from .store import job_id, load_json, merge_company, open_count, save_json, today_str
 
@@ -101,6 +104,22 @@ def write_outputs(store: dict, status: dict, scorer: Scorer, locator: Locator, h
     save_json(SITE_DIR / "data" / "status.json", status)
 
 
+def cmd_report() -> int:
+    """Schreibt Karte und Regionsseiten in den Ordner Stellenangebote, ohne Abruf."""
+    data = load_json(SITE_DIR / "data" / "jobs.json", None)
+    if not data:
+        print("Keine Daten vorhanden - erst 'run' ausführen.")
+        return 1
+    # auch inaktive Firmen: ihre Stellen können noch im Bestand sein
+    firmen = COMPANIES_FILE.read_text(encoding="utf-8-sig")
+    entries = yaml.safe_load(firmen)["firmen"]
+    hints = {e["name"]: e.get("standort_hinweis") or "" for e in entries}
+    n = write_report(REPORT_DIR, data, load_yaml("regions.yml")["regionen"],
+                     Locator(load_yaml("locations.yml")), hints, company_regions(firmen))
+    print(f"{n} offene Stellen nach Regionen in {REPORT_DIR} geschrieben.")
+    return 0
+
+
 def cmd_run(only: str | None, no_browser: bool) -> int:
     scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
     locator = Locator(load_yaml("locations.yml"))
@@ -154,6 +173,7 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
     status["_meta"] = {"last_run": now_utc().isoformat(timespec="seconds"), "ok": ok, "failed": failed}
     write_outputs(store, status, scorer, locator, hints)
     print(f"Fertig: {ok} Firmen ok, {failed} mit Fehler, {len(store)} Stellen im Bestand.")
+    cmd_report()
     return 0
 
 
@@ -165,6 +185,7 @@ def cmd_rescore() -> int:
     write_outputs(load_json(JOBS, {}), load_json(STATUS, {}), scorer, locator,
                   {c.name: c.standort_hinweis for c in companies})
     print("Neu berechnet.")
+    cmd_report()
     return 0
 
 
@@ -177,11 +198,14 @@ def main(argv: list[str] | None = None) -> int:
     g = sub.add_parser("guard", help="Prüft, ob ein geplanter Lauf stattfinden soll")
     g.add_argument("--force", action="store_true")
     sub.add_parser("rescore", help="Passung neu berechnen, ohne Abruf")
+    sub.add_parser("report", help="Karte und Regionsseiten in Stellenangebote/ schreiben")
     a = ap.parse_args(argv)
     if a.cmd == "guard":
         return cmd_guard(a.force)
     if a.cmd == "rescore":
         return cmd_rescore()
+    if a.cmd == "report":
+        return cmd_report()
     return cmd_run(a.only, a.no_browser)
 
 

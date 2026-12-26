@@ -332,3 +332,24 @@ def test_old_jobs_are_low_priority():
     assert enrich(base, scorer, loc, "")["fit"] == "hoch"
     old = enrich({**base, "posted": (date.today() - timedelta(days=90)).isoformat()}, scorer, loc, "")
     assert old["fit"] == "niedrig" and old["old"]
+
+
+def test_region_zuordnung():
+    from jobtracker.config import COMPANIES_FILE, load_yaml
+    from jobtracker.geo import Locator
+    from jobtracker.report import assign, company_regions
+
+    regions = load_yaml("regions.yml")["regionen"]
+    loc = Locator(load_yaml("locations.yml"))
+
+    def nr(ort, hint="", home=None):
+        return assign({"location": ort}, regions, loc, hint, home)
+
+    assert nr("91301 Forchheim, Germany") == [1]
+    assert nr("Erlangen; München") == [2, 6]
+    assert nr("Coburg") == [4]
+    assert nr("Berlin") == [12]
+    assert nr("Deutschland", "Bamberg", 1) == [12]
+    assert nr("", "Nürnberg") == [3]
+    assert nr("", "Maulburg", 8) == [8]
+    assert company_regions(COMPANIES_FILE.read_text(encoding="utf-8-sig"))["medatixx"] == 1

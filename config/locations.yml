@@ -119,6 +119,14 @@ cities:
   Bad Kissingen: [50.2000, 10.0800]
   Bad Neustadt: [50.3200, 10.2200]
   Sankt Pölten: [48.2000, 15.6300]
+  Röthenbach: [49.4851, 11.2475]   # a.d. Pegnitz
+  Rehau: [50.2485, 12.0348]
+  Helmbrechts: [50.2361, 11.7178]
+  Donnersdorf: [49.9700, 10.4200]
+  Kolitzheim: [49.9200, 10.2333]
+  Kreuzwertheim: [49.7650, 9.5200]
+  Maulburg: [47.6430, 7.7817]
+  Titisee-Neustadt: [47.9120, 8.2147]
   # Vororte der Wunschstädte (für wish_radius_km)
   Neutraubling: [48.9877, 12.1977]
   Obertraubling: [48.9664, 12.1678]

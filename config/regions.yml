@@ -1,0 +1,29 @@
+# Regionen für die Seiten im Ordner "Stellenangebote" und für die Karte.
+# nr: wie die Abschnitte in firmen.yml. datei: Teil des Dateinamens (01_<datei>.html).
+# karte: Position des Kreises [Breite, Länge]. anker: [Breite, Länge, Umkreis in km];
+# eine Stelle gehört zur Region mit dem nächsten Anker, in dessen Umkreis ihr Ort liegt.
+# Die Region ohne Anker sammelt alles Übrige (Deutschland, Remote, andere Städte).
+regionen:
+  - {nr: 1, name: "Bamberg und Umgebung", datei: Bamberg_und_Umgebung, karte: [49.89, 10.89],
+     anker: [[49.89, 10.89, 25], [49.72, 11.07, 10], [49.70, 10.81, 10]]}
+  - {nr: 2, name: "Erlangen und Herzogenaurach", datei: Erlangen_und_Herzogenaurach, karte: [49.59, 11.00],
+     anker: [[49.59, 11.01, 12], [49.57, 10.88, 10]]}
+  - {nr: 3, name: "Nürnberg und Fürth", datei: Nuernberg_und_Fuerth, karte: [49.44, 11.09],
+     anker: [[49.45, 11.08, 30], [49.48, 10.99, 10]]}
+  - {nr: 4, name: "Oberfranken (Coburg, Bayreuth, Kulmbach, Hof)", datei: Oberfranken, karte: [50.12, 11.33],
+     anker: [[50.26, 10.96, 25], [49.94, 11.58, 30], [50.10, 11.45, 25], [50.32, 11.92, 30], [50.24, 11.33, 20], [50.15, 11.06, 10]]}
+  - {nr: 5, name: "Würzburg und Schweinfurt", datei: Wuerzburg_und_Schweinfurt, karte: [49.85, 10.02],
+     anker: [[49.79, 9.95, 35], [50.05, 10.22, 35]]}
+  - {nr: 6, name: "München", datei: Muenchen, karte: [48.14, 11.58],
+     anker: [[48.14, 11.58, 35]]}
+  - {nr: 7, name: "Regensburg und Oberpfalz", datei: Regensburg_und_Oberpfalz, karte: [49.01, 12.10],
+     anker: [[49.01, 12.10, 35], [49.44, 11.86, 25], [49.68, 12.16, 35], [49.22, 12.66, 25], [49.28, 11.46, 15]]}
+  - {nr: 8, name: "Freiburg", datei: Freiburg, karte: [47.99, 7.84],
+     anker: [[47.99, 7.84, 45], [47.64, 7.78, 20]]}
+  - {nr: 9, name: "Hamburg", datei: Hamburg, karte: [53.55, 9.99],
+     anker: [[53.55, 9.99, 35]]}
+  - {nr: 10, name: "Bern (Schweiz)", datei: Bern_Schweiz, karte: [46.95, 7.45],
+     anker: [[46.95, 7.45, 30]]}
+  - {nr: 11, name: "Thüringen", datei: Thueringen, karte: [50.66, 10.55],
+     anker: [[50.57, 10.42, 30], [50.98, 11.03, 40], [50.93, 11.59, 30], [50.97, 10.32, 25]]}
+  - {nr: 12, name: "Überregional und sonstige Orte", datei: Ueberregional_und_Sonstige}

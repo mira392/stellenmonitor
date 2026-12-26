@@ -35,6 +35,14 @@ Pro Firma genügt **eine** der Quellen. Die Reihenfolge beim Abruf: Feed, ATS, H
 Die Seite zeigt unter „Lauf-Übersicht“, welche Firma funktioniert und welche Fehler hatte.
 Findet eine Firma plötzlich 0 Stellen, werden keine Stellen geschlossen (Warnung statt Datenverlust).
 
+## Stellenangebote nach Regionen (lokal)
+
+Doppelklick auf `Stellenangebote_aktualisieren.bat` holt den neuesten Stand von GitHub, schreibt den Ordner
+`Stellenangebote\` neu und öffnet die Karte (`00_Karte.html`). Je Region gibt es eine Seite, z. B. `06_Muenchen.html`.
+Auch `run` und `rescore` aktualisieren den Ordner; ohne Abruf geht es mit `python -m jobtracker report`.
+Welcher Ort zu welcher Region gehört, steht in `config/regions.yml`. Die Seiten zeigen nur offene Stellen und werden
+jedes Mal überschrieben. Ländergrenzen der Karte: Natural Earth (gemeinfrei).
+
 ## So läuft es auf GitHub
 
 - Repository: <https://github.com/mira392/stellenmonitor> (öffentlich)

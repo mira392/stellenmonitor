@@ -52,6 +52,10 @@ class Locator:
         self.remote_terms = [normalize(t) for t in cfg.get("remote_terms", [])]
         self.ignore = [normalize(t) for t in cfg.get("ignore_locations", [])]
 
+    def city_coords(self):
+        """(Anzeigename, Koordinaten) aller bekannten Städte."""
+        return ((self.display[n], v) for n, v in self.coords.items())
+
     def _near_wish(self, city: str) -> bool:
         return city in self.wish or any(
             haversine_km(*self.coords[city], *self.coords[w]) <= self.wish_radius for w in self.wish
