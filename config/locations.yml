@@ -6,7 +6,7 @@ center:
 radius_km: 150
 
 # Wunschstädte (müssen unter "cities" stehen)
-wish_cities: [Bern, Freiburg, Regensburg, Würzburg, Nürnberg, Hamburg, München]
+wish_cities: [Bern, Freiburg, Regensburg, Würzburg, Nürnberg, Hamburg, München, Ingolstadt, Rosenheim, Passau, Zürich, "St. Gallen", Basel]
 # Orte bis zu dieser Entfernung (Luftlinie) zählen wie die Wunschstadt; sie müssen unter "cities" stehen
 wish_radius_km: 20
 
@@ -241,6 +241,11 @@ cities:
   Paderborn: [51.7189, 8.7575]
   Osnabrück: [52.2799, 8.0472]
   # Schweiz
+  Schlieren: [47.3967, 8.4476]
+  Wallisellen: [47.4150, 8.5967]
+  Glattbrugg: [47.4317, 8.5622]
+  Herisau: [47.3862, 9.2792]
+  Wittenbach: [47.4618, 9.3858]
   Bern: [46.9480, 7.4474]
   Zürich: [47.3769, 8.5417]
   Basel: [47.5596, 7.5886]

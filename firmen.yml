@@ -1124,3 +1124,103 @@ firmen:
     aktiv: ja
     ats_typ: personio
     ats_kennung: xitaso
+
+  # ===== 13. Ingolstadt =====
+
+  - name: "MediaMarktSaturn"
+    aktiv: nein
+    karriereseite_url: "https://careers.mediamarktsaturn.com/MediaMarktSaturn/?locale=de_DE"
+    notiz: "Automatischer Abruf liefert keine Stellen."
+    standort_hinweis: Ingolstadt
+
+  # ===== 14. Rosenheim =====
+
+  - name: "SPINNER"
+    aktiv: ja
+    karriereseite_url: "https://spinner-group.com/stellenangebote/"
+    css_selektor: 'a[href*="/stellenangebote/"]:not([href$="/stellenangebote/"])'
+    standort_hinweis: Rosenheim
+
+  # ===== 15. Passau =====
+
+  - name: "Micro-Epsilon"
+    aktiv: ja
+    karriereseite_url: "https://www.micro-epsilon.de/karriere/offene-stellen/"
+    css_selektor: 'a[href*="/karriere/jobs"]:not([href*="atensor"])'
+    standort_hinweis: Passau
+
+  - name: "ONE LOGIC (One Data)"
+    aktiv: ja
+    karriereseite_url: "https://onedata.ai/our-job-offers/"
+    css_selektor: 'a[href*="/job-offer/"]'
+    standort_hinweis: Passau
+
+  # ===== 16. Zürich =====
+
+  - name: "Zühlke"
+    aktiv: ja
+    ats_typ: successfactors-sitemap
+    ats_kennung: careers.zuehlke.com
+    standort_hinweis: Zürich
+
+  - name: "Ergon"
+    aktiv: ja
+    karriereseite_url: "https://www.ergon.ch/de/karriere/jobs"
+    css_selektor: 'a[href*="/karriere/jobs/"]'
+    standort_hinweis: Zürich
+
+  - name: "Adnovum"
+    aktiv: ja
+    ats_typ: successfactors-sitemap
+    ats_kennung: careers.adnovum.com
+    standort_hinweis: Zürich
+
+  - name: "bbv"
+    aktiv: ja
+    karriereseite_url: "https://bbv.ch/career/jobs/"
+    css_selektor: 'a.link-block-el[href*="/job/"]'
+    standort_hinweis: Zürich
+
+  - name: "Noser Engineering"
+    aktiv: ja
+    karriereseite_url: "https://www.noser.com/karriere/jobs-fuer-berufserfahrene/"
+    css_selektor: 'tr:has(a[href*="/karriere/jobs/"])'
+    css_titel: td.notranslate
+    browser: ja
+    standort_hinweis: Zürich
+
+  - name: "Netcetera"
+    aktiv: ja
+    karriereseite_url: "https://www.netcetera.com/careers/open-positions"
+    css_selektor: 'a.stretched-link[href*="/careers/open-positions/"]'
+    browser: ja
+    standort_hinweis: Zürich
+
+  - name: "Stadler"
+    aktiv: ja
+    karriereseite_url: "https://www.stadlerrail.com/de/karriere/offene-stellen"
+    css_selektor: 'a[href*="jobs.stadlerrail.ch/offene-stellen/"]'
+    css_titel: h4
+    css_ort: p
+    standort_hinweis: Zürich
+
+  # ===== 17. St. Gallen =====
+
+  - name: "Abacus"
+    aktiv: ja
+    karriereseite_url: "https://join.abacus.ch/job-overview/abacusjobs/de"
+    css_selektor: 'a.system-font6[href*="/job-advertisement/"]'
+    standort_hinweis: St. Gallen
+
+  - name: "Abraxas"
+    aktiv: ja
+    karriereseite_url: "https://www.abraxas.ch/de/karriere/offene-stellen"
+    css_selektor: 'a.job-list__job'
+    standort_hinweis: St. Gallen
+
+  - name: "Huber+Suhner"
+    aktiv: ja
+    karriereseite_url: "https://careers.hubersuhner.com/search/?q=&searchResultView=LIST"
+    css_selektor: 'a[class*="jobCardTitle"]'
+    browser: ja
+    standort_hinweis: St. Gallen

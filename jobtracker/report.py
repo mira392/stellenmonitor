@@ -142,7 +142,7 @@ def portal_links(city: str, ch: bool) -> list[tuple[str, str]]:
 
 def _self_check(region: dict, firms: list[tuple[str, str, str]]) -> str:
     """Kasten mit allem, was selbst zu sichten ist: Portal-Suchen und nicht abrufbare Firmen."""
-    ch = "Bern" in region.get("suche", [])
+    ch = bool({"Bern", "Zürich", "St. Gallen", "Basel"} & set(region.get("suche", [])))
     out = ""
     for city in region.get("suche", []):
         rows: dict[str, list[str]] = {}
@@ -291,7 +291,7 @@ def write_report(out_dir: Path, data: dict, regions: list[dict], locator: Locato
 
     manual: dict[int, list] = {}
     for name, url, why in manual_firms:
-        manual.setdefault(homes.get(name, regions[-1]["nr"]), []).append((name, url, why))
+        manual.setdefault(homes.get(name, next(r["nr"] for r in regions if not r.get("anker"))), []).append((name, url, why))
     out_dir.mkdir(parents=True, exist_ok=True)
     pages = {_file(r): region_page(r, by_region[r["nr"]], hints, stand, today, manual.get(r["nr"], [])) for r in regions}
     pages[MAP_FILE] = map_page(regions, by_region, locator.center, locator.radius, stand, today, manual)

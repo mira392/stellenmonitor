@@ -27,3 +27,15 @@ regionen:
   - {nr: 11, suche: [Erfurt], name: "Thüringen", datei: Thueringen, karte: [50.66, 10.55],
      anker: [[50.57, 10.42, 30], [50.98, 11.03, 40], [50.93, 11.59, 30], [50.97, 10.32, 25]]}
   - {nr: 12, name: "Überregional und sonstige Orte", datei: Ueberregional_und_Sonstige}
+  - {nr: 13, suche: [Ingolstadt], name: "Ingolstadt", datei: Ingolstadt, karte: [48.77, 11.43],
+     anker: [[48.77, 11.43, 30]]}
+  - {nr: 14, suche: [Rosenheim], name: "Rosenheim", datei: Rosenheim, karte: [47.86, 12.13],
+     anker: [[47.86, 12.13, 25]]}
+  - {nr: 15, suche: [Passau], name: "Passau", datei: Passau, karte: [48.57, 13.43],
+     anker: [[48.57, 13.43, 35]]}
+  - {nr: 16, suche: ["Zürich"], name: "Zürich (Schweiz)", datei: Zuerich, karte: [47.38, 8.54],
+     anker: [[47.38, 8.54, 30]]}
+  - {nr: 17, suche: ["St. Gallen"], name: "St. Gallen (Schweiz)", datei: St_Gallen, karte: [47.42, 9.38],
+     anker: [[47.42, 9.38, 30]]}
+  - {nr: 18, suche: ["Basel"], name: "Basel (Schweiz)", datei: Basel, karte: [47.56, 7.59],
+     anker: [[47.56, 7.59, 20]]}
