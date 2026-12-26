@@ -32,23 +32,23 @@ plus:
   "fehleranalyse": 2
   # Product Owner / Management
   "product owner": 6
-  "produktverantwortliche": 4
-  "product manager": 3
-  "produktmanage": 3
-  "product management": 3
+  "produktverantwortliche": 5
+  "product manager": 5
+  "produktmanage": 5
+  "product management": 5
   "scrum": 2
   "scrum master": 3
   "agile": 2
   "requirements": 3
   "anforderung": 3
   "business analyst": 2
-  "projektmanage": 4
-  "*projektleit": 4
-  "projektkoordinat": 4
-  "project manage": 4
-  "project coordinat": 4
-  "project lead": 4
-  "pmo!": 4
+  "projektmanage": 5
+  "*projektleit": 5
+  "projektkoordinat": 5
+  "project manage": 5
+  "project coordinat": 5
+  "project lead": 5
+  "pmo!": 5
   # Systems Engineering
   "systems engineer": 5
   "system engineer": 5
@@ -102,12 +102,31 @@ minus:
   "logistik": -2
   "vertrieb": -2
   "sales": -2
-  "einkauf": -2
-  "einkäuf": -2
+  "*einkauf": -2
+  "*einkäuf": -2
   "buchhalt": -4
   "elektriker": -4
   "fahrer!": -3
   "reinigung": -4
+  # fachfremde Projektrollen (Bau, SAP, Einkauf, Kaufmännisches): etwas abwerten
+  "sap!": -2
+  "procurement": -2
+  "purchasing": -2
+  "*bauprojekt": -2
+  "*baumanag": -2
+  "bauleit": -2
+  "*tiefbau": -2
+  "*hochbau": -2
+  "construction": -2
+  "*freileitung": -2
+  "*immobil": -2
+  "commercial": -2
+  "marketing": -2
+  "finance": -2
+  "*controlling": -2
+  "insurance": -2
+  "hr!": -2
+  "*recruit": -2
 
 # Merkmale in der Stellenbeschreibung (nur Wunschregionen). Zusatzpunkte auf den Titel,
 # zusammen höchstens max_bonus: ein Titel ohne Treffer kommt damit höchstens auf "mittel".
@@ -134,6 +153,6 @@ beschreibung:
 
 # Punktgrenzen für die drei Stufen (Summe der Gewichte)
 thresholds:
-  hoch: 4
+  hoch: 5
   mittel: 1
   max_alter_tage: 61   # älter als 2 Monate: Passung "niedrig"
