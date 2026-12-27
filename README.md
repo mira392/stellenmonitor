@@ -23,7 +23,7 @@ Pro Firma genügt **eine** der Quellen. Die Reihenfolge beim Abruf: Feed, ATS, H
 - `ats_typ` + `ats_kennung`: Bewerbersystem mit öffentlicher Schnittstelle. Die Kennung ist der Firmenteil der URL, z. B. `firma` bei `firma.jobs.personio.de`
   - `greenhouse`, `lever`, `personio`, `smartrecruiters`, `recruitee`
   - `workday`: Kennung `mandant/wdN/seite`, z. B. `datev/wd3/Datev_Careers`. Achtung: Workday sperrt teils die GitHub-Server (Fehler 429); dann liefert der Zeitplan nichts
-  - `phenom`: Kennung = `host/land/sprache`, z. B. `careers.siemens-healthineers.com/global/en`. Liest die Suchseite seitenweise. Mit `?country=Germany` am Ende wird schon bei der Anfrage auf ein Land gefiltert. Workday und SmartRecruiters lassen sich ebenfalls eingrenzen (`...?q=Ort` bzw. `Firma?country=de&city=Ort`).
+  - `phenom`: Kennung = `host/land/sprache`, z. B. `careers.siemens-healthineers.com/de/de` (deutsche Stellenseiten). Liest die Suchseite seitenweise. Mit `?country=Germany` am Ende wird schon bei der Anfrage auf ein Land gefiltert. Workday und SmartRecruiters lassen sich ebenfalls eingrenzen (`...?q=Ort` bzw. `Firma?country=de&city=Ort`).
   - `b-ite`: Kennung = der Schlüssel (40 Zeichen), den die Karriereseite an `jobs.b-ite.com` schickt
   - `successfactors-sitemap`: Kennung = Host der Karriereseite, z. B. `jobs.man.eu`. Mit `/Germany` am Ende nur Stellen unter diesem Länderpfad. Liest die `sitemap.xml`; Titel kommen aus dem URL-Pfad (Bindestriche werden zu Leerzeichen)
 - `karriereseite_url`: normale Seite, oder eine Liste von Seiten (z. B. mehrere Suchen). Ohne Selektoren werden zuerst JSON-LD (`JobPosting`) und dann eine grobe Link-Heuristik genutzt

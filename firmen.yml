@@ -112,9 +112,9 @@ firmen:
 
   - name: Siemens Healthineers
     aktiv: ja
-    # Phenom-Portal, per Länderfilter nur Deutschland (weltweit wären es fast 1000 Stellen).
+    # Phenom-Portal, per Länderfilter nur Deutschland (weltweit wären es fast 1000 Stellen). de/de = deutsche Stellenseiten.
     ats_typ: phenom
-    ats_kennung: careers.siemens-healthineers.com/global/en?country=Germany
+    ats_kennung: careers.siemens-healthineers.com/de/de?country=Germany
 
   - name: Omterra
     aktiv: ja
