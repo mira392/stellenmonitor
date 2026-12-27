@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:56:19+00:00",
+ "generated_at": "2026-12-27T12:54:07+00:00",
  "jobs": [
   {
    "baseline": true,
@@ -178,6 +178,34 @@
    "status": "offen",
    "title": "Product Manager SIGINT/EW Systems (m/w/d)",
    "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/product-manager-sigint-ew-systems-m-w-d_251563-1734465.html"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "ffb61dab83c37fa7",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Allee am Röthelheimpark 6, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-16",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Senior Customs Compliance Professional (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101594"
   },
   {
    "baseline": true,
@@ -2720,26 +2748,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "167cdb5b12ad4f73",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Rudolstadt, Germany",
-   "old": false,
-   "posted": "2026-12-02",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Oberflächenbeschichter / Galvaniseur (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101544"
-  },
-  {
-   "baseline": true,
    "company": "Löwenstein Medical",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -2787,6 +2795,26 @@
    "status": "offen",
    "title": "Projektkoordinator (m/w/d) Partner- und Vertragsmanagement",
    "url": "https://karriere.medatixx.de/jobs/Projektkoordinator-mwd-Partner-und-Vertragsmanagement-de-j1048.html?sid=a427e0669ff0cc1179f252d19fbead66"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "f979b0731e67d83f",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Kemnath, Germany",
+   "old": false,
+   "posted": "2026-12-02",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Werkstattnaher Programmierer im Bereich 3D Drucken und Erodieren (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101751"
   },
   {
    "baseline": true,
@@ -2960,34 +2988,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "dda10f7102c17e49",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Äußere Nürnberger Str. 75, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-18",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Material Master Data Domain Owner (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102220"
-  },
-  {
-   "baseline": true,
    "company": "adesso",
    "distance_km": 355,
    "first_seen": "2026-12-26",
@@ -3089,34 +3089,6 @@
    "status": "offen",
    "title": "Quality Technician",
    "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/quality-technician"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "d8845f0062ad4b0f",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-18",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Head of Regulatory Affairs and Standards (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102231"
   },
   {
    "baseline": true,
@@ -3588,28 +3560,6 @@
    "status": "offen",
    "title": "IT-Infrastructure Solution Architect (m/w/d)",
    "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/it-infrastructure-solution-architect-m-w-d"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "älter als 2 Monate"
-   ],
-   "id": "1c31e21553e2c6ee",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Röntgenstraße, Rudolstadt-Cumbach, Germany",
-   "old": true,
-   "posted": "2026-10-13",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Elektroniker für Energie- und Gebäudetechnik (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100803"
   },
   {
    "baseline": true,
@@ -4304,6 +4254,64 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 202,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "project manage +5",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "f625627d166f5ecd",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 2,
+   "location": "Munich, Germany; Colleretto Giacosa, Metropolitan City of Turin, Italy; Barcelona, Spain; Saint-Genis-Pouilly, France",
+   "old": false,
+   "posted": "2026-11-18",
+   "remote": false,
+   "score": 6,
+   "status": "offen",
+   "title": "Strategic Project Manager - Radiopharma EU (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101459"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "engineer +2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "f62534b7e0bc5fdb",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-15",
+   "remote": false,
+   "score": 3,
+   "status": "offen",
+   "title": "Process Engineer MRI Coil Manufacturing (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101963"
+  },
+  {
+   "baseline": true,
    "company": "medi",
    "desc": {
     "bonus": 0,
@@ -4477,6 +4485,35 @@
    "status": "offen",
    "title": "Principal Platform Architect (f/m/d)",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533776"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
+   ],
+   "id": "f5c35c0f825dc5f8",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Gewerbegebiet, Äußere Nürnberger Str. 75, 91301 Forchheim, Germany",
+   "old": true,
+   "posted": "2026-10-06",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Senior Staff UX Designer for User-Centered Design Excellence (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100677"
   },
   {
    "baseline": true,
@@ -4708,6 +4745,35 @@
    "status": "offen",
    "title": "Elektromechanikerin Instandhaltung elektronischer Baugruppen (uvGE)",
    "url": "https://career.vincorion.com/jobposting/a9a23fc7e5098c903f86b5c75535b210fce801ca0?ref=homepage"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
+   ],
+   "id": "f5043915d73d48e3",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "91052 Erlangen, Germany",
+   "old": true,
+   "posted": "2026-10-21",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Global Commodity Manager – Warehousing Services (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100996"
   },
   {
    "baseline": true,
@@ -5182,36 +5248,6 @@
    "status": "offen",
    "title": "Security Engineer (m/w/d) für sichere Kommunikationssysteme",
    "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/security-engineer-m-w-d-fuer-sichere-kommunikationssysteme_251563-1628932.html"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "test +4",
-    "ingenieur +2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "4322278f714f9f93",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-21",
-   "remote": false,
-   "score": 7,
-   "status": "offen",
-   "title": "Testingenieur Hochfrequenztechnik für Elektronik (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102142"
   },
   {
    "baseline": false,
@@ -5705,35 +5741,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung",
-    "älter als 2 Monate"
-   ],
-   "id": "f5043915d73d48e3",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "91052 Erlangen, Germany",
-   "old": true,
-   "posted": "2026-10-21",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Global Commodity Manager – Warehousing Services (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100996"
-  },
-  {
-   "baseline": true,
    "company": "Rohde & Schwarz",
    "desc": {
     "bonus": 0,
@@ -5978,35 +5985,6 @@
    "status": "offen",
    "title": "Embedded Software Engineer (m/w/d)",
    "url": "https://career.newtec.de/jobs/68058692/Embedded-Software-Engineer-m-w-d-/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "produktion -3",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "90f4cef2fd3418f9",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-10",
-   "remote": false,
-   "score": -3,
-   "status": "offen",
-   "title": "Automatisierungstechniker für Produktionsanlagen Schwerpunkt Siemens TIA Portal (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101747"
   },
   {
    "baseline": true,
@@ -6424,35 +6402,6 @@
    "status": "offen",
    "title": "Leiter Grundstücksgeschäfte und Nutzungsrechte (m/w/d)",
    "url": "https://karriere.n-ergie.de/jobs/leiter-grundstuecksgeschaefte-und-nutzungsrechte-m-w-d/293477d1-13e8-46b3-bf3a-7abfbbf84aa1"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": ""
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "marketing -2",
-    "älter als 2 Monate"
-   ],
-   "id": "9f92c7bf3e34e2f5",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": true,
-   "posted": "2026-10-08",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Minijob als Proband*in (w/m/d) Produktdemonstrationen für Kundenbesuche & Marketingaufnahmen – Magnetic Resonance",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100728"
   },
   {
    "baseline": true,
@@ -8033,6 +7982,34 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "eca96e51438a2ad0",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Allee am Röthelheimpark 6, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-11-23",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Senior Export Control Compliance Professional (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101595"
+  },
+  {
+   "baseline": true,
    "company": "adesso",
    "distance_km": 355,
    "first_seen": "2026-12-26",
@@ -8267,6 +8244,29 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "instandhaltung -3",
+    "älter als 2 Monate"
+   ],
+   "id": "ec290c3ddf0a1f07",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Röntgenstraße 2, 07407 Rudolstadt-Cumbach, Germany",
+   "old": true,
+   "posted": "2026-09-28",
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Techniker für Vakuumanlagen in der Instandhaltung (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100348"
+  },
+  {
+   "baseline": true,
    "company": "adesso",
    "distance_km": 285,
    "first_seen": "2026-12-26",
@@ -8283,6 +8283,26 @@
    "status": "offen",
    "title": "ITSM Consultant (all genders) NW",
    "url": "https://jobs.adesso-group.com/job/Bonn-ITSM-Consultant-%28all-genders%29-NW-53227/1363670555/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "ec00c08bb2717fde",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Röntgenstraße 2, 07407 Rudolstadt-Cumbach, Germany",
+   "old": false,
+   "posted": "2026-11-12",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Prüfer/Montierer für Linearbeschleuniger (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101411"
   },
   {
    "baseline": true,
@@ -8330,6 +8350,32 @@
    "status": "offen",
    "title": "Lead Entwickler Java Backend (all gender)",
    "url": "https://jobs.smartrecruiters.com/ALTEN/744000164968890"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "ebdc115cad184c76",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-09",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Syndikusrechtsanwältin oder Legal Counsel (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101731"
   },
   {
    "baseline": true,
@@ -9137,6 +9183,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "engineer +2"
+   ],
+   "id": "ea4973099cca0cf5",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Frankfurter Straße 110, Eschborn, Germany",
+   "old": false,
+   "posted": "2026-11-26",
+   "remote": false,
+   "score": 2,
+   "status": "offen",
+   "title": "Legal Engineer and Technology Manager (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101599"
+  },
+  {
+   "baseline": true,
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -9182,37 +9250,6 @@
    "status": "offen",
    "title": "Data Architect Strategy & Management (f/m/d)",
    "url": "https://jobs.tuvsud.com/job/Data-Architect-Strategy-&amp;-Management-%28fmd%29/8249-en_US"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 202,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "validation +3",
-    "engineer +2",
-    "Anzeige: Studium + Berufserfahrung",
-    "älter als 2 Monate"
-   ],
-   "id": "4f21a6603c17cc76",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 2,
-   "location": "01630 Saint-Genis-Pouilly, France; Barcelona, Spain; Colleretto Giacosa, Metropolitan City of Turin, Italy; Paris, France; Dunstable, UK; Munich, Germany",
-   "old": true,
-   "posted": "2026-10-05",
-   "remote": false,
-   "score": 6,
-   "status": "offen",
-   "title": "Quality Lead – Facilities, Engineering & Validation (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100568"
   },
   {
    "baseline": true,
@@ -9972,13 +10009,15 @@
    "distance_km": 201,
    "first_seen": "2026-12-26",
    "fit": "niedrig",
-   "hits": [],
+   "hits": [
+    "älter als 2 Monate"
+   ],
    "id": "e877100ab020e71f",
    "last_seen": "2026-12-26",
    "loc_known": true,
    "loc_tier": 2,
    "location": "Parsdorf, Bavaria, Germany",
-   "old": false,
+   "old": true,
    "posted": "2026-10-26",
    "remote": false,
    "score": 0,
@@ -12045,35 +12084,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "ausbildung"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "instandhaltung -3",
-    "Anzeige: nur Ausbildung verlangt"
-   ],
-   "id": "9028bad563e49fd2",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "An der Lände 3-9, Forchheim, Germany",
-   "old": false,
-   "posted": "2026-11-27",
-   "remote": false,
-   "score": -6,
-   "status": "offen",
-   "title": "Instandhaltungstechniker (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101498"
-  },
-  {
-   "baseline": true,
    "company": "msg",
    "desc": {
     "bonus": 0,
@@ -12642,28 +12652,6 @@
    "status": "offen",
    "title": "Freileitungsmonteur (m/w) - Österreich",
    "url": "https://jobs.powerlines-group.com/Vacancies/934/Description/1"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "mittel",
-   "hits": [
-    "engineer +2"
-   ],
-   "id": "ea4973099cca0cf5",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Frankfurter Straße 110, Eschborn, Germany",
-   "old": false,
-   "posted": "2026-11-26",
-   "remote": false,
-   "score": 2,
-   "status": "offen",
-   "title": "Legal Engineer and Technology Manager (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101599"
   },
   {
    "baseline": true,
@@ -13934,26 +13922,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "2ca470b41a1d1800",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Rudolstadt, Germany",
-   "old": false,
-   "posted": "2026-11-20",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Zerspanungsmechaniker Fachrichtung Schleifen (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101543"
-  },
-  {
-   "baseline": true,
    "company": "KAESER Kompressoren",
    "desc": {
     "bonus": 0,
@@ -14761,6 +14729,34 @@
    "status": "offen",
    "title": "Projektleiter Gebäudeautomation (w/m/d)",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/527614"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "dda10f7102c17e49",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Äußere Nürnberger Str. 75, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-18",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Material Master Data Domain Owner (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102220"
   },
   {
    "baseline": true,
@@ -15928,28 +15924,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "älter als 2 Monate"
-   ],
-   "id": "8c1b670918563e1d",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Swords, Co. Dublin, Ireland; Marburg, Germany; Llanberis, UK",
-   "old": true,
-   "posted": "2026-09-30",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Commodity Manager",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100482"
-  },
-  {
-   "baseline": true,
    "company": "Hensoldt",
    "desc": {
     "bonus": 0,
@@ -16094,8 +16068,10 @@
    "company": "Airbus",
    "distance_km": null,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
+   "fit": "hoch",
+   "hits": [
+    "program manage +5"
+   ],
    "id": "d9bab8c14d6c36c9",
    "last_seen": "2026-12-26",
    "loc_known": true,
@@ -16103,7 +16079,7 @@
    "location": "Herndon VA (2 Standorte)",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 5,
    "status": "offen",
    "title": "Digital M&A Program Manager",
    "url": "https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Herndon-VA/Digital-M-A-Program-Manager_JR10450112"
@@ -16257,34 +16233,6 @@
    "status": "offen",
    "title": "Sachbearbeiter (m/w/d) Zoll",
    "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/sachbearbeiter-m-w-d-zoll"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "ausbildung"
-   },
-   "distance_km": 51,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: nur Ausbildung verlangt"
-   ],
-   "id": "22a3976120be1195",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Marienbergstraße, Nuremberg-Nordwestliche Außenstadt, Germany; Am Zehnthügel, Estenfeld, Germany",
-   "old": false,
-   "posted": "2026-11-19",
-   "remote": false,
-   "score": -3,
-   "status": "offen",
-   "title": "Medizinische*r Technolog*in für Radiologie (MTR) und Nuklearmedizin in der Region Süd/Raum Nordbayern (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101420"
   },
   {
    "baseline": true,
@@ -16541,26 +16489,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "b7a10d90e5a5a074",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Emil-von-Behring-Straße 76, 35041 Marburg, Germany",
-   "old": false,
-   "posted": "2026-11-30",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Head of IT Diagnostics Export Control & Customs - ECC (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101727"
-  },
-  {
-   "baseline": true,
    "company": "OHB",
    "desc": {
     "bonus": 0,
@@ -16664,6 +16592,34 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "d8845f0062ad4b0f",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-18",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Head of Regulatory Affairs and Standards (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102231"
+  },
+  {
+   "baseline": true,
    "company": "OHB",
    "distance_km": 383,
    "first_seen": "2026-12-26",
@@ -16750,6 +16706,34 @@
    "status": "offen",
    "title": "AI Researcher mit Promotionsmöglichkeit (all genders)",
    "url": "https://xitaso.jobs.personio.de/job/2926429"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "d831969859f1c60c",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 3, Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-15",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Portfolio Manager Technology Excellence (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101923"
   },
   {
    "baseline": true,
@@ -17540,34 +17524,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "4712d6dc067ea613",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-15",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Product Configuration Specialist CT SCM (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101909"
-  },
-  {
-   "baseline": true,
    "company": "Tieto",
    "distance_km": 341,
    "first_seen": "2026-12-26",
@@ -18135,26 +18091,6 @@
    "status": "offen",
    "title": "Senior IT Architekt - PEGA (m/w/d)",
    "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architekt-pega-m-w-d-71288?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "34432033fa34cb25",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Rudolstadt, Germany",
-   "old": false,
-   "posted": "2026-11-20",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Zerspanungsmechaniker Fachrichtung Drehen/Fräsen (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101540"
   },
   {
    "baseline": true,
@@ -19090,6 +19026,26 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "d24dd24b0e1c9d6d",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Rudolstadt, Germany",
+   "old": false,
+   "posted": "2026-11-20",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Zerspanungsmechaniker Fachrichtung Drehen/Fräsen (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101541"
+  },
+  {
+   "baseline": true,
    "company": "adesso",
    "desc": {
     "bonus": 0,
@@ -19433,65 +19389,6 @@
    "status": "offen",
    "title": "Group Supply Chain Manager:in (m/w/d)",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8764?c=career-ohb&lang=de-DE"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "mittel",
-   "hits": [
-    "software +1",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "5db7e00e9c2a2816",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Simon-Hegele-Straße 5, Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-18",
-   "remote": false,
-   "score": 2,
-   "status": "offen",
-   "title": "Software Developer (f/m/d) – Motion Control for Angiography Systems.",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100692"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "finance -2",
-    "controlling -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "53594b3e88ddcc72",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 3, Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-16",
-   "remote": false,
-   "score": -4,
-   "status": "offen",
-   "title": "Head of Finance Business Planning & Controlling – Digital & Automation (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101715"
   },
   {
    "baseline": true,
@@ -20640,28 +20537,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "product manager +5"
-   ],
-   "id": "7bda108bad3b350b",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Atlanta, Georgia, United States of America; Haan, North Rhine-Westphalia, Germany; Crawley, West Sussex, United Kingdom",
-   "old": false,
-   "posted": "2026-12-02",
-   "remote": true,
-   "score": 5,
-   "status": "offen",
-   "title": "Global Product Manager, TrueBeam Platform-Remote",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/R-31808"
-  },
-  {
-   "baseline": true,
    "company": "msg",
    "desc": {
     "bonus": 0,
@@ -21121,6 +20996,62 @@
    "status": "offen",
    "title": "Projektmanager (w/m/d) Sicherheitstechnik",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/532021"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "ce3b0d9d0a58d3f5",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-18",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Strategy Manager (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101840"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "ce2c4bbb7f711a6a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Allee am Röthelheimpark 15, 91052 Erlangen, Germany; Portugal; Rumänien",
+   "old": false,
+   "posted": "2026-12-17",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "IT Support Healthcare Systems (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101925"
   },
   {
    "baseline": true,
@@ -22410,34 +22341,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "ce2c4bbb7f711a6a",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Allee am Röthelheimpark 15, 91052 Erlangen, Germany; Portugal; Rumänien",
-   "old": false,
-   "posted": "2026-12-17",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "IT Support Healthcare Systems (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101925"
-  },
-  {
-   "baseline": true,
    "company": "Krones",
    "desc": {
     "bonus": 0,
@@ -22694,6 +22597,34 @@
    "status": "offen",
    "title": "(Senior) Manager Third Party Risk Management / Financial Services (all genders)",
    "url": "https://jobs.msg.group/de/jobs/1012/senior-manager-third-party-risk-management-financial-services-all-genders"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "ca4a025b4ecbbecd",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Allee am Röthelheimpark 3A, 91052 Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-08",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Technical Trainer Computed Tomography (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101818"
   },
   {
    "baseline": true,
@@ -23163,35 +23094,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "ausbildung"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "instandhaltung -3",
-    "Anzeige: nur Ausbildung verlangt"
-   ],
-   "id": "00d8bb2baadcda2c",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "An der Lände 3-9, Forchheim, Germany",
-   "old": false,
-   "posted": "2026-11-27",
-   "remote": false,
-   "score": -6,
-   "status": "offen",
-   "title": "Instandhaltungstechniker (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101617"
-  },
-  {
-   "baseline": true,
    "company": "Siemens",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -23259,29 +23161,6 @@
    "status": "offen",
    "title": "Rohrschlosser:in",
    "url": "https://jobs.stadlerrail.ch/offene-stellen/produktion/rohrschlosser-in/098de9d1-c3f0-4bf4-bbac-a42878371038"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "instandhaltung -3",
-    "älter als 2 Monate"
-   ],
-   "id": "ec290c3ddf0a1f07",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Röntgenstraße 2, 07407 Rudolstadt-Cumbach, Germany",
-   "old": true,
-   "posted": "2026-09-28",
-   "remote": false,
-   "score": -3,
-   "status": "offen",
-   "title": "Techniker für Vakuumanlagen in der Instandhaltung (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100348"
   },
   {
    "baseline": true,
@@ -26198,6 +26077,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sap -2"
+   ],
+   "id": "c292e720ce29265c",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Marburg, Germany",
+   "old": false,
+   "posted": "2026-11-03",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Senior IT Consultant (f/m/d) SAP Revenue Accounting & Reporting (RAR)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100968"
+  },
+  {
+   "baseline": true,
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -27302,6 +27203,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "älter als 2 Monate"
+   ],
+   "id": "bf96c4c9ec0d0758",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Kemnath, Germany",
+   "old": true,
+   "posted": "2026-09-28",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Instructor Hardware Technical Training (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100339"
+  },
+  {
+   "baseline": true,
    "company": "OHB",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -28150,34 +28073,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": ""
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "älter als 2 Monate"
-   ],
-   "id": "334b2767c9d5a613",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, 91052 Erlangen, Germany",
-   "old": true,
-   "posted": "2026-09-29",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Rechtsreferendar*in (w/m/d) Siemens Healthineers für Erlangen",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100393"
-  },
-  {
-   "baseline": true,
    "company": "adesso",
    "distance_km": 159,
    "first_seen": "2026-12-26",
@@ -28712,28 +28607,6 @@
    "status": "offen",
    "title": "Schlieren Test Manager for Actuators 80 100",
    "url": "https://careers.zuehlke.com/job/Schlieren-Test-Manager-for-Actuators-80-100/1458493974/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "älter als 2 Monate"
-   ],
-   "id": "a3eb2a52f2532e75",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "95478 Kemnath, Germany",
-   "old": true,
-   "posted": "2026-10-21",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Experte für CAM (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100946"
   },
   {
    "baseline": true,
@@ -29510,8 +29383,9 @@
    },
    "distance_km": 35,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
+   "fit": "hoch",
    "hits": [
+    "program manage +5",
     "Anzeige: Studium + Berufserfahrung"
    ],
    "id": "bae61b57063e8095",
@@ -29521,7 +29395,7 @@
    "location": "Erlangen , Bayern , Germany",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 6,
    "status": "offen",
    "title": "Senior Quantity Surveyor & Program Manager (w/m/d) Bahnelektrifizierung",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/519204"
@@ -29835,6 +29709,36 @@
    "status": "offen",
    "title": "Projektkaufmann - Airborne Solutions (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/Immenstaad-Projektkaufmann-Airborne-Solutions-%28wmd%29-88090/1380564855/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sap -2",
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
+   ],
+   "id": "ba3a412751e0cc41",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": true,
+   "posted": "2026-09-28",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "SAP WM/EWM Consultant (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100338"
   },
   {
    "baseline": true,
@@ -30191,26 +30095,6 @@
    "status": "offen",
    "title": "Consultant Microsoft Dynamics 365 Business Central (all genders) NW",
    "url": "https://jobs.adesso-group.com/job/Aachen-Consultant-Microsoft-Dynamics-365-Business-Central-%28all-genders%29-NW-52070/943855055/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": 175,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "a532999fdaad601b",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Stuttgart, Germany",
-   "old": false,
-   "posted": "2026-11-26",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Servicetechniker/Servicespezialist für Magnetresonanztomographie (MR) für das Einsatzgebiet Baden-Württemberg/Schwerpunkt Großraum Stuttgart (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101637"
   },
   {
    "baseline": true,
@@ -31020,6 +30904,26 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "b7a10d90e5a5a074",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Emil-von-Behring-Straße 76, 35041 Marburg, Germany",
+   "old": false,
+   "posted": "2026-11-30",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Head of IT Diagnostics Export Control & Customs - ECC (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101727"
+  },
+  {
+   "baseline": true,
    "company": "NewTec",
    "desc": {
     "bonus": 0,
@@ -31580,26 +31484,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": 159,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "8d961c02142ec1da",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "ThyssenKrupp Allee 1, 45143 Essen, Germany; Düsseldorf, Germany; 65760 Eschborn, Germany; Frankfurt am Main, Germany; Kassel, Germany; Mannheim, Germany",
-   "old": false,
-   "posted": "2026-12-17",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Medizinischer Technologe für Radiologie (MTR) und Nuklearmedizin in der Region West (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101673"
-  },
-  {
-   "baseline": true,
    "company": "Deutsche Bahn",
    "desc": {
     "bonus": 0,
@@ -31745,35 +31629,6 @@
    "status": "offen",
    "title": "Manager Core Platform & Hybrid Cloud (f/m/d)",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086049101"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "product owner +6",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "48c5e86343176916",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "An der Lände 3-9, Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-11",
-   "remote": false,
-   "score": 7,
-   "status": "offen",
-   "title": "Product Owner für Röntgengeneratoren (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101902"
   },
   {
    "baseline": true,
@@ -33344,39 +33199,6 @@
    "status": "offen",
    "title": "(Senior) Fullstack Developer (m/f/d) - Tieto Tech Consulting",
    "url": "https://careers.tieto.com/job/senior-fullstack-developer-m-f-d-tieto-tech-consulting-in-regensburg-germany-jid-2793"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 1,
-    "hits": [
-     "test automation"
-    ],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "test +4",
-    "engineer +2",
-    "Anzeige: test automation",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "284fae37ca7d2840",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-18",
-   "remote": false,
-   "score": 8,
-   "status": "offen",
-   "title": "Test Engineer (f/m/d) – Realtime Image Analytics",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100876"
   },
   {
    "baseline": true,
@@ -35291,6 +35113,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
+   ],
+   "id": "ac4875626293e4b8",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": true,
+   "posted": "2026-09-29",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Transaction Assurance Manager*in (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100397"
+  },
+  {
+   "baseline": true,
    "company": "QualityMinds",
    "desc": {
     "bonus": 0,
@@ -36578,26 +36429,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "ec00c08bb2717fde",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Röntgenstraße 2, 07407 Rudolstadt-Cumbach, Germany",
-   "old": false,
-   "posted": "2026-11-12",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Prüfer/Montierer für Linearbeschleuniger (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101411"
-  },
-  {
-   "baseline": true,
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -36845,35 +36676,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "ausbildung"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: nur Ausbildung verlangt",
-    "älter als 2 Monate"
-   ],
-   "id": "a73879be24466520",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": true,
-   "posted": "2026-09-28",
-   "remote": false,
-   "score": -3,
-   "status": "offen",
-   "title": "Patentanwaltsfachangestellte*r für Inventions & Filings (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100359"
-  },
-  {
-   "baseline": true,
    "company": "adesso",
    "distance_km": 341,
    "first_seen": "2026-12-26",
@@ -36930,6 +36732,32 @@
    "status": "offen",
    "title": "Senior Consultant Cloud Transformation (all genders) NW",
    "url": "https://jobs.adesso-group.com/job/Dortmund-Senior-Consultant-Cloud-Transformation-%28all-genders%29-NW-44269/1344788455/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "a8967471d1375ee9",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-23",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Syndikusrechtsanwältin Senior Legal Counsel AI (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101726"
   },
   {
    "baseline": true,
@@ -37405,6 +37233,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt",
+    "älter als 2 Monate"
+   ],
+   "id": "a73879be24466520",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": true,
+   "posted": "2026-09-28",
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Patentanwaltsfachangestellte*r für Inventions & Filings (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100359"
+  },
+  {
+   "baseline": true,
    "company": "Airbus",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -37563,6 +37420,28 @@
    "status": "offen",
    "title": "(Senior) Electronics Engineer",
    "url": "https://jobs.smartrecruiters.com/Brainlab/744000159185444"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": 341,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "älter als 2 Monate"
+   ],
+   "id": "a6a953f58b3fa52e",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Charlottenstraße 35, 10117 Berlin, Germany",
+   "old": true,
+   "posted": "2026-10-05",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Senior Management Consultant Clinical Operational Consulting (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100605"
   },
   {
    "baseline": true,
@@ -38011,6 +37890,26 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": 175,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "a532999fdaad601b",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Stuttgart, Germany",
+   "old": false,
+   "posted": "2026-11-26",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Servicetechniker/Servicespezialist für Magnetresonanztomographie (MR) für das Einsatzgebiet Baden-Württemberg/Schwerpunkt Großraum Stuttgart (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101637"
+  },
+  {
+   "baseline": true,
    "company": "Diehl",
    "desc": {
     "bonus": 0,
@@ -38284,6 +38183,28 @@
    "status": "offen",
    "title": "Development Project Manager (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/Taufkirchen-Development-Project-Manager-%28wmd%29-82024/1380270855/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "älter als 2 Monate"
+   ],
+   "id": "a3eb2a52f2532e75",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "95478 Kemnath, Germany",
+   "old": true,
+   "posted": "2026-10-21",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Experte für CAM (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100946"
   },
   {
    "baseline": true,
@@ -40000,6 +39921,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "marketing -2",
+    "älter als 2 Monate"
+   ],
+   "id": "9f92c7bf3e34e2f5",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": true,
+   "posted": "2026-10-08",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Minijob als Proband*in (w/m/d) Produktdemonstrationen für Kundenbesuche & Marketingaufnahmen – Magnetic Resonance",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100728"
+  },
+  {
+   "baseline": true,
    "company": "Deutsche Bahn",
    "desc": {
     "bonus": 0,
@@ -40295,36 +40245,6 @@
    "status": "offen",
    "title": "Portfolio Owner - Trusted Payments",
    "url": "https://www.netcetera.com/careers/open-positions/portfolio-owner-trusted-payments-zuerich-aa4b74cc7e"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": ""
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "sales -2",
-    "marketing -2",
-    "älter als 2 Monate"
-   ],
-   "id": "5d9f7d963f40c763",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "91301 Forchheim, Germany",
-   "old": true,
-   "posted": "2026-10-01",
-   "remote": false,
-   "score": -4,
-   "status": "offen",
-   "title": "Dual Master's Program in Business Management (MBA) in Sales, Marketing and Business Development (m/f/d) – Forchheim",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100556"
   },
   {
    "baseline": true,
@@ -40817,26 +40737,6 @@
    "status": "offen",
    "title": "System Engineer ITSM (m/w/d)",
    "url": "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-itsm-m-w-d-72145?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "f979b0731e67d83f",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Kemnath, Germany",
-   "old": false,
-   "posted": "2026-12-02",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Werkstattnaher Programmierer im Bereich 3D Drucken und Erodieren (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101751"
   },
   {
    "baseline": true,
@@ -41333,35 +41233,6 @@
    "status": "offen",
    "title": "HR Coordinator (m/w/d) - befristete Elternzeitvertretung",
    "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/hr-coordinator-m-w-d-befristete-elternzeitvertretung"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "test +4",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "5c85f8a73fed8c44",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 1, Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-17",
-   "remote": false,
-   "score": 5,
-   "status": "offen",
-   "title": "Teamlead DevOps, Architecture and Test Environment (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101904"
   },
   {
    "baseline": false,
@@ -41989,34 +41860,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "5d80e77b4bb9d448",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-17",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Senior Manager Technical and International Standards Management (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101924"
-  },
-  {
-   "baseline": true,
    "company": "Akros",
    "desc": {
     "bonus": 1,
@@ -42384,35 +42227,6 @@
    "status": "offen",
    "title": "Mitarbeiter Infrastruktur | Elektrik (m/w/d)",
    "url": "https://www.waldrich-coburg.de/job/mitarbeiter-infrastruktur-elektrik-m-w-d/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "marketing -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "71cbb9027f3466c1",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-11",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Head of Global Clinical Marketing for Image Guided Surgery and Robotics (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101949"
   },
   {
    "baseline": true,
@@ -42880,28 +42694,6 @@
    "status": "offen",
    "title": "Senior Software Backend Engineer (m/f/d)",
    "url": "https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Software-Backend-Engineer-%28mfd%29-BY/1457093933/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "logistik -2"
-   ],
-   "id": "732483f77e6d945a",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Rudolstadt Thüringen, Rudolstadt, Germany",
-   "old": false,
-   "posted": "2026-12-21",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Teamleiter Logistik - Plan & Deliver (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102140"
   },
   {
    "baseline": true,
@@ -44976,16 +44768,17 @@
    "company": "Isar Aerospace",
    "distance_km": null,
    "first_seen": "2026-12-26",
-   "fit": "mittel",
+   "fit": "niedrig",
    "hits": [
-    "engineer +2"
+    "engineer +2",
+    "älter als 2 Monate"
    ],
    "id": "921ff96b1398d7ad",
    "last_seen": "2026-12-26",
    "loc_known": true,
    "loc_tier": 0,
    "location": "Canso, Nova Scotia, Canada",
-   "old": false,
+   "old": true,
    "posted": "2026-10-26",
    "remote": false,
    "score": 2,
@@ -45159,35 +44952,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "sap -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "17331d50ec74cce2",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Henri-Dunant-Straße 50, 91058 Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-11",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "SAP P58 Operations Coordinator for EUR/EMEA (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101495"
-  },
-  {
-   "baseline": true,
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -45297,8 +45061,9 @@
    },
    "distance_km": 178,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
+   "fit": "hoch",
    "hits": [
+    "program manage +5",
     "Anzeige: Studium + Berufserfahrung"
    ],
    "id": "91b25c3f4818ae82",
@@ -45308,7 +45073,7 @@
    "location": "Immenstaad, DE, 88090 • Oberkochen, DE, 73447 • Fürstenfeldbruck, DE, 82256 • Taufkirchen, DE, 82024 • Ulm, DE, 89077",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 6,
    "status": "offen",
    "title": "Program Manager / Cyber Security (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/Ulm-Program-Manager-Cyber-Security-%28wmd%29-89077/1359524655/"
@@ -45594,38 +45359,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 2,
-    "hits": [
-     "polarion"
-    ],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "ingenieur +2",
-    "Anzeige: polarion",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "5ab888cc9b2596e5",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "An d. Lände 3, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-10-26",
-   "remote": false,
-   "score": 5,
-   "status": "offen",
-   "title": "Entwicklungsingenieur*in Mechatronik für Röntgenstrahler (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101098"
-  },
-  {
-   "baseline": true,
    "company": "Diehl",
    "desc": {
     "bonus": 0,
@@ -45734,6 +45467,35 @@
    "status": "offen",
    "title": "VP Ground Systems (m/f/d)",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4994480101"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "produktion -3",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "90f4cef2fd3418f9",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-10",
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Automatisierungstechniker für Produktionsanlagen Schwerpunkt Siemens TIA Portal (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101747"
   },
   {
    "baseline": true,
@@ -45972,6 +45734,35 @@
    "status": "geschlossen",
    "title": "Personalsachbearbeiter (m/w/d)",
    "url": "https://karriere.medatixx.de/jobs/Personalsachbearbeiter-mwd-de-j1046.html?sid=e142786a05d17dd75a4882d2736816a0"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "instandhaltung -3",
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "9028bad563e49fd2",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "An der Lände 3-9, Forchheim, Germany",
+   "old": false,
+   "posted": "2026-11-27",
+   "remote": false,
+   "score": -6,
+   "status": "offen",
+   "title": "Instandhaltungstechniker (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101498"
   },
   {
    "baseline": true,
@@ -46494,6 +46285,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "program manage +5"
+   ],
+   "id": "8ed1c015b8549831",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Frankfurter Str. 110, 65760 Eschborn, Germany",
+   "old": false,
+   "posted": "2026-12-01",
+   "remote": false,
+   "score": 5,
+   "status": "offen",
+   "title": "Olyrian Diagnostics Data Privacy Program Manager (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101597"
+  },
+  {
+   "baseline": true,
    "company": "Isar Aerospace",
    "desc": {
     "bonus": 0,
@@ -46913,6 +46726,26 @@
    "status": "offen",
    "title": "Test‑ und Verifikationsingenieur Hochfrequenztechnik / Flugfunk (m/w/d)",
    "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/test-und-verifikationsingenieur-hochfrequenztechnik-flugfunk-m-w-d_251563-1651456.html"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": 159,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "8d961c02142ec1da",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "ThyssenKrupp Allee 1, 45143 Essen, Germany; Düsseldorf, Germany; 65760 Eschborn, Germany; Frankfurt am Main, Germany; Kassel, Germany; Mannheim, Germany",
+   "old": false,
+   "posted": "2026-12-17",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Medizinischer Technologe für Radiologie (MTR) und Nuklearmedizin in der Region West (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101673"
   },
   {
    "baseline": true,
@@ -47519,6 +47352,28 @@
    "status": "offen",
    "title": "Consultant Digital Manufacturing Life Sciences (all genders) NW",
    "url": "https://jobs.adesso-group.com/job/Dortmund-Consultant-Digital-Manufacturing-Life-Sciences-%28all-genders%29-NW-44269/1170245155/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "älter als 2 Monate"
+   ],
+   "id": "8c1b670918563e1d",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Swords, Co. Dublin, Ireland; Marburg, Germany; Llanberis, UK",
+   "old": true,
+   "posted": "2026-09-30",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Commodity Manager",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100482"
   },
   {
    "baseline": true,
@@ -48943,34 +48798,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "ce3b0d9d0a58d3f5",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-18",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Strategy Manager (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101840"
-  },
-  {
-   "baseline": true,
    "company": "Isar Aerospace",
    "desc": {
     "bonus": 0,
@@ -49963,34 +49790,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "ausbildung"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: nur Ausbildung verlangt"
-   ],
-   "id": "1ac2da1ed3322d47",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": false,
-   "posted": "2026-11-12",
-   "remote": false,
-   "score": -3,
-   "status": "offen",
-   "title": "Patentanwaltsfachangestellte*r für Docketing & Filings (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101230"
-  },
-  {
-   "baseline": true,
    "company": "Omterra",
    "desc": {
     "bonus": 0,
@@ -50311,34 +50110,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "6ef84796d0b7a1cb",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Hartmannstraße 16, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-11-18",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "European RA/CMC Specialist (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101457"
-  },
-  {
-   "baseline": true,
    "company": "Rohde & Schwarz",
    "desc": {
     "bonus": 0,
@@ -50388,28 +50159,6 @@
    "status": "offen",
    "title": "Fachkraft (m/w/d) Qualitätskontrolle",
    "url": "https://www.micro-epsilon.de/karriere/jobs-personal-rechts-qualitaetswesen/fachkraft-qualitaetskontrolle/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "mittel",
-   "hits": [
-    "ingenieur +2"
-   ],
-   "id": "48628ddc8c7898c8",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Rudolstadt, Germany",
-   "old": false,
-   "posted": "2026-11-17",
-   "remote": false,
-   "score": 2,
-   "status": "offen",
-   "title": "Serviceingenieur Silac am Standort Rudolstadt (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101463"
   },
   {
    "baseline": true,
@@ -53203,38 +52952,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 1,
-    "hits": [
-     "scrum"
-    ],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "project manage +5",
-    "Anzeige: scrum",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "0760825053f33b0e",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 3, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-15",
-   "remote": false,
-   "score": 7,
-   "status": "offen",
-   "title": "Strategic Project Manager Technology Excellence (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101922"
-  },
-  {
-   "baseline": true,
    "company": "Diehl",
    "desc": {
     "bonus": 0,
@@ -53303,36 +53020,6 @@
    "status": "offen",
    "title": "Senior MLOps LLMOps Engineer (all genders) HE",
    "url": "https://jobs.adesso-group.com/job/Frankfurt-Senior-MLOps-LLMOps-Engineer-%28all-genders%29-HE-60528/1345829255/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "sap -2",
-    "Anzeige: Studium + Berufserfahrung",
-    "älter als 2 Monate"
-   ],
-   "id": "ba3a412751e0cc41",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": true,
-   "posted": "2026-09-28",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "SAP WM/EWM Consultant (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100338"
   },
   {
    "baseline": true,
@@ -53964,35 +53651,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "sales -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "2122e5cd86770837",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, 91052 Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-14",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Senior Expert Sales Rights Governance and Legal Operations (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101945"
-  },
-  {
-   "baseline": true,
    "company": "adesso",
    "distance_km": 159,
    "first_seen": "2026-12-26",
@@ -54551,6 +54209,31 @@
    "url": "https://www.develop-group.de/branchenloesung-senso/karriere/neukundenvertrieb"
   },
   {
+   "baseline": false,
+   "company": "TÜV SÜD",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 202,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "7c95478dbea04318",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 2,
+   "location": "Germany, Bayern, München",
+   "old": false,
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Process Expert EQA - Process Mapping & Global Standards (f/m/d)",
+   "url": "https://jobs.tuvsud.com/job/Process-Expert-EQA-Process-Mapping-&amp;-Global-Standards-%28fmd%29/9290-en_US"
+  },
+  {
    "baseline": true,
    "company": "Siemens Healthineers",
    "desc": {
@@ -54578,31 +54261,6 @@
    "status": "offen",
    "title": "Head of Facilities Engineering & Project Management - Radiopharma (f/m/d)",
    "url": "https://careers.siemens-healthineers.com/de/de/job/P-101967"
-  },
-  {
-   "baseline": false,
-   "company": "TÜV SÜD",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": ""
-   },
-   "distance_km": 202,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "7c95478dbea04318",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 2,
-   "location": "Germany, Bayern, München",
-   "old": false,
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Process Expert EQA - Process Mapping & Global Standards (f/m/d)",
-   "url": "https://jobs.tuvsud.com/job/Process-Expert-EQA-Process-Mapping-&amp;-Global-Standards-%28fmd%29/9290-en_US"
   },
   {
    "baseline": true,
@@ -54923,6 +54581,28 @@
    "status": "offen",
    "title": "Product Owner Machine Vision Interfaces (m/w/d)",
    "url": "https://wenglorsensoric.softgarden.io/job/69135972"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "product manager +5"
+   ],
+   "id": "7bda108bad3b350b",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Atlanta, Georgia, United States of America; Haan, North Rhine-Westphalia, Germany; Crawley, West Sussex, United Kingdom",
+   "old": false,
+   "posted": "2026-12-02",
+   "remote": true,
+   "score": 5,
+   "status": "offen",
+   "title": "Global Product Manager, TrueBeam Platform-Remote",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/R-31808"
   },
   {
    "baseline": true,
@@ -56398,28 +56078,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": 341,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "älter als 2 Monate"
-   ],
-   "id": "a6a953f58b3fa52e",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Charlottenstraße 35, 10117 Berlin, Germany",
-   "old": true,
-   "posted": "2026-10-05",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Senior Management Consultant Clinical Operational Consulting (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100605"
-  },
-  {
-   "baseline": true,
    "company": "BWI",
    "desc": {
     "bonus": 1,
@@ -56769,8 +56427,9 @@
    },
    "distance_km": 35,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
+   "fit": "hoch",
    "hits": [
+    "program manage +5",
     "Anzeige: Studium + Berufserfahrung"
    ],
    "id": "7832cda0880529c9",
@@ -56780,7 +56439,7 @@
    "location": "Erlangen , Bayern , Germany",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 6,
    "status": "offen",
    "title": "Senior Quantity Surveyor & Program Manager (w/m/d) Bahnelektrifizierung",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/519204"
@@ -57338,28 +56997,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "älter als 2 Monate"
-   ],
-   "id": "bf96c4c9ec0d0758",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Kemnath, Germany",
-   "old": true,
-   "posted": "2026-09-28",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Instructor Hardware Technical Training (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100339"
-  },
-  {
-   "baseline": true,
    "company": "Stadtwerke Bayreuth",
    "desc": {
     "bonus": 0,
@@ -57384,28 +57021,6 @@
    "status": "offen",
    "title": "Elektromonteur in der Stromversorgung (m/w/d)",
    "url": "https://jobs.stadtwerke-bayreuth.de/Elektromonteur-in-der-Stromversorgung-mwd-de-j122.html"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "mittel",
-   "hits": [
-    "engineer +2"
-   ],
-   "id": "4d114b6ab797c377",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Kemnath, Germany",
-   "old": false,
-   "posted": "2026-10-30",
-   "remote": false,
-   "score": 2,
-   "status": "offen",
-   "title": "Industrial Engineering Specialist im Bereich Arbeits- und Zeitwirtschaft / REFA (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101162"
   },
   {
    "baseline": false,
@@ -58376,6 +57991,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "logistik -2"
+   ],
+   "id": "732483f77e6d945a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Rudolstadt Thüringen, Rudolstadt, Germany",
+   "old": false,
+   "posted": "2026-12-21",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Teamleiter Logistik - Plan & Deliver (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102140"
+  },
+  {
+   "baseline": true,
    "company": "BWI",
    "desc": {
     "bonus": 0,
@@ -58766,8 +58403,10 @@
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
+   "fit": "hoch",
+   "hits": [
+    "programmleit +5"
+   ],
    "id": "7215d7adef6ce56f",
    "last_seen": "2026-12-26",
    "loc_known": true,
@@ -58775,7 +58414,7 @@
    "location": "Velten, Deutschland",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 5,
    "status": "offen",
    "title": "Programmleiter:in Inbetriebsetzung",
    "url": "https://jobs.stadlerrail.ch/offene-stellen/inbetriebsetzung/programmleiter-in-inbetriebsetzung/b5529e35-6f02-4f1f-96e1-19a27baddb3f"
@@ -58932,6 +58571,35 @@
    "status": "offen",
    "title": "Schlieren Junior Java Fullstack Engineer (Rail)",
    "url": "https://careers.zuehlke.com/job/Schlieren-Junior-Java-Fullstack-Engineer-%28Rail%29/1458497874/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "marketing -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "71cbb9027f3466c1",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-11",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Head of Global Clinical Marketing for Image Guided Surgery and Robotics (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101949"
   },
   {
    "baseline": true,
@@ -59690,34 +59358,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "ca4a025b4ecbbecd",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Allee am Röthelheimpark 3A, 91052 Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-08",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Technical Trainer Computed Tomography (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101818"
-  },
-  {
-   "baseline": true,
    "company": "Siemens",
    "distance_km": 266,
    "first_seen": "2026-12-26",
@@ -60260,6 +59900,34 @@
    "status": "offen",
    "title": "Zerspanungsmechaniker / CNC-Fräser / CNC-Dreher (m/w/d)",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4896442101"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "6ef84796d0b7a1cb",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Hartmannstraße 16, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-11-18",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "European RA/CMC Specialist (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101457"
   },
   {
    "baseline": true,
@@ -61720,35 +61388,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "marketing -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "14a45cf76b357a9a",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-21",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Global Commodity Manager*In (w/m/d) Advisory Service and Marketing & Communication",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101912"
-  },
-  {
-   "baseline": true,
    "company": "Siemens",
    "distance_km": 159,
    "first_seen": "2026-12-26",
@@ -61965,35 +61604,6 @@
    "status": "offen",
    "title": "Industriemechaniker (m/w/d)",
    "url": "https://leonhardkurz.hr4you.org/job/view/1034/industriemechaniker-m-w-d?page_lang=de"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung",
-    "älter als 2 Monate"
-   ],
-   "id": "f5c35c0f825dc5f8",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Gewerbegebiet, Äußere Nürnberger Str. 75, 91301 Forchheim, Germany",
-   "old": true,
-   "posted": "2026-10-06",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Senior Staff UX Designer for User-Centered Design Excellence (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100677"
   },
   {
    "baseline": true,
@@ -62557,8 +62167,10 @@
    },
    "distance_km": 41,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
+   "fit": "hoch",
+   "hits": [
+    "programm-manage +5"
+   ],
    "id": "685e92f31fb095a6",
    "last_seen": "2026-12-26",
    "loc_known": true,
@@ -62566,7 +62178,7 @@
    "location": "Coburg, Bayern, Deutschland",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 5,
    "status": "offen",
    "title": "Programm-Manager Machine Learning & AI (w/m/d)",
    "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10962/?keyword=Product+Owner"
@@ -64621,6 +64233,34 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "63bca1793499433a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Äußere Nürnberger Str. 75, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-11-17",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "UI Designer for Healthcare/MedTech Products (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101496"
+  },
+  {
+   "baseline": true,
    "company": "Ocumeda",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -64745,34 +64385,6 @@
    "status": "offen",
    "title": "Technical SAP Consultant (m/f/d) SAP Business AI - Tieto Tech Consulting",
    "url": "https://careers.tieto.com/job/technical-sap-consultant-m-f-d-sap-business-ai-tieto-tech-consulting-in-linz-austria-jid-3125"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "3e1731384f76fd54",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, 91052 Erlangen, Germany",
-   "old": false,
-   "posted": "2026-10-29",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Senior Treasury Manager Liquidity & Subsidiary Financing (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101163"
   },
   {
    "baseline": true,
@@ -66892,8 +66504,10 @@
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
+   "fit": "hoch",
+   "hits": [
+    "programmleit +5"
+   ],
    "id": "5e1a016decf15e5d",
    "last_seen": "2026-12-26",
    "loc_known": true,
@@ -66901,7 +66515,7 @@
    "location": "Velten, Deutschland",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 5,
    "status": "offen",
    "title": "Programmleiter:in Inbetriebsetzung",
    "url": "https://jobs.stadlerrail.ch/offene-stellen/inbetriebsetzung/programmleiter-in-inbetriebsetzung/e6f7e38d-3892-4200-922f-202c5b470a07"
@@ -67015,6 +66629,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "software +1",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "5db7e00e9c2a2816",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Simon-Hegele-Straße 5, Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-18",
+   "remote": false,
+   "score": 2,
+   "status": "offen",
+   "title": "Software Developer (f/m/d) – Motion Control for Angiography Systems.",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100692"
+  },
+  {
+   "baseline": true,
    "company": "Diehl",
    "desc": {
     "bonus": 0,
@@ -67068,6 +66711,36 @@
    "status": "offen",
    "title": "Schnupperlehre",
    "url": "https://jobs.haag-streit.com/jobposting/ab8210b4239bdb91507700c393e22b44928cbca80"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sales -2",
+    "marketing -2",
+    "älter als 2 Monate"
+   ],
+   "id": "5d9f7d963f40c763",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "91301 Forchheim, Germany",
+   "old": true,
+   "posted": "2026-10-01",
+   "remote": false,
+   "score": -4,
+   "status": "offen",
+   "title": "Dual Master's Program in Business Management (MBA) in Sales, Marketing and Business Development (m/f/d) – Forchheim",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100556"
   },
   {
    "baseline": true,
@@ -67164,6 +66837,34 @@
    "status": "offen",
    "title": "Launch Operations Technician (m/f/d)",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4738326101"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "5d80e77b4bb9d448",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-17",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Senior Manager Technical and International Standards Management (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101924"
   },
   {
    "baseline": true,
@@ -67515,6 +67216,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "test +4",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "5c85f8a73fed8c44",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 1, Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-17",
+   "remote": false,
+   "score": 5,
+   "status": "offen",
+   "title": "Teamlead DevOps, Architecture and Test Environment (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101904"
+  },
+  {
+   "baseline": true,
    "company": "msg",
    "desc": {
     "bonus": 0,
@@ -67759,34 +67489,6 @@
    "status": "offen",
    "title": "Instandhaltungsmechaniker m/w/d",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7938-instandhaltungsmechaniker-m-w-d"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "ffb61dab83c37fa7",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Allee am Röthelheimpark 6, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-16",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Senior Customs Compliance Professional (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101594"
   },
   {
    "baseline": true,
@@ -68260,6 +67962,39 @@
    "status": "offen",
    "title": "Inbetriebnehmer:in / Automatisierungstechniker:in für die Inbetriebsetzung",
    "url": "https://jobs.stadlerrail.ch/offene-stellen/inbetriebsetzung/inbetriebnehmer-in-automatisierungstechniker-in-fuer-die-inbetriebsetzung/06befdd4-f757-4009-8dce-0cbce1e4b53a"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 2,
+    "hits": [
+     "polarion"
+    ],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "ingenieur +2",
+    "Anzeige: polarion",
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
+   ],
+   "id": "5ab888cc9b2596e5",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "An d. Lände 3, 91301 Forchheim, Germany",
+   "old": true,
+   "posted": "2026-10-26",
+   "remote": false,
+   "score": 5,
+   "status": "offen",
+   "title": "Entwicklungsingenieur*in Mechatronik für Röntgenstrahler (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101098"
   },
   {
    "baseline": true,
@@ -68910,34 +68645,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "0f49e6003ca2a8ae",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Hartmannstraße 16, 91052 Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-09",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Global Commodity Manager Warehousing Spare Parts (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101833"
-  },
-  {
-   "baseline": true,
    "company": "Stadler",
    "desc": {
     "bonus": 0,
@@ -68990,35 +68697,6 @@
    "status": "offen",
    "title": "System Engineer CBTC - Vehicle Integration",
    "url": "https://jobs.stadlerrail.ch/offene-stellen/engineering/system-engineer-cbtc-vehicle-integration/60caf4b2-43c3-4d8d-b0cc-46ffa302899f"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "mittel",
-   "hits": [
-    "engineer +2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "0f82d49392a33cf8",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "An der Lände 3-9, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-14",
-   "remote": false,
-   "score": 3,
-   "status": "offen",
-   "title": "Teamleiter Process Engineering Vacuum Technology (VT) (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101913"
   },
   {
    "baseline": true,
@@ -71331,6 +71009,36 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "finance -2",
+    "controlling -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "53594b3e88ddcc72",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 3, Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-16",
+   "remote": false,
+   "score": -4,
+   "status": "offen",
+   "title": "Head of Finance Business Planning & Controlling – Digital & Automation (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101715"
+  },
+  {
+   "baseline": true,
    "company": "Koenig & Bauer",
    "desc": {
     "bonus": 0,
@@ -71382,35 +71090,6 @@
    "status": "offen",
    "title": "Bern Software Engineer Full Stack (a) 1",
    "url": "https://careers.adnovum.com/job/Bern-Software-Engineer-Full-Stack-%28a%29-1/1164892155/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung",
-    "älter als 2 Monate"
-   ],
-   "id": "ac4875626293e4b8",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": true,
-   "posted": "2026-09-29",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Transaction Assurance Manager*in (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100397"
   },
   {
    "baseline": true,
@@ -72783,35 +72462,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 202,
-   "first_seen": "2026-12-26",
-   "fit": "hoch",
-   "hits": [
-    "project manage +5",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "f625627d166f5ecd",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 2,
-   "location": "Munich, Germany; Colleretto Giacosa, Metropolitan City of Turin, Italy; Barcelona, Spain; Saint-Genis-Pouilly, France",
-   "old": false,
-   "posted": "2026-11-18",
-   "remote": false,
-   "score": 6,
-   "status": "offen",
-   "title": "Strategic Project Manager - Radiopharma EU (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101459"
-  },
-  {
-   "baseline": true,
    "company": "KAESER Kompressoren",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -72874,6 +72524,37 @@
    "status": "offen",
    "title": "Subcontractor Manager (m/f/d)",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9210?c=career-ohb&lang=de-DE"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 202,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "validation +3",
+    "engineer +2",
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
+   ],
+   "id": "4f21a6603c17cc76",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 2,
+   "location": "01630 Saint-Genis-Pouilly, France; Barcelona, Spain; Colleretto Giacosa, Metropolitan City of Turin, Italy; Paris, France; Dunstable, UK; Munich, Germany",
+   "old": true,
+   "posted": "2026-10-05",
+   "remote": false,
+   "score": 6,
+   "status": "offen",
+   "title": "Quality Lead – Facilities, Engineering & Validation (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100568"
   },
   {
    "baseline": true,
@@ -73348,35 +73029,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "mittel",
-   "hits": [
-    "engineer +2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "f62534b7e0bc5fdb",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-15",
-   "remote": false,
-   "score": 3,
-   "status": "offen",
-   "title": "Process Engineer MRI Coil Manufacturing (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101963"
-  },
-  {
-   "baseline": true,
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -73677,6 +73329,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "engineer +2"
+   ],
+   "id": "4d114b6ab797c377",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Kemnath, Germany",
+   "old": false,
+   "posted": "2026-10-30",
+   "remote": false,
+   "score": 2,
+   "status": "offen",
+   "title": "Industrial Engineering Specialist im Bereich Arbeits- und Zeitwirtschaft / REFA (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101162"
+  },
+  {
+   "baseline": true,
    "company": "TGW",
    "desc": {
     "bonus": 1,
@@ -73816,8 +73490,9 @@
    },
    "distance_km": 201,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
+   "fit": "hoch",
    "hits": [
+    "program manage +5",
     "Anzeige: Studium + Berufserfahrung"
    ],
    "id": "4cbf2071ca653073",
@@ -73828,7 +73503,7 @@
    "old": false,
    "posted": "2026-12-07",
    "remote": false,
-   "score": 0,
+   "score": 6,
    "status": "offen",
    "title": "Senior Program Manager, Avionics (m/f/d)",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5060251101"
@@ -74935,34 +74610,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "0930c6a9b78b6c1b",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 3, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-17",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Quality Manager Field Actions X-Ray (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102200"
-  },
-  {
-   "baseline": true,
    "company": "Isar Aerospace",
    "desc": {
     "bonus": 0,
@@ -75402,6 +75049,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "product owner +6",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "48c5e86343176916",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "An der Lände 3-9, Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-11",
+   "remote": false,
+   "score": 7,
+   "status": "offen",
+   "title": "Product Owner für Röntgengeneratoren (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101902"
+  },
+  {
+   "baseline": true,
    "company": "Lamilux",
    "desc": {
     "bonus": 0,
@@ -75560,6 +75236,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "ingenieur +2"
+   ],
+   "id": "48628ddc8c7898c8",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Rudolstadt, Germany",
+   "old": false,
+   "posted": "2026-11-17",
+   "remote": false,
+   "score": 2,
+   "status": "offen",
+   "title": "Serviceingenieur Silac am Standort Rudolstadt (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101463"
+  },
+  {
+   "baseline": true,
    "company": "Zühlke",
    "desc": {
     "bonus": 2,
@@ -75588,6 +75286,34 @@
    "url": "https://careers.zuehlke.com/job/Porto-Lead-Mobile-Architect-%28Open%29/1458487074/"
   },
   {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "482bb8d3f26ad640",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-11-04",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Manager for Global Research Collaborations in MRI Imaging for Cancer Therapy (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101103"
+  },
+  {
    "baseline": false,
    "company": "BWI",
    "desc": {
@@ -75614,35 +75340,6 @@
    "status": "offen",
    "title": "Application Engineer ETL & DWH (m/w/d)",
    "url": "https://www.bwi.de/karriere/stellenangebote/job/application-engineer-etl-dwh-m-w-d-68316?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "marketing -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "292a5d64c09429ce",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-21",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Commodity Manager*In (w/m/d) Advisory Services und Marketing & Communications",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102249"
   },
   {
    "baseline": true,
@@ -76170,6 +75867,34 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "4712d6dc067ea613",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-15",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Product Configuration Specialist CT SCM (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101909"
+  },
+  {
+   "baseline": true,
    "company": "OHB",
    "distance_km": 383,
    "first_seen": "2026-12-26",
@@ -76683,62 +76408,6 @@
    "status": "offen",
    "title": "Product Owner m/w/d Corporate Shops & Punchout",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7620-product-owner-m-w-d-corporate-shops-punchout"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "63bca1793499433a",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Äußere Nürnberger Str. 75, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-11-17",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "UI Designer for Healthcare/MedTech Products (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101496"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "03c4ae77d99df234",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-15",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Syndikusrechtsanwältin Datenschutz mit Schwerpunkt Künstliche Intelligenz (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101658"
   },
   {
    "baseline": true,
@@ -77540,17 +77209,18 @@
    "company": "Isar Aerospace",
    "distance_km": null,
    "first_seen": "2026-12-26",
-   "fit": "hoch",
+   "fit": "niedrig",
    "hits": [
     "test +4",
-    "engineer +2"
+    "engineer +2",
+    "älter als 2 Monate"
    ],
    "id": "43997f44f5d7e2c5",
    "last_seen": "2026-12-26",
    "loc_known": true,
    "loc_tier": 0,
    "location": "Kiruna, Norrbotten, Sweden",
-   "old": false,
+   "old": true,
    "posted": "2026-10-26",
    "remote": false,
    "score": 6,
@@ -77673,6 +77343,36 @@
    "status": "offen",
    "title": "Eisenbahnbetriebsleiter (w/m/d)",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/527634"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "test +4",
+    "ingenieur +2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "4322278f714f9f93",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-21",
+   "remote": false,
+   "score": 7,
+   "status": "offen",
+   "title": "Testingenieur Hochfrequenztechnik für Elektronik (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102142"
   },
   {
    "baseline": true,
@@ -78468,26 +78168,6 @@
    "status": "offen",
    "title": "Consultant Informationssicherheitsmanagement KRITIS (all genders) NW",
    "url": "https://jobs.adesso-group.com/job/Aachen-Consultant-Informationssicherheitsmanagement-KRITIS-%28all-genders%29-NW-52070/983846155/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "d24dd24b0e1c9d6d",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Rudolstadt, Germany",
-   "old": false,
-   "posted": "2026-11-20",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Zerspanungsmechaniker Fachrichtung Drehen/Fräsen (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101541"
   },
   {
    "baseline": true,
@@ -79328,26 +79008,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "8ed1c015b8549831",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Frankfurter Str. 110, 65760 Eschborn, Germany",
-   "old": false,
-   "posted": "2026-12-01",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Olyrian Diagnostics Data Privacy Program Manager (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101597"
-  },
-  {
-   "baseline": true,
    "company": "OHB",
    "distance_km": 169,
    "first_seen": "2026-12-26",
@@ -79849,6 +79509,34 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "3e1731384f76fd54",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, 91052 Erlangen, Germany",
+   "old": false,
+   "posted": "2026-10-29",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Senior Treasury Manager Liquidity & Subsidiary Financing (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101163"
+  },
+  {
+   "baseline": true,
    "company": "OHB",
    "desc": {
     "bonus": 0,
@@ -80194,6 +79882,28 @@
    "status": "offen",
    "title": "Program Director (m/f/d)",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4948756101"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "fertigung -4"
+   ],
+   "id": "3d2a4ff33edc7434",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Rudolstadt, Germany",
+   "old": false,
+   "posted": "2026-11-26",
+   "remote": false,
+   "score": -4,
+   "status": "offen",
+   "title": "Fertigungssteuerer (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101547"
   },
   {
    "baseline": true,
@@ -80615,35 +80325,6 @@
    "status": "offen",
    "title": "Zurich Program Delivery Manager (a)",
    "url": "https://careers.adnovum.com/job/Zurich-Program-Delivery-Manager-%28a%29/1458347574/"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "procurement -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "1640f45fc8696dad",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Henri-Dunant-Straße, 91058 Erlangen-Bruck, Germany",
-   "old": false,
-   "posted": "2026-12-08",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Project Procurement Manager IT (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101759"
   },
   {
    "baseline": true,
@@ -81451,6 +81132,36 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "software +1",
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
+   ],
+   "id": "3a66feb7ab6bea43",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "91301 Forchheim, Germany",
+   "old": true,
+   "posted": "2026-10-16",
+   "remote": false,
+   "score": 2,
+   "status": "offen",
+   "title": "Senior UI Designer for medical software products (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100931"
+  },
+  {
+   "baseline": true,
    "company": "SPL Powerlines",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -81776,32 +81487,6 @@
    "status": "offen",
    "title": "Mitarbeiter Steuerabteilung m/w/d in Voll- oder Teilzeit",
    "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7188-mitarbeiter-steuerabteilung-m-w-d-in-voll-oder-teilzeit"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": ""
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "a8967471d1375ee9",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-23",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Syndikusrechtsanwältin Senior Legal Counsel AI (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101726"
   },
   {
    "baseline": true,
@@ -83244,34 +82929,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "eca96e51438a2ad0",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Allee am Röthelheimpark 6, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-11-23",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Senior Export Control Compliance Professional (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101595"
-  },
-  {
-   "baseline": true,
    "company": "Diehl",
    "distance_km": 239,
    "first_seen": "2026-12-26",
@@ -83536,6 +83193,26 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "34432033fa34cb25",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Rudolstadt, Germany",
+   "old": false,
+   "posted": "2026-11-20",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Zerspanungsmechaniker Fachrichtung Drehen/Fräsen (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101540"
+  },
+  {
+   "baseline": true,
    "company": "TÜV SÜD",
    "desc": {
     "bonus": 0,
@@ -83720,8 +83397,10 @@
    "company": "Stadler",
    "distance_km": 341,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
+   "fit": "hoch",
+   "hits": [
+    "programmleit +5"
+   ],
    "id": "33f6c235929c0217",
    "last_seen": "2026-12-26",
    "loc_known": true,
@@ -83729,10 +83408,38 @@
    "location": "Berlin, Deutschland",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 5,
    "status": "offen",
    "title": "Programmleiter:in",
    "url": "https://jobs.stadlerrail.ch/offene-stellen/inbetriebsetzung/programmleiter-in/802940bd-7d6a-4301-8750-fccf0285ed66"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "33ed6ecadebc7abe",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 3, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-11-05",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Clinical Data & Workflow Manager Women's Health (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101259"
   },
   {
    "baseline": true,
@@ -83762,34 +83469,6 @@
    "status": "offen",
    "title": "Senior DevOps Engineer (f/m/d)",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4974351101"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "d831969859f1c60c",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 3, Forchheim, Germany",
-   "old": false,
-   "posted": "2026-12-15",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Portfolio Manager Technology Excellence (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101923"
   },
   {
    "baseline": true,
@@ -83893,6 +83572,34 @@
    "status": "offen",
    "title": "Hardware-Entwickler (Junior bis Senior), Standort Niš (m/w/d)",
    "url": "https://ebs-group.io/stellenanzeige/hardware-entwickler-junior-bis-senior-standort-nis"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": ""
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "älter als 2 Monate"
+   ],
+   "id": "334b2767c9d5a613",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, 91052 Erlangen, Germany",
+   "old": true,
+   "posted": "2026-09-29",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Rechtsreferendar*in (w/m/d) Siemens Healthineers für Erlangen",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100393"
   },
   {
    "baseline": true,
@@ -84585,35 +84292,6 @@
    "status": "offen",
    "title": "Systems Engineer for Telecommunication Missions (m/f/d)",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7573?c=career-ohb&lang=de-DE"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "finance -2",
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "052ccbaad7f2e823",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-11-18",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Senior Manager Pension Finance (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101462"
   },
   {
    "baseline": true,
@@ -86374,6 +86052,26 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "2ca470b41a1d1800",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Rudolstadt, Germany",
+   "old": false,
+   "posted": "2026-11-20",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Zerspanungsmechaniker Fachrichtung Schleifen (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101543"
+  },
+  {
+   "baseline": true,
    "company": "SPINNER",
    "desc": {
     "bonus": 0,
@@ -87316,28 +87014,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "sap -2"
-   ],
-   "id": "c292e720ce29265c",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Marburg, Germany",
-   "old": false,
-   "posted": "2026-11-03",
-   "remote": false,
-   "score": -2,
-   "status": "offen",
-   "title": "Senior IT Consultant (f/m/d) SAP Revenue Accounting & Reporting (RAR)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100968"
-  },
-  {
-   "baseline": true,
    "company": "adesso",
    "distance_km": 341,
    "first_seen": "2026-12-26",
@@ -87821,6 +87497,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "marketing -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "292a5d64c09429ce",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-21",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Commodity Manager*In (w/m/d) Advisory Services und Marketing & Communications",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102249"
+  },
+  {
+   "baseline": true,
    "company": "Ypsomed",
    "desc": {
     "fehler": "HTTPError: 404 Client Error: Not Found for url: https://careers.ypsomed.com/Ypsomed/jobs/Legal-Counsel--4114164/",
@@ -88115,6 +87820,39 @@
    "status": "offen",
    "title": "SAP and S/4 Developer (m/f/d)",
    "url": "https://jobs.tuvsud.com/job/SAP-and-S4-Developer-%28mfd%29/3566-en_US"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 1,
+    "hits": [
+     "test automation"
+    ],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "test +4",
+    "engineer +2",
+    "Anzeige: test automation",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "284fae37ca7d2840",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-18",
+   "remote": false,
+   "score": 8,
+   "status": "offen",
+   "title": "Test Engineer (f/m/d) – Realtime Image Analytics",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100876"
   },
   {
    "baseline": true,
@@ -89922,6 +89660,34 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 51,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "22a3976120be1195",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Marienbergstraße, Nuremberg-Nordwestliche Außenstadt, Germany; Am Zehnthügel, Estenfeld, Germany",
+   "old": false,
+   "posted": "2026-11-19",
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Medizinische*r Technolog*in für Radiologie (MTR) und Nuklearmedizin in der Region Süd/Raum Nordbayern (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101420"
+  },
+  {
+   "baseline": true,
    "company": "MTU Aero Engines",
    "desc": {
     "bonus": 0,
@@ -90754,6 +90520,35 @@
    "status": "offen",
    "title": "Technischer Projektleiter für EO/IR-Sensorik (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/Taufkirchen-Technischer-Projektleiter-f%C3%BCr-EOIR-Sensorik-%28wmd%29-82024/1379972555/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sales -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "2122e5cd86770837",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, 91052 Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-14",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Senior Expert Sales Rights Governance and Legal Operations (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101945"
   },
   {
    "baseline": true,
@@ -92036,36 +91831,6 @@
    "url": "https://www.netcetera.com/careers/open-positions/senior-ux-designer-skopje-590ab2ef4c"
   },
   {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "software +1",
-    "Anzeige: Studium + Berufserfahrung",
-    "älter als 2 Monate"
-   ],
-   "id": "3a66feb7ab6bea43",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "91301 Forchheim, Germany",
-   "old": true,
-   "posted": "2026-10-16",
-   "remote": false,
-   "score": 2,
-   "status": "offen",
-   "title": "Senior UI Designer for medical software products (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100931"
-  },
-  {
    "baseline": false,
    "company": "TenneT",
    "desc": {
@@ -92721,6 +92486,28 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "älter als 2 Monate"
+   ],
+   "id": "1c31e21553e2c6ee",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Röntgenstraße, Rudolstadt-Cumbach, Germany",
+   "old": true,
+   "posted": "2026-10-13",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Elektroniker für Energie- und Gebäudetechnik (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-100803"
+  },
+  {
+   "baseline": true,
    "company": "OHB",
    "distance_km": 189,
    "first_seen": "2026-12-26",
@@ -92831,34 +92618,6 @@
    "status": "offen",
    "title": "Services Sales Executive (w/m/d)",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/519713"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "33ed6ecadebc7abe",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 3, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-11-05",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Clinical Data & Workflow Manager Women's Health (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101259"
   },
   {
    "baseline": true,
@@ -93057,13 +92816,15 @@
    "distance_km": 201,
    "first_seen": "2026-12-26",
    "fit": "niedrig",
-   "hits": [],
+   "hits": [
+    "älter als 2 Monate"
+   ],
    "id": "1b4a415f5a0127f8",
    "last_seen": "2026-12-26",
    "loc_known": true,
    "loc_tier": 2,
    "location": "Parsdorf, Bavaria, Germany",
-   "old": false,
+   "old": true,
    "posted": "2026-10-26",
    "remote": false,
    "score": 0,
@@ -93118,7 +92879,8 @@
    "first_seen": "2026-12-26",
    "fit": "hoch",
    "hits": [
-    "projektmanage +5"
+    "projektmanage +5",
+    "programm manage +5"
    ],
    "id": "1b329cbd5555e0cb",
    "last_seen": "2026-12-26",
@@ -93127,7 +92889,7 @@
    "location": "Aachen",
    "old": false,
    "remote": false,
-   "score": 5,
+   "score": 10,
    "status": "offen",
    "title": "Senior Programm Manager Strategisches Projektmanagement (all genders) NW",
    "url": "https://jobs.adesso-group.com/job/Aachen-Senior-Programm-Manager-Strategisches-Projektmanagement-%28all-genders%29-NW-52070/934255755/"
@@ -93236,6 +92998,34 @@
    "status": "offen",
    "title": "Monteur (m/w/d) im weltweiten Einsatz",
    "url": "https://www.waldrich-coburg.de/job/monteur-m-w-d-im-weltweiten-einsatz/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "1ac2da1ed3322d47",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Erlangen, Germany",
+   "old": false,
+   "posted": "2026-11-12",
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "Patentanwaltsfachangestellte*r für Docketing & Filings (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101230"
   },
   {
    "baseline": true,
@@ -93490,28 +93280,6 @@
    "status": "offen",
    "title": "Ingenieur Substation Automation System (all gender)",
    "url": "https://jobs.smartrecruiters.com/ALTEN/744000164969040"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": 285,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "produktion -3"
-   ],
-   "id": "13fe79da31819ac6",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Saime-Genc-Ring 18, Bonn, Germany",
-   "old": false,
-   "posted": "2026-12-09",
-   "remote": false,
-   "score": -3,
-   "status": "offen",
-   "title": "CTA / PTA / Techniker*in Produktion und Qualitätskontrolle (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101874"
   },
   {
    "baseline": true,
@@ -93896,13 +93664,15 @@
    "distance_km": 202,
    "first_seen": "2026-12-26",
    "fit": "niedrig",
-   "hits": [],
+   "hits": [
+    "älter als 2 Monate"
+   ],
    "id": "1934dd699072e34c",
    "last_seen": "2026-12-26",
    "loc_known": true,
    "loc_tier": 2,
    "location": "Munich, BY, de",
-   "old": false,
+   "old": true,
    "posted": "2026-10-26",
    "remote": false,
    "score": 0,
@@ -94758,6 +94528,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "sap -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "17331d50ec74cce2",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Henri-Dunant-Straße 50, 91058 Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-11",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "SAP P58 Operations Coordinator for EUR/EMEA (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101495"
+  },
+  {
+   "baseline": true,
    "company": "Stadler",
    "distance_km": null,
    "first_seen": "2026-12-26",
@@ -95122,6 +94921,26 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": null,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [],
+   "id": "167cdb5b12ad4f73",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Rudolstadt, Germany",
+   "old": false,
+   "posted": "2026-12-02",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Oberflächenbeschichter / Galvaniseur (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101544"
+  },
+  {
+   "baseline": true,
    "company": "MTU Aero Engines",
    "desc": {
     "bonus": 0,
@@ -95174,6 +94993,35 @@
    "status": "offen",
    "title": "Meister-Trainee Lack- und Beschichtungstechnik (m/w/d)",
    "url": "https://careers.kaeser.com/job/PZ-Blech-%28Sonnefeld%29-%2800011141-Meister-Trainee-Lack-und-Beschichtungstechnik-%28mwd%29-PZ-B-PZ-Blech-%28/1468545433/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "procurement -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "1640f45fc8696dad",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Henri-Dunant-Straße, 91058 Erlangen-Bruck, Germany",
+   "old": false,
+   "posted": "2026-12-08",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Project Procurement Manager IT (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101759"
   },
   {
    "baseline": true,
@@ -95863,6 +95711,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "marketing -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "14a45cf76b357a9a",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-21",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Global Commodity Manager*In (w/m/d) Advisory Service and Marketing & Communication",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101912"
+  },
+  {
+   "baseline": true,
    "company": "adesso",
    "distance_km": 355,
    "first_seen": "2026-12-26",
@@ -96105,6 +95982,28 @@
    "status": "offen",
    "title": "Mitarbeiter Facility Management Haustechniker für HLS (mwd)",
    "url": "https://careers.endress.com/Germany/job/Nesselwang-Mitarbeiter-Facility-Management-Haustechniker-f%C3%BCr-HLS-%28mwd%29-87484/1446714233/"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "distance_km": 285,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "produktion -3"
+   ],
+   "id": "13fe79da31819ac6",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 0,
+   "location": "Saime-Genc-Ring 18, Bonn, Germany",
+   "old": false,
+   "posted": "2026-12-09",
+   "remote": false,
+   "score": -3,
+   "status": "offen",
+   "title": "CTA / PTA / Techniker*in Produktion und Qualitätskontrolle (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101874"
   },
   {
    "baseline": true,
@@ -97373,34 +97272,6 @@
   },
   {
    "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": "studium"
-   },
-   "distance_km": 23,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "Anzeige: Studium + Berufserfahrung"
-   ],
-   "id": "482bb8d3f26ad640",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Siemensstraße 1, 91301 Forchheim, Germany",
-   "old": false,
-   "posted": "2026-11-04",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Manager for Global Research Collaborations in MRI Imaging for Cancer Therapy (f/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101103"
-  },
-  {
-   "baseline": true,
    "company": "VINCORION",
    "desc": {
     "bonus": 0,
@@ -97610,6 +97481,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "mittel",
+   "hits": [
+    "engineer +2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "0f82d49392a33cf8",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "An der Lände 3-9, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-14",
+   "remote": false,
+   "score": 3,
+   "status": "offen",
+   "title": "Teamleiter Process Engineering Vacuum Technology (VT) (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101913"
+  },
+  {
+   "baseline": true,
    "company": "Valentum Engineering",
    "distance_km": 175,
    "first_seen": "2026-12-26",
@@ -97676,6 +97576,34 @@
    "status": "offen",
    "title": "Bauleitenden Oberleitungsmonteur (m/w/d) – Deutschland",
    "url": "https://jobs.powerlines-group.com/Vacancies/981/Description/1"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "0f49e6003ca2a8ae",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Hartmannstraße 16, 91052 Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-09",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Global Commodity Manager Warehousing Spare Parts (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101833"
   },
   {
    "baseline": true,
@@ -99222,8 +99150,10 @@
    },
    "distance_km": 338,
    "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
+   "fit": "hoch",
+   "hits": [
+    "program manage +5"
+   ],
    "id": "0b1a3822ecd977bd",
    "last_seen": "2026-12-26",
    "loc_known": true,
@@ -99231,7 +99161,7 @@
    "location": "Maulburg",
    "old": false,
    "remote": false,
-   "score": 0,
+   "score": 5,
    "status": "offen",
    "title": "Global Dual Education Program Manager (fmd) focus on university networks",
    "url": "https://careers.endress.com/Germany/job/Maulburg-Global-Dual-Education-Program-Manager-%28fmd%29-focus-on-university-networks-79689/1451628533/"
@@ -99314,28 +99244,6 @@
    "status": "offen",
    "title": "(Senior) Cyber Security Consultant Defense (all genders)",
    "url": "https://jobs.msg.group/de/jobs/907/senior-cyber-security-consultant-defense-all-genders"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "distance_km": null,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [
-    "fertigung -4"
-   ],
-   "id": "3d2a4ff33edc7434",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 0,
-   "location": "Rudolstadt, Germany",
-   "old": false,
-   "posted": "2026-11-26",
-   "remote": false,
-   "score": -4,
-   "status": "offen",
-   "title": "Fertigungssteuerer (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101547"
   },
   {
    "baseline": true,
@@ -99825,6 +99733,34 @@
    "status": "offen",
    "title": "Project Manager Quantum Systems & Missions (m/f/d)",
    "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9220?c=career-ohb&lang=de-DE"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "0930c6a9b78b6c1b",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 3, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-17",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Quality Manager Field Actions X-Ray (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-102200"
   },
   {
    "baseline": true,
@@ -100873,6 +100809,38 @@
    "status": "offen",
    "title": "IT-Servicedesk Spezialist (m/w/d)",
    "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/it-servicedesk-spezialist-m-w-d"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 1,
+    "hits": [
+     "scrum"
+    ],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "hoch",
+   "hits": [
+    "project manage +5",
+    "Anzeige: scrum",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "0760825053f33b0e",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Siemensstraße 3, 91301 Forchheim, Germany",
+   "old": false,
+   "posted": "2026-12-15",
+   "remote": false,
+   "score": 7,
+   "status": "offen",
+   "title": "Strategic Project Manager Technology Excellence (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101922"
   },
   {
    "baseline": true,
@@ -101977,6 +101945,35 @@
   },
   {
    "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "finance -2",
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "052ccbaad7f2e823",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-11-18",
+   "remote": false,
+   "score": -2,
+   "status": "offen",
+   "title": "Senior Manager Pension Finance (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101462"
+  },
+  {
+   "baseline": true,
    "company": "OHB",
    "distance_km": 383,
    "first_seen": "2026-12-26",
@@ -102102,32 +102099,6 @@
    "status": "offen",
    "title": "Business Development Manager Public Sector (all genders)",
    "url": "https://xitaso.jobs.personio.de/job/2719209"
-  },
-  {
-   "baseline": true,
-   "company": "Siemens Healthineers",
-   "desc": {
-    "bonus": 0,
-    "hits": [],
-    "ok": true,
-    "profil": ""
-   },
-   "distance_km": 35,
-   "first_seen": "2026-12-26",
-   "fit": "niedrig",
-   "hits": [],
-   "id": "ebdc115cad184c76",
-   "last_seen": "2026-12-26",
-   "loc_known": true,
-   "loc_tier": 1,
-   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
-   "old": false,
-   "posted": "2026-12-09",
-   "remote": false,
-   "score": 0,
-   "status": "offen",
-   "title": "Syndikusrechtsanwältin oder Legal Counsel (w/m/d)",
-   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101731"
   },
   {
    "baseline": true,
@@ -102529,6 +102500,34 @@
    "status": "offen",
    "title": "Elektroniker in der Fertigung (m/w/d)",
    "url": "https://jobs.scanlab.de/jobportal/scanlab/viewAusschreibung/2026-089.html"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "studium"
+   },
+   "distance_km": 35,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "Anzeige: Studium + Berufserfahrung"
+   ],
+   "id": "03c4ae77d99df234",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "Karlheinz-Kaske-Straße 5, Erlangen, Germany",
+   "old": false,
+   "posted": "2026-12-15",
+   "remote": false,
+   "score": 0,
+   "status": "offen",
+   "title": "Syndikusrechtsanwältin Datenschutz mit Schwerpunkt Künstliche Intelligenz (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101658"
   },
   {
    "baseline": true,
@@ -103893,6 +103892,35 @@
    "status": "offen",
    "title": "Senior Power Automation Expert (f/m/d) for AI-enabled Engineering",
    "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530164"
+  },
+  {
+   "baseline": true,
+   "company": "Siemens Healthineers",
+   "desc": {
+    "bonus": 0,
+    "hits": [],
+    "ok": true,
+    "profil": "ausbildung"
+   },
+   "distance_km": 23,
+   "first_seen": "2026-12-26",
+   "fit": "niedrig",
+   "hits": [
+    "instandhaltung -3",
+    "Anzeige: nur Ausbildung verlangt"
+   ],
+   "id": "00d8bb2baadcda2c",
+   "last_seen": "2026-12-26",
+   "loc_known": true,
+   "loc_tier": 1,
+   "location": "An der Lände 3-9, Forchheim, Germany",
+   "old": false,
+   "posted": "2026-11-27",
+   "remote": false,
+   "score": -6,
+   "status": "offen",
+   "title": "Instandhaltungstechniker (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101617"
   },
   {
    "baseline": true,
