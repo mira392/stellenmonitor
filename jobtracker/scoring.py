@@ -34,7 +34,12 @@ def _compile_rule(key: str, weight: int) -> Rule:
 
 
 class Scorer:
-    def __init__(self, keywords: dict, exclusions: dict):
+    def __init__(self, keywords: dict, exclusions: dict, synonyme: dict | None = None):
+        # Rolle -> (Mindestpunkte, Regeln für gleichwertige Titel), siehe config/synonyme.yml
+        self.rollen = {
+            name: (int(r["gewicht"]), [_compile_rule(b, 0) for b in r["begriffe"]])
+            for name, r in ((synonyme or {}).get("rollen") or {}).items()
+        }
         self.rules = [
             _compile_rule(k, w)
             for section in ("plus", "minus")
@@ -55,6 +60,11 @@ class Scorer:
         found = [r for r in self.merkmale if r.pattern.search(t)]
         return min(sum(r.weight for r in found), self.max_bonus), [r.label for r in found]
 
+    def roles(self, title: str) -> list[str]:
+        """Rollen, zu deren gleichwertigen Titeln dieser Titel gehört."""
+        t = title.lower()
+        return [name for name, (_, rules) in self.rollen.items() if any(r.pattern.search(t) for r in rules)]
+
     def is_excluded(self, title: str) -> bool:
         return any(p.search(title) for p in self.excl)
 
@@ -69,12 +79,20 @@ class Scorer:
     def score(self, title: str, bonus: int = 0, profil: str = "") -> tuple[int, str, list[str]]:
         """Gibt (Punkte, Stufe, Treffer) zurück. Stufe: hoch | mittel | niedrig."""
         t = title.lower()
-        total = 0
+        total = plus = 0
         hits: list[str] = []
         for r in self.rules:
             if r.pattern.search(t):
                 total += r.weight
                 hits.append(f"{r.label} {r.weight:+d}")
+                plus += max(r.weight, 0)
+        # gleichwertige Titel: mindestens das Gewicht der Rolle, aber nicht zusätzlich zu den Stichwörtern
+        for name in self.roles(title):
+            extra = self.rollen[name][0] - plus
+            if extra > 0:
+                total += extra
+                plus += extra
+                hits.append(f"Rolle {name} {extra:+d}")
         if total >= 0:          # unerwünschte Titel wertet die Beschreibung nicht auf
             total += bonus
         if profil == "studium" and total > 0:      # allein macht es keine Stelle passend

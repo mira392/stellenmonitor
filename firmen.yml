@@ -150,6 +150,18 @@ firmen:
       - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Test?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
       - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Product%20Owner?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
       - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Systems%20Engineer?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Testmanager?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Testingenieur?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Softwaretester?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Produktmanager?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Product%20Manager?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Projektleiter?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Projektmanager?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Project%20Manager?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Projektingenieur?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Project%20Engineer?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Systemingenieur?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
+      - "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/Scrum%20Master?42386=%5B812132%5D&42386_format=17546&listFilterMode=1"
     css_selektor: article.article--result
     css_titel: h3
     css_ort: .list-item-location
@@ -378,13 +390,17 @@ firmen:
 
   - name: Deutsche Bahn
     aktiv: ja
-    # db.jobs (JavaScript). Nur Nürnberg mit den Suchworten "Ingenieur" und "Projektleiter", 20 Treffer pro Seite.
+    # db.jobs (JavaScript). Nur Nürnberg, Stichwortsuchen nach Rollen, 20 Treffer pro Seite.
     karriereseite_url:
       - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Ingenieur&pageNum=0"
       - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Ingenieur&pageNum=1"
       - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Ingenieur&pageNum=2"
       - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Projektleiter&pageNum=0"
       - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Projektleiter&pageNum=1"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Projektmanager&pageNum=0"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Testmanager&pageNum=0"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Produktmanager&pageNum=0"
+      - "https://db.jobs/service/search/de-de/5441588?sort=score&itemsPerPage=20&country=Deutschland&qli=true&location=N%C3%BCrnberg&query=Product%20Owner&pageNum=0"
     css_selektor: a.m-search-hit
     css_titel: .m-search-hit__title-text
     css_ort: li.m-search-hit__item
@@ -423,6 +439,11 @@ firmen:
       - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Requirements
       - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Scrum
       - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Release
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Testmanager
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Produktmanager
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Projektleiter
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Projektmanager
+      - https://jobs.huk.de/de/sites/CX_1/jobs?keyword=Programm-Manager
     css_selektor: div.job-list-item
     css_titel: .job-tile__title
     css_ort: posting-locations
@@ -616,6 +637,10 @@ firmen:
       - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=System&sort=rsJobsFieldOfWork&sortDir=desc"
       - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Projekt&sort=rsJobsFieldOfWork&sortDir=asc"
       - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Projekt&sort=rsJobsFieldOfWork&sortDir=desc"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Produktmanager"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Product+Manager"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Project+Manager"
+      - "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?filter%5BrsCountry%5D%5B%5D=Deutschland&term=Qualit%C3%A4t"
     css_selektor: 'div.accordion-table-list-item-title'
     css_titel: a.accordion-table-list-item-title-link
     browser: nein

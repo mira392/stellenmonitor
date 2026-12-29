@@ -1,0 +1,82 @@
+# Geschätztes Jahresgehalt (brutto, Vollzeit) für Stellen mit Passung "hoch" oder "mittel".
+# Nennt die Anzeige selbst ein Gehalt, hat das Vorrang. Sonst gilt der erste Eintrag, dessen Begriff den Titel trifft.
+# Spannen sind Marktwerte über alle Erfahrungsstufen, keine Angaben der Firma. Wo keine brauchbare Quelle
+# vorliegt (z. B. Product Owner in der Schweiz), fehlt das Land und es wird nichts angezeigt.
+# Schreibweise der Begriffe wie in keywords.yml. Werte abgefragt am 29.12.2026.
+
+# Allgemeine Titel ("Ingenieur", "Engineer") haben bewusst keinen Eintrag: Die Spanne wäre zu breit.
+
+# Titel mit diesen Begriffen werden nie geschätzt (Einstieg, Initiativbewerbung, Leitung)
+ohne_schaetzung: [trainee, initiativ, werkstud, praktik, "head of", "vice president", director, "abteilungsleit", "teamleit", "teamlead", "team lead", "bereichsleit"]
+
+spannen:
+  - begriffe: ["*testmanage", "test manage", "test-manage", "test lead", "*testleit"]
+    DE: {von: 67500, bis: 88000, quelle: "jobvector 2026, Testmanager"}
+  - begriffe: ["*softwaretest", "software test", "*tester", "*testautomatisier", "test automation", "qa engineer"]
+    DE: {von: 49400, bis: 64700, quelle: "jobvector 2026, Softwaretester"}
+    CH: {von: 72200, bis: 102400, quelle: "lohncheck.ch 2026, Software-Tester"}
+  - begriffe: ["*testingenieur", "test engineer", "testengineer", "*versuchsingenieur", "*erprobungsingenieur", "*prüfingenieur"]
+    DE: {von: 50000, bis: 65000, quelle: "jobvector 2026, Versuchsingenieur"}
+    CH: {von: 73500, bis: 105600, quelle: "lohncheck.ch 2026, Testingenieur"}
+  - begriffe: ["*validierungsingenieur", "validation engineer", "*verifikationsingenieur", "verification engineer"]
+    DE: {von: 51700, bis: 64900, quelle: "jobvector 2026, Validierungsingenieur (kleine Stichprobe)"}
+  - begriffe: ["product owner", "productowner", "product-owner", "*produktverantwort"]
+    DE: {von: 64900, bis: 83900, quelle: "jobvector 2026, Product Owner"}
+  - begriffe: ["*produktmanage", "produkt manage", "product manage", "productmanage"]
+    DE: {von: 48300, bis: 67000, quelle: "StepStone 2026, Produktmanager"}
+  - begriffe: ["requirements engineer", "requirement engineer", "*anforderungsmanage", "*anforderungsingenieur"]
+    DE: {von: 47000, bis: 65700, quelle: "StepStone 2026, Requirements Engineer (Wert für Berlin)"}
+  - begriffe: ["scrum master", "scrummaster", "agile master"]
+    DE: {von: 54400, bis: 75800, quelle: "jobvector 2026, Scrum Master (kleine Stichprobe)"}
+  - begriffe: ["release manage", "release-manage", "releasemanage"]
+    DE: {von: 77800, bis: 103000, quelle: "gehalt.de 2026, Release-Manager (Monatswerte x 12)"}
+  - begriffe: ["*projektingenieur", "project engineer"]
+    DE: {von: 54100, bis: 68700, quelle: "jobvector 2026, Projektingenieur"}
+    CH: {von: 78000, bis: 103300, quelle: "lohncheck.ch 2026, Projektingenieur"}
+  - begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"]
+    DE: {von: 55000, bis: 72400, quelle: "jobvector 2026, Projektleiter"}
+    CH: {von: 80300, bis: 112900, quelle: "lohncheck.ch 2026, Projektleiter"}
+  - begriffe: ["systems engineer", "system engineer", "*systemingenieur", "system-ingenieur", "system ingenieur"]
+    DE: {von: 59400, bis: 80900, quelle: "jobvector 2026, Systems Engineer"}
+    CH: {von: 76300, bis: 107000, quelle: "lohncheck.ch 2026, Systemingenieur"}
+  - begriffe: ["*qualitätsingenieur", "quality engineer"]
+    DE: {von: 57800, bis: 71500, quelle: "jobvector 2026, Qualitätsingenieur"}
+  - begriffe: ["*softwarearchitekt", "software architect", "software architekt", "software-architekt"]
+    DE: {von: 81800, bis: 90700, quelle: "jobvector 2026, Softwarearchitekt (kleine Stichprobe)"}
+  - begriffe: ["it-architekt", "it architekt", "it architect", "cloud architect", "solution architect"]
+    DE: {von: 54100, bis: 80900, quelle: "meingehalt.net 2026, IT-Architekt"}
+  - begriffe: ["data engineer", "dateningenieur"]
+    DE: {von: 63300, bis: 79300, quelle: "jobvector 2026, Data Engineering"}
+  - begriffe: ["cloud engineer", "cloud infrastructure engineer", "cloud native engineer", "cloud solution engineer"]
+    DE: {von: 63500, bis: 81300, quelle: "jobvector 2026, Cloud Engineer"}
+  - begriffe: ["devops", "devsecops", "platform engineer", "site reliability"]
+    DE: {von: 60800, bis: 80100, quelle: "jobvector 2026, DevOps Engineer"}
+  - begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer",
+               "software development engineer", "softwareingenieur", "software ingenieur", "software-ingenieur", "android engineer", "ios engineer", "backend", "frontend", "fullstack", "full stack",
+               "java engineer", "java developer", ".net engineer", ".net developer"]
+    DE: {von: 52800, bis: 76300, quelle: "jobvector 2026, Softwareentwickler"}
+    CH: {von: 78600, bis: 111700, quelle: "lohncheck.ch 2026, Softwareentwickler"}
+  - begriffe: ["*entwicklungsingenieur", "development engineer"]
+    DE: {von: 49400, bis: 68500, quelle: "StepStone 2026, Entwicklungsingenieur"}
+    CH: {von: 81700, bis: 102400, quelle: "lohncheck.ch 2026, Entwicklungsingenieur"}
+  - begriffe: ["business analyst", "business-analyst"]
+    DE: {von: 48600, bis: 67400, quelle: "StepStone 2026, IT Business Analyst"}
+  - begriffe: ["it consultant", "it-consultant", "it-berater", "it berater"]
+    DE: {von: 59800, bis: 81700, quelle: "jobvector 2026, IT Consulting"}
+  - begriffe: ["*serviceingenieur", "service engineer"]
+    DE: {von: 50500, bis: 62100, quelle: "jobvector 2026, Serviceingenieur (kleine Stichprobe)"}
+  - begriffe: ["*inbetriebnahmeingenieur", "*inbetriebsetzungsingenieur", "commissioning engineer"]
+    DE: {von: 46900, bis: 65500, quelle: "StepStone 2026, Inbetriebnahme-Ingenieur (Wert für Essen)"}
+
+# Land einer Stelle, geprüft in dieser Reihenfolge: Schweiz, Deutschland, Ausland, bekannte Stadt aus locations.yml.
+# Bleibt das Land unklar, wird kein Gehalt geschätzt.
+schweiz: [schweiz, suisse, switzerland, bern, zürich, zurich, basel, "st. gallen", olten, wallisellen, bussnang,
+          frauenfeld, "st. margrethen", winterthur, kriens, "bönigen", luzern, genf, zug, lausanne, biel]
+# "mehrere standorte" schreibt nur Siemens, dort wird nur in Deutschland gesucht
+deutschland: [deutschland, germany, de, bundesweit, deutschlandweit, mehrere standorte, puchheim, laupheim, wangen,
+              nonnweiler, steinbach, dunningen, nesselwang, "bad ems", waldkirch, "lübben",
+              bayern, gilching, langenau, "gröbers", kahl, henstedt-ulzburg, wertheim, achstetten, munster, gerlingen,
+              "mülheim-kärlich", kammerstein, oberursel, teltow, markdorf, wilhelmshaven, meckenheim, korntal, salzgitter]
+ausland: [usa, united states, österreich, austria, wien, linz, graz, salzburg, innsbruck, wels, wolkersdorf, tschechische,
+          czech, prag, prague, brno, boleslav, polen, poland, ungarn, hungary, debrecen, namyslow, niederlande, netherlands,
+          hoogeveen, arnheim, arnhem, weert, dubai, toulouse, copenhagen, herndon, uniondale, france, italy, spain]

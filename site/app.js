@@ -6,6 +6,7 @@ const APP_KEY = "bewerbungsstatus.v1";
 const $ = (id) => document.getElementById(id);
 
 let JOBS = [];
+let SYNONYME = {}; // Rolle -> Wortstämme gleichwertiger Titel (config/synonyme.yml)
 let RADIUS = 150; // wird beim Laden aus data/jobs.json überschrieben
 let sort = { key: "default", dir: -1 };
 let appStatus = {};
@@ -25,9 +26,32 @@ const safeUrl = (u) => { try { const p = new URL(u); return /^https?:$/.test(p.p
 const daysAgo = (iso) => Math.floor((Date.now() - new Date(iso + "T00:00:00").getTime()) / 864e5);
 const isNew = (j) => !j.baseline && j.status === "offen" && daysAgo(j.first_seen) < NEW_DAYS;
 
-function matches(j) {
-  const q = $("f-q").value.trim().toLowerCase();
-  if (q && !(`${j.title} ${j.company} ${j.location}`.toLowerCase().includes(q))) return false;
+// Zerlegt die Eingabe in Stellentitel (mit den Rollen, zu denen er gehört) und übrige Wörter wie Ort oder Firma
+function parseQuery() {
+  const q = $("f-q").value.trim().toLowerCase().replace(/\s+/g, " ");
+  if (!q || !$("f-syn").checked) return { q, roles: [], rest: [] };
+  let stem = "";
+  for (const s of Object.values(SYNONYME).flat()) if (q.includes(s) && s.length > stem.length) stem = s;
+  if (!stem) return { q, roles: [], rest: [] };
+  const at = q.indexOf(stem);
+  const start = q.lastIndexOf(" ", at) + 1;
+  const space = q.indexOf(" ", at + stem.length);
+  const end = space < 0 ? q.length : space;
+  return {
+    q,
+    roles: Object.keys(SYNONYME).filter((r) => SYNONYME[r].includes(stem)),
+    rest: (q.slice(0, start) + q.slice(end)).split(" ").filter(Boolean),
+  };
+}
+
+function matchesQuery(j, { q, roles, rest }) {
+  const text = `${j.title} ${j.company} ${j.location}`.toLowerCase();
+  if (!q || text.includes(q)) return true;
+  return roles.some((r) => (j.rollen || []).includes(r)) && rest.every((w) => text.includes(w));
+}
+
+function matches(j, query) {
+  if (!matchesQuery(j, query)) return false;
   const co = $("f-company").value; if (co && j.company !== co) return false;
   const st = $("f-status").value; if (st && j.status !== st) return false;
   const fit = $("f-fit").value;
@@ -56,7 +80,10 @@ function compare(a, b) {
 }
 
 function render() {
-  const rows = JOBS.filter(matches).sort(compare);
+  const query = parseQuery();
+  const rows = JOBS.filter((j) => matches(j, query)).sort(compare);
+  $("syn-info").hidden = !query.roles.length;
+  $("syn-info").textContent = `Ähnliche Titel eingeschlossen: ${query.roles.join(", ")}`;
   const open = JOBS.filter((j) => j.status === "offen").length;
   $("count").textContent = `${rows.length} Treffer · ${open} offene Stellen insgesamt · ${JOBS.filter(isNew).length} neu`;
   const tbody = $("jobs").tBodies[0];
@@ -80,6 +107,13 @@ function render() {
     const fit = el("td");
     fit.append(badge("b-" + j.fit, j.fit, (j.hits || []).join(", ") || "keine Stichwörter"));
 
+    const pay = el("td");
+    if (j.gehalt) {
+      const own = j.gehalt.art === "anzeige";
+      pay.append(el("span", { text: (own ? "" : "ca. ") + j.gehalt.text, title: "Quelle: " + j.gehalt.quelle }));
+      pay.append(document.createElement("br"), badge("b-misc", own ? "laut Anzeige" : "geschätzt"));
+    }
+
     const sel = el("select", { "aria-label": "Bewerbungsstatus" });
     for (const [v, l] of [["", "–"], ["gemerkt", "gemerkt"], ["beworben", "beworben"], ["abgelehnt", "abgelehnt"]])
       sel.append(el("option", { value: v, text: l }));
@@ -90,7 +124,7 @@ function render() {
       if ($("f-app").value) render();
     });
 
-    tr.append(t, el("td", { text: j.company }), loc, fit, el("td", { text: fmtDate(j.first_seen) }), el("td", {}, sel));
+    tr.append(t, el("td", { text: j.company }), loc, fit, pay, el("td", { text: fmtDate(j.first_seen) }), el("td", {}, sel));
     tbody.append(tr);
   }
   document.querySelectorAll("th[data-sort]").forEach((th) => {
@@ -122,6 +156,7 @@ async function load() {
     const data = await jr.json();
     const status = sr.ok ? await sr.json() : {};
     JOBS = data.jobs;
+    SYNONYME = data.synonyme || {};
     if (data.radius_km) {
       RADIUS = data.radius_km;
       $("f-loc").querySelector("option[value='1']").textContent = `Umkreis Bamberg (≤ ${RADIUS} km)`;
@@ -145,7 +180,7 @@ document.querySelectorAll(".filters input, .filters select").forEach((i) => i.ad
 $("f-reset").addEventListener("click", () => {
   document.querySelectorAll(".filters input[type=search]").forEach((i) => (i.value = ""));
   document.querySelectorAll(".filters select").forEach((s) => (s.selectedIndex = 0));
-  $("f-new").checked = false; sort = { key: "default", dir: -1 }; render();
+  $("f-new").checked = false; $("f-syn").checked = true; sort = { key: "default", dir: -1 }; render();
 });
 document.querySelectorAll("th[data-sort]").forEach((th) =>
   th.addEventListener("click", () => {

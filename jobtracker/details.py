@@ -1,6 +1,6 @@
 """Stellenbeschreibung laden und auf Merkmale prüfen (nur Wunschregionen).
 
-Gespeichert werden nur Ergebnis und Treffer, nie der Anzeigentext.
+Gespeichert werden nur Ergebnis, Treffer und ein genanntes Jahresgehalt, nie der Anzeigentext.
 """
 from __future__ import annotations
 
@@ -9,6 +9,8 @@ from itertools import zip_longest
 from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup
+
+from .gehalt import aus_anzeige
 
 MIN_CHARS = 600       # weniger Text = Seite nicht richtig geladen (JavaScript, Cookie-Sperre)
 MAX_VERSUCHE = 2
@@ -89,6 +91,8 @@ def check(store: dict, ids: list[str], scorer, client, browser) -> tuple[int, in
             text = load_description(j["url"], client, browser)
             bonus, hits = scorer.score_description(text)
             j["desc"] = {"ok": True, "bonus": bonus, "hits": hits, "profil": scorer.profile(text)}
+            if pay := aus_anzeige(text):
+                j["gehalt_anzeige"] = pay
             ok += 1
         except Exception as e:               # eine kaputte Anzeige darf den Lauf nicht abbrechen
             if "429" in str(e):

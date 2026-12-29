@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import quote, quote_plus
 from zoneinfo import ZoneInfo
 
+from .config import load_yaml
 from .geo import Locator, haversine_km
 
 OUTLINES = Path(__file__).with_name("laender.json")
@@ -110,6 +111,15 @@ def _badges(job: dict, today: date) -> str:
     return out
 
 
+def _pay(job: dict) -> str:
+    """Jahresgehalt als Zeile; Schätzungen sind als solche gekennzeichnet."""
+    pay = job.get("gehalt")
+    if not pay:
+        return ""
+    text = f'{pay["text"]} (laut Anzeige)' if pay["art"] == "anzeige" else f'ca. {pay["text"]} (geschätzt)'
+    return f'<br><span title="{escape(pay["quelle"])}">Jahresgehalt: {escape(text)}</span>'
+
+
 def _place(job: dict, hint: str) -> str:
     return escape(job["location"] or (f"{hint} (laut Firma)" if hint else "Ort unbekannt"))
 
@@ -122,13 +132,15 @@ def _table(jobs: list[dict], hints: dict[str, str], today: date) -> str:
     return f"<table>{rows}</table>"
 
 
-SEARCH_TERMS = ("Projektleiter", "Product Owner", "Testmanager", "Testingenieur", "Softwaretester")
+def search_terms() -> list[str]:
+    """Suchwörter für die Portal-Links aus config/synonyme.yml, ohne Wiederholungen."""
+    return list(dict.fromkeys(t for r in load_yaml("synonyme.yml")["rollen"].values() for t in r.get("portal", [])))
 
 
 def portal_links(city: str, ch: bool) -> list[tuple[str, str]]:
     """Fertige Suchen auf Portalen, die das Tool nicht abruft."""
     out = []
-    for term in SEARCH_TERMS:
+    for term in search_terms():
         q, o = quote_plus(term), quote_plus(city)
         if ch:
             out += [(f"jobs.ch: {term}", f"https://www.jobs.ch/de/stellenangebote/?term={q}&location={o}"),
@@ -173,14 +185,16 @@ def region_page(region: dict, jobs: list[dict], hints: dict[str, str], stand: st
     good = [j for j in jobs if j["fit"] != "niedrig"]
     body = [f'<p><a href="{MAP_FILE}">← Zur Karte</a></p><h1>{escape(title)}</h1>',
             f'<p class="mu">Stand {stand} · {len(jobs)} offene Stellen, davon {len(good)} passend · '
-            f"Klick auf eine Karte öffnet die Anzeige</p>"]
+            f"Klick auf eine Karte öffnet die Anzeige</p>",
+            '<p class="mu">Jahresgehalt (brutto, Vollzeit) bei Passung hoch und mittel. „Geschätzt“ ist die übliche Marktspanne '
+            "für die Rolle, keine Angabe der Firma; ohne brauchbare Quelle steht nichts da.</p>"]
     for fit in ("hoch", "mittel"):
         part = [j for j in jobs if j["fit"] == fit]
         if part:
             cards = "".join(
                 f'<a class="card {fit}" href="{_url(j["url"])}" target="_blank" rel="noopener">{_badges(j, today)}'
                 f'<h3>{escape(j["title"])}</h3><p><b>{escape(j["company"])}</b><br>'
-                f'{_place(j, hints.get(j["company"], ""))}</p></a>' for j in part)
+                f'{_place(j, hints.get(j["company"], ""))}{_pay(j)}</p></a>' for j in part)
             body.append(f'<h2>Passung {fit} ({len(part)})</h2><div class="grid">{cards}</div>')
     if open_apps:
         body.append(f"<h2>Initiativbewerbung möglich ({len(open_apps)})</h2>{_table(open_apps, hints, today)}")

@@ -144,10 +144,10 @@
   "warning": ""
  },
  "Deutsche Bahn": {
-  "count": 32,
+  "count": 36,
   "error": "",
-  "last_run": "2026-12-26T20:26:02+00:00",
-  "last_success": "2026-12-26T20:26:02+00:00",
+  "last_run": "2026-12-29T21:43:39+00:00",
+  "last_success": "2026-12-29T21:43:39+00:00",
   "method": "browser",
   "warning": ""
  },
@@ -200,10 +200,10 @@
   "warning": ""
  },
  "HUK-COBURG": {
-  "count": 25,
+  "count": 30,
   "error": "",
-  "last_run": "2026-12-26T20:26:56+00:00",
-  "last_success": "2026-12-26T20:26:56+00:00",
+  "last_run": "2026-12-29T21:42:20+00:00",
+  "last_success": "2026-12-29T21:42:20+00:00",
   "method": "browser",
   "warning": ""
  },
@@ -488,10 +488,10 @@
   "warning": ""
  },
  "Rohde & Schwarz": {
-  "count": 80,
+  "count": 92,
   "error": "",
-  "last_run": "2026-12-26T20:29:50+00:00",
-  "last_success": "2026-12-26T20:29:50+00:00",
+  "last_run": "2026-12-29T21:42:47+00:00",
+  "last_success": "2026-12-29T21:42:47+00:00",
   "method": "html",
   "warning": ""
  },
@@ -552,10 +552,10 @@
   "warning": ""
  },
  "Siemens": {
-  "count": 137,
+  "count": 189,
   "error": "",
-  "last_run": "2026-12-26T20:20:07+00:00",
-  "last_success": "2026-12-26T20:20:07+00:00",
+  "last_run": "2026-12-29T21:40:59+00:00",
+  "last_success": "2026-12-29T21:40:59+00:00",
   "method": "html",
   "warning": ""
  },

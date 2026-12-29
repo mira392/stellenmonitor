@@ -15,11 +15,12 @@ from .companies import load_companies
 from . import details
 from .config import COMPANIES_FILE, DATA_DIR, REPORT_DIR, SITE_DIR, load_yaml
 from .fetch import fetch_company
+from .gehalt import Gehalt
 from .geo import Locator
 from .http import Client
 from .report import company_regions, write_report
 from .scoring import Scorer
-from .store import job_id, load_json, merge_company, open_count, save_json, today_str
+from .store import job_id, load_json, merge_company, open_count, save_json, strip_search_term, today_str
 
 MAX_DETAILS = 300     # Anzeigen pro Lauf; neue zuerst, der Rest folgt in späteren Läufen
 JOBS = DATA_DIR / "jobs.json"
@@ -51,7 +52,7 @@ def cmd_guard(force: bool) -> int:
     return 0
 
 
-def enrich(job: dict, scorer: Scorer, locator: Locator, hint: str) -> dict | None:
+def enrich(job: dict, scorer: Scorer, locator: Locator, hint: str, gehalt: Gehalt | None = None) -> dict | None:
     """Berechnet Passung und Ortsstufe; None, wenn der Titel ausgeschlossen ist."""
     if scorer.is_excluded(job["title"]):
         return None
@@ -67,9 +68,13 @@ def enrich(job: dict, scorer: Scorer, locator: Locator, hint: str) -> dict | Non
     old = bool(scorer.max_alter and since and (date.today() - date.fromisoformat(since)).days > scorer.max_alter)
     if old:
         fit, hits = "niedrig", hits + ["älter als 2 Monate"]
+    pay = None
+    if gehalt and fit != "niedrig":
+        pay = gehalt.fuer(job["title"], job["location"].strip() or hint, bool(loc.cities), job.get("gehalt_anzeige", ""))
     return {
-        **job,
+        **job, **({"gehalt": pay} if pay else {}),
         "score": points, "fit": fit, "hits": hits, "old": old,
+        "rollen": scorer.roles(job["title"]),
         "loc_tier": loc.tier, "remote": loc.remote, "loc_known": loc.known,
         "distance_km": loc.distance_km,
     }
@@ -87,10 +92,11 @@ def relevant_unresolved(text: str) -> bool:
 
 
 def write_outputs(store: dict, status: dict, scorer: Scorer, locator: Locator, hints: dict[str, str]) -> None:
+    gehalt = Gehalt(load_yaml("gehalt.yml"))
     jobs = []
     unresolved: dict[str, int] = {}
     for jid, j in store.items():
-        e = enrich({"id": jid, **j}, scorer, locator, hints.get(j["company"], ""))
+        e = enrich({"id": jid, **j}, scorer, locator, hints.get(j["company"], ""), gehalt)
         if e:
             jobs.append(e)
             if j["status"] == "offen" and e["loc_known"] and not e["remote"] and e["distance_km"] is None:
@@ -103,7 +109,8 @@ def write_outputs(store: dict, status: dict, scorer: Scorer, locator: Locator, h
     status = {**status, "_meta": meta}
     jobs.sort(key=lambda j: (j["first_seen"], j["id"]), reverse=True)
     out = {"generated_at": now_utc().isoformat(timespec="seconds"),
-           "radius_km": round(locator.radius), "jobs": jobs}
+           "radius_km": round(locator.radius), "jobs": jobs,
+           "synonyme": {name: [r.label for r in rules] for name, (_, rules) in scorer.rollen.items()}}
     save_json(JOBS, store)
     (SITE_DIR / "data").mkdir(parents=True, exist_ok=True)
     save_json(SITE_DIR / "data" / "jobs.json", out)
@@ -146,7 +153,7 @@ def cmd_report() -> int:
 
 
 def cmd_run(only: str | None, no_browser: bool) -> int:
-    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
+    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"), load_yaml("synonyme.yml"))
     locator = Locator(load_yaml("locations.yml"))
     companies, warnings = load_companies(COMPANIES_FILE)
     for w in warnings:
@@ -178,7 +185,7 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
                     if scorer.is_excluded(r.title):
                         continue
                     found.append({"id": job_id(c.name, r.url), "title": r.title,
-                                  "location": r.location, "url": r.url, "posted": r.posted})
+                                  "location": r.location, "url": strip_search_term(r.url), "posted": r.posted})
                 previously_open = open_count(store, c.name)
                 if not found and previously_open:
                     entry["warning"] = (f"0 Stellen gefunden, vorher {previously_open} offen - "
@@ -213,7 +220,7 @@ def cmd_run(only: str | None, no_browser: bool) -> int:
 
 def cmd_details(alle: bool, limit: int | None, no_browser: bool) -> int:
     """Lädt Beschreibungen nach (ohne neuen Stellenabruf) und bewertet neu."""
-    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
+    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"), load_yaml("synonyme.yml"))
     locator = Locator(load_yaml("locations.yml"))
     companies, _ = load_companies(COMPANIES_FILE)
     hints = {c.name: c.standort_hinweis for c in companies}
@@ -229,7 +236,7 @@ def cmd_details(alle: bool, limit: int | None, no_browser: bool) -> int:
 
 def cmd_rescore() -> int:
     """Berechnet Passung/Ortsstufe neu (z. B. nach Änderung der Konfiguration), ohne Abruf."""
-    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
+    scorer = Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"), load_yaml("synonyme.yml"))
     locator = Locator(load_yaml("locations.yml"))
     companies, _ = load_companies(COMPANIES_FILE)
     write_outputs(load_json(JOBS, {}), load_json(STATUS, {}), scorer, locator,

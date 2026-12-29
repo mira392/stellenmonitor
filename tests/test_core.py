@@ -13,7 +13,7 @@ from jobtracker.store import job_id, merge_company
 
 @pytest.fixture(scope="module")
 def scorer():
-    return Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"))
+    return Scorer(load_yaml("keywords.yml"), load_yaml("exclusions.yml"), load_yaml("synonyme.yml"))
 
 
 @pytest.fixture(scope="module")
@@ -22,7 +22,7 @@ def locator():
 
 
 @pytest.mark.parametrize("title", [
-    "Werkstudent Softwaretest (m/w/d)", "Praktikum Qualitätssicherung", "Bachelorarbeit Fahrzeugtest",
+    "Werkstudent Softwaretest (m/w/d)", "Werkstudierende - Releasemanagement", "Praktikum Qualitätssicherung", "Bachelorarbeit Fahrzeugtest",
     "Masterarbeit im Bereich Validierung", "Ausbildung zum Mechatroniker", "Working Student QA",
     "Duales Studium Maschinenbau", "Internship Systems Engineering", "Thesis: HIL Testing",
 ])
@@ -49,6 +49,37 @@ def test_not_excluded(scorer, title):
 ])
 def test_fit(scorer, title, fit):
     assert scorer.score(title)[1] == fit
+
+
+@pytest.mark.parametrize("title,rolle", [
+    ("Softwaretester (m/w/d)", "Softwaretest"), ("Testmanagerin", "Softwaretest"),
+    ("Product Owner", "Product Owner"), ("Produktmanager:in", "Product Owner"),
+    ("Produktverantwortlicher", "Product Owner"), ("Projektingenieur", "Product Owner"),
+    ("Projektingenieur", "Projektleitung"), ("Teilprojektleiter", "Projektleitung"),
+])
+def test_synonyme_gleich_bewertet(scorer, title, rolle):
+    assert rolle in scorer.roles(title)
+    assert scorer.score(title)[1] == "hoch"
+
+
+def test_synonyme_zaehlen_nicht_doppelt(scorer):
+    assert scorer.score("Projektleiter")[0] == 5            # Stichwort und Rolle: nicht 10
+    assert scorer.score("Projektleiter Hochbau")[0] == 3    # Abzug gilt weiter
+    assert scorer.roles("Buchhalter") == []
+
+
+def test_suchwort_im_link_erzeugt_keine_dublette():
+    a, b = ("https://x.test/job/1/?keyword=" + k for k in ("Test", "Product+Owner"))
+    assert job_id("F", a) == job_id("F", b) == job_id("F", "https://x.test/job/1/")
+    assert job_id("F", "https://x.test/job?jobId=1") != job_id("F", "https://x.test/job?jobId=2")
+
+
+def test_portal_links_nutzen_synonyme():
+    from jobtracker.report import portal_links
+
+    labels = [label for label, _ in portal_links("Bamberg", False)]
+    assert "Indeed: Testmanager" in labels and "Indeed: Produktmanager" in labels
+    assert len(labels) == len(set(labels))
 
 
 def test_qa_is_whole_word(scorer):

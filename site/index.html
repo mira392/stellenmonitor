@@ -53,10 +53,12 @@
     </select>
   </label>
   <label class="check"><input id="f-new" type="checkbox"> nur neue</label>
+  <label class="check"><input id="f-syn" type="checkbox" checked> ähnliche Titel mitsuchen</label>
   <button id="f-reset" type="button">Zurücksetzen</button>
 </section>
 
 <p id="count" class="muted" aria-live="polite"></p>
+<p id="syn-info" class="muted" hidden></p>
 
 <div class="table-wrap">
 <table id="jobs">
@@ -66,6 +68,7 @@
       <th data-sort="company">Unternehmen</th>
       <th data-sort="location">Ort</th>
       <th data-sort="fit">Passung</th>
+      <th>Jahresgehalt</th>
       <th data-sort="first_seen">Erstmals gesehen</th>
       <th>Meine Bewerbung</th>
     </tr>
@@ -83,7 +86,7 @@
   <p id="unresolved" class="muted" hidden></p>
 </details>
 
-<footer class="muted">Passung = Stichwörter im Titel (config/keywords.yml). Bewerbungsstatus wird nur in diesem Browser gespeichert.</footer>
+<footer class="muted">Passung = Stichwörter im Titel (config/keywords.yml, config/synonyme.yml). Jahresgehalt (brutto, Vollzeit) bei Passung hoch und mittel: „geschätzt“ ist die übliche Marktspanne für die Rolle, keine Angabe der Firma (config/gehalt.yml). Bewerbungsstatus wird nur in diesem Browser gespeichert.</footer>
 <script src="app.js"></script>
 </body>
 </html>

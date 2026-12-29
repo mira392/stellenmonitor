@@ -200,7 +200,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Cologne , Nordrhein-Westfalen, Bayern , Germany",
   "status": "offen",
   "title": "Senior Territory Sales (w/m/d) Sicherheitstechnik",
@@ -233,7 +233,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "Senior Power Automation Expert (f/m/d) for AI-enabled Engineering",
@@ -344,6 +344,16 @@
   "title": "(Senior) SAP Projektleiter Extended Warehouse Management (all genders)",
   "url": "https://jobs.msg.group/de/jobs/530/senior-sap-projektleiter-extended-warehouse-management-all-genders"
  },
+ "013270b842f53a23": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Projektleitung (w/m/d) Automatisierung und Anlagenbau mit Schwerpunkt Automobilindustrie",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530960"
+ },
  "014e170680805a1b": {
   "baseline": true,
   "company": "Deutsche Bahn",
@@ -354,7 +364,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Regensburg, Rosenheim, München + 2 Nürnberg, Regensburg, Rosenheim, München, Erding, Deutschland - 2",
   "status": "offen",
   "title": "Bauingenieur:in / Elektroingenieur:in als Bauüberwacher:in Bahn",
@@ -423,7 +433,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "(Senior) Projektleiter:in Hochbau",
@@ -496,7 +506,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mannheim , Baden-Wuerttemberg , Germany",
   "status": "offen",
   "title": "Elektrotechnik Ingenieur (w/m/d) für Inbetriebnahmen in der Energieversorgung",
@@ -569,6 +579,22 @@
   "status": "offen",
   "title": "Materialprüfer:in ZfP",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/produktion/materialpruefer-in-zfp/c6c46454-37d5-4975-9824-a9b566b1138f"
+ },
+ "02249af05dd18203": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Frontend Entwickler Angular (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10727/"
  },
  "022537ed60d32d9c": {
   "baseline": true,
@@ -732,7 +758,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Projektleiter / Project Manager (w/m/d) - Bahnübergangstechnik",
@@ -931,7 +957,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Senior Projektingenieur:in Verkehrsanlagen Großprojekt VDE 8.1 Güterzugstrecke",
@@ -951,7 +977,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Graduate Program Trainee@IT (w/m/d)",
@@ -1019,6 +1045,16 @@
   "status": "offen",
   "title": "SAP Anwendungsberater/ -Entwickler (m/w/d) im Bereich Entwicklung und Materialwirtschaft",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/sap-anwendungsberater-entwickler-m-w-d-im-bereich-entwicklung-und-materialwirtschaft"
+ },
+ "03901fa0e9f9de0f": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Technischer Vertriebsmitarbeiter (w/m/d) für Angebots- und Konzepterstellung im Bid & Proposal Management Sicherheitstechnik",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/525018"
  },
  "03c4ae77d99df234": {
   "baseline": true,
@@ -1100,7 +1136,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "(Senior) Planungsingenieur:in (Tele-) Kommunikationstechnik",
@@ -1223,6 +1259,22 @@
   "title": "Senior Account Manager Insurance (all genders) HH",
   "url": "https://jobs.adesso-group.com/job/Hamburg-Senior-Account-Manager-Insurance-%28all-genders%29-HH-20457/1370939755/"
  },
+ "048efbb3d5209710": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Business Intelligence - Data Engineer (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10468/"
+ },
  "04a5edbe22283d61": {
   "baseline": true,
   "company": "Abraxas",
@@ -1268,6 +1320,22 @@
   "status": "offen",
   "title": "Spacecraft Data & Software Engineer (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8874?c=career-ohb&lang=de-DE"
+ },
+ "04d4dc7a00de5b6b": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Munich , Bayern , Germany",
+  "status": "offen",
+  "title": "(Associate) Vice President (f/m/d) - Siemens Advanta",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/513474"
  },
  "04daa7670129b3e8": {
   "baseline": true,
@@ -1503,6 +1571,22 @@
   "status": "offen",
   "title": "Software-Ingenieure für Enterprise Java (m/w/d)",
   "url": "https://www.develop-group.de/software-services/karriere/software-ingenieure-java-enterprise"
+ },
+ "0575553fafa1a4cb": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "Global Lead (f/m/d) Quality Management in Projects",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/514910"
  },
  "057bb20b65a4c90e": {
   "baseline": true,
@@ -1803,6 +1887,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "Leipzig, München, Rheinbach und Rostock",
   "status": "offen",
@@ -2024,6 +2109,16 @@
   "title": "Mitarbeiter Disposition (m/w/d)",
   "url": "https://www.lamilux.de/karriere/jobs/mitarbeiter-in-der-disposition.html"
  },
+ "075f9429acd56737": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Essen , Nordrhein-Westfalen , Germany",
+  "status": "offen",
+  "title": "Vertriebssupport Spezialist (w/m/d) für die Angebots- und Konzepterstellung in der Gebäudeautomation (Smart Buildings)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533034"
+ },
  "0760825053f33b0e": {
   "baseline": true,
   "company": "Siemens Healthineers",
@@ -2079,6 +2174,7 @@
   "baseline": true,
   "company": "Valentum Engineering",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "75.000–105.000 €",
   "last_seen": "2026-12-26",
   "location": "Schleswig-Holstein | Kiel | Experten",
   "status": "offen",
@@ -2242,7 +2338,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Head of Operations US (f/m/d) Electrification & Automation",
@@ -2629,6 +2725,22 @@
   "title": "Sales Director Manufacturing & Commercial",
   "url": "https://swisscom.wd103.myworkdayjobs.com/de-DE/SwisscomExternalCareers/job/Zurich/Sales-Director-Manufacturing---Commercial_R-0006996"
  },
+ "0903882fd3788045": {
+  "baseline": false,
+  "company": "Deutsche Bahn",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Nürnberg, München, Deutschland (Hybrides Arbeiten)",
+  "status": "offen",
+  "title": "Projektmanager:in Infrastrukturprojekte (w/m/d)",
+  "url": "https://db.jobs/de-de/Suche/Projektmanager-in-Infrastrukturprojekte-w-m-d--14092528?jobId=644300"
+ },
  "09048b65ea531d53": {
   "baseline": true,
   "company": "TenneT",
@@ -2959,22 +3071,6 @@
   "title": "Mechanical Engineer (Adhesives)",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/engineering/mechanical-engineer-adhesives/0f3eb61b-4393-402f-a62d-471072efb35e"
  },
- "0a989d02a6138426": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Prozessverantwortlicher Vertrieb & Data Analytics (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11012/?keyword=Test"
- },
  "0a9f7d991d4881d3": {
   "baseline": true,
   "company": "ebm-papst",
@@ -3020,6 +3116,16 @@
   "status": "offen",
   "title": "Engineer for Mechanical Ground Support Equipment (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7610?c=career-ohb&lang=de-DE"
+ },
+ "0ac903e4c076c38b": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Signalmechaniker Leit- und Sicherungstechnik (w/m/d) als Prüfassistenz",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/526453"
  },
  "0aee8e189ac37c7f": {
   "baseline": true,
@@ -3128,7 +3234,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Ingenieur (m/w/d) für die Systemintegration/Koordination",
@@ -3550,6 +3656,22 @@
   "title": "Service Technician (m/f/d)* for Automation",
   "url": "https://jobs.krones.group/en/jobs/68561/service-technician-mfd-for-automation"
  },
+ "0cca2a973ddc3b89": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Munich , Bayern , Germany",
+  "status": "offen",
+  "title": "Accounting Integration Manager (m/f/d) - Munich (Hybrid)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/498507"
+ },
  "0ccc7c0b87869032": {
   "baseline": true,
   "company": "Diehl",
@@ -3660,6 +3782,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "ab 89.000 €",
   "last_seen": "2026-12-26",
   "location": "Wedel bei Hamburg, Schleswig-Holstein",
   "status": "offen",
@@ -3693,7 +3816,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Inbetriebsetzungsspezialist (w/m/d) für Gebäudeautomation",
@@ -3769,7 +3892,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Signal Processing Engineer FPGA Entwicklung und Test (m/w/d)",
@@ -3827,7 +3950,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Fachspezialist:in Förder- und Maschinentechnik",
@@ -3857,7 +3980,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Enterprise AI Engineer - EMEA - Intelligence Center X",
@@ -3955,7 +4078,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Security Architect (m/w/d) Secure Communication Systems",
@@ -4140,26 +4263,11 @@
   "title": "Bauleitenden Oberleitungsmonteur (m/w/d) – Deutschland",
   "url": "https://jobs.powerlines-group.com/Vacancies/981/Description/1"
  },
- "0f58372f45041621": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Frontend Entwickler Angular (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10727/?keyword=Test"
- },
  "0f5a57b8c29f5e39": {
   "baseline": true,
   "company": "Valentum Engineering",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "69.000–90.000 €",
   "last_seen": "2026-12-26",
   "location": "Baden-Württemberg | Stuttgart | Experten",
   "status": "offen",
@@ -4546,6 +4654,22 @@
   "title": "Hardware Engineer in Test Systems (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/hardware-engineer-in-test-systems-m-w-d"
  },
+ "10c88b3d3c10268f": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Business Intelligence Testmanager (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10071/"
+ },
  "10cba297ee7ce10f": {
   "baseline": true,
   "closed_at": "2026-12-26",
@@ -4589,7 +4713,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Hamburg , Hamburg , Germany",
   "status": "offen",
   "title": "Lead IT Specialist/DevOps Engineer Infrastructure – Mobile Ticketing (w/m/d)",
@@ -4689,7 +4813,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Leitung (w/m/d) Qualitätsmanagement Schaltwerk Berlin",
@@ -4933,6 +5057,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "bevorzugt in Bonn, alternativ bundesweit an einem BWI-Standort.",
   "status": "offen",
@@ -4981,7 +5106,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Marketplace Seller Success Manager (f/m/d)",
@@ -5337,6 +5462,16 @@
   "title": "IT Consultant Banken (all genders) NW",
   "url": "https://jobs.adesso-group.com/job/Aachen-IT-Consultant-Banken-%28all-genders%29-NW-52070/934294555/"
  },
+ "14a0913a56eca085": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "Senior Quality Engineer (m/f/d) – Return & Repair",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530469"
+ },
  "14a45cf76b357a9a": {
   "baseline": true,
   "company": "Siemens Healthineers",
@@ -5364,6 +5499,22 @@
   "title": "Systemingenieur:in (m/w/d) Con-Ops für Satellitenkommunikationssysteme",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9188?c=career-ohb&lang=de-DE"
  },
+ "14b8ed594a51883c": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Wuerzburg , Bayern , Germany",
+  "status": "offen",
+  "title": "Bauleitung (w/m/d) Elektrotechnik Mittel-/Niederspannung Raum Mitteldeutschland",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530835"
+ },
  "14c1599a52b5d4ed": {
   "baseline": true,
   "company": "OHB",
@@ -5373,6 +5524,22 @@
   "status": "offen",
   "title": "IT System Administrator:in (m/w/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8294?c=career-ohb&lang=de-DE"
+ },
+ "14c2bdfe1a0b5765": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Nuremberg , Bayern , Germany",
+  "status": "offen",
+  "title": "Senior Entwicklungsingenieur (w/m/d) Regelung für Bahnantriebe",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533399"
  },
  "14e6af5d1376ce9a": {
   "baseline": true,
@@ -5414,7 +5581,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Rastatt , Baden-Wuerttemberg , Germany",
   "status": "offen",
   "title": "Systembetreuer (w/m/d) SMT-Fertigung",
@@ -5424,7 +5591,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "PLM & Engineering Process Expert (w/m/d)",
@@ -5958,7 +6125,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Application Engineer - NX CAM (F/M/D)",
@@ -6955,7 +7122,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systems Architect Counter Drone Systems (m/w/d)",
@@ -7030,6 +7197,16 @@
   "title": "Monteur (m/w/d) im weltweiten Einsatz",
   "url": "https://www.waldrich-coburg.de/job/monteur-m-w-d-im-weltweiten-einsatz/"
  },
+ "1aeccae2feb8f4b9": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Projektleitung (w/m/d) für Großprojekte in der Gebäudeautomation - MSR",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/513619"
+ },
  "1af0993a4fb16a2f": {
   "baseline": true,
   "company": "OHB",
@@ -7066,7 +7243,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Test Engineer (m/w/d)",
@@ -7209,6 +7386,16 @@
   "title": "Betriebsleiter (mwd) am Standort Siegen",
   "url": "https://jobs.man.eu/job/Siegen-Betriebsleiter-%28mwd%29-am-Standort-Siegen-57072/1435562633/"
  },
+ "1b9ab5410205d702": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "Projektleitung (w/m/d) Gebäudeautomation",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/513959"
+ },
  "1ba37eff3340589f": {
   "baseline": true,
   "company": "MTU Aero Engines",
@@ -7247,7 +7434,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Services Sales Executive (w/m/d)",
@@ -7257,7 +7444,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "HSK Anlagenmechaniker (w/m/d) für Fertigung von Kupfergasleitungen",
@@ -7514,6 +7701,7 @@
   "baseline": false,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, alternativ bundesweit an einem unserer BWI-Standorte",
   "status": "offen",
@@ -7625,7 +7813,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Senior Consultant in Agentic & Artificial Intelligence (f/m/d)",
@@ -7641,6 +7829,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, München oder Rheinbach",
   "status": "offen",
@@ -7651,7 +7840,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "SAP Solution Architect (w/m/d) Foreign Trade, Customs & Outbound Logistics",
@@ -7872,6 +8061,16 @@
   "title": "Senior Software Developer* Java",
   "url": "https://www.valentum.de/stellenanzeige/2168/hamburg-senior-software-developer-java.html"
  },
+ "1e5899ae69e9648a": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Saarbruecken , Saarland , Germany",
+  "status": "offen",
+  "title": "Projektleiter (w/m/d) Brandmeldetechnik",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531721"
+ },
  "1e5e25287c5a2fcd": {
   "baseline": false,
   "company": "TenneT",
@@ -7973,7 +8172,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Technischer Projektleiter Counter Drone Systems (m/w/d)",
@@ -8025,6 +8224,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "in Frankfurt, Hamburg, München, Nürnberg, Ulm, Berlin, Bonn, Leipzig",
   "status": "offen",
@@ -8113,7 +8313,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Initiativbewerbung als Systemtechniker (m/w/d)",
@@ -8306,22 +8506,6 @@
   "title": "Senior Account Manager Corporate Account Management Aviation (all genders) HE",
   "url": "https://jobs.adesso-group.com/job/Frankfurt-Senior-Account-Manager-Corporate-Account-Management-Aviation-%28all-genders%29-HE-60528/1350583655/"
  },
- "2033006e8b1fa27c": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "SEA Manager (w/m/d) – Performance Marketing & Search",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10810/?keyword=Test"
- },
  "2044e2543e6d252d": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -8352,7 +8536,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Osnabrueck , Niedersachsen , Germany",
   "status": "offen",
   "title": "Servicetechniker (w/m/d) für den Raum Emsland",
@@ -8619,6 +8803,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "bundesweit an einem unserer BWI-Standorte",
   "status": "offen",
@@ -8667,7 +8852,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Systembetreuung (w/m/d) Produktionsanlagen",
@@ -8742,6 +8927,16 @@
   "status": "offen",
   "title": "Production + Quality Engineer (m/w/d)",
   "url": "https://short.sg/j/69208692"
+ },
+ "21f5717e9cce1320": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Senior Project Procurement Manager (m/w/d) für nationale & internationale Bauprojekte",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/516244"
  },
  "21fb99c8043a6c41": {
   "baseline": true,
@@ -8880,7 +9075,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Fachspezialist:in ITK - Informationstechnologie und Kommunikationstechnik",
@@ -8890,7 +9085,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Systemingenieur (w/m/d) Bremssysteme für Schienenfahrzeuge im Regionalverkehr",
@@ -9072,6 +9267,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Bonn oder Meckenheim",
   "status": "offen",
@@ -9146,7 +9342,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systemingenieur (m/w/d) für Signalerfassungssysteme",
@@ -9360,22 +9556,6 @@
   "title": "IT Consultant Security Regulatory (all genders) NW",
   "url": "https://jobs.adesso-group.com/job/Aachen-IT-Consultant-Security-Regulatory-%28all-genders%29-NW-52070/1153392755/"
  },
- "23e0f54e5aa7ebb4": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Business Intelligence Testmanager (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10071/?keyword=Release"
- },
  "23fd90e255d06219": {
   "baseline": true,
   "company": "DATEV",
@@ -9404,11 +9584,27 @@
   "title": "Dubai Sales Training Manager (fmd) based in Dubai 26 19 87",
   "url": "https://jobs.man.eu/job/Dubai-Sales-Training-Manager-%28fmd%29-based-in-Dubai-26-19-87/1266985201/"
  },
+ "2413ab10ec666d70": {
+  "baseline": false,
+  "company": "Deutsche Bahn",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Nürnberg, Augsburg, München, Deutschland",
+  "status": "offen",
+  "title": "Senior Projektingenieur:in Leit- und Sicherungstechnik ETCS / DSTW",
+  "url": "https://db.jobs/de-de/Suche/Senior-Projektingenieur-in-Leit-und-Sicherungstechnik-ETCS-DS-14089814?jobId=643787"
+ },
  "242ac5bb888c4a16": {
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Technische Projektleitung (w/m/d) Automatisierung und Intralogistik",
@@ -9723,7 +9919,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior System Architect (m/w/d) Integration, Verification & Validation",
@@ -9807,7 +10003,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Berlin, Nordrhein-Westfalen, Bayern, Niedersachsen , Germany",
   "status": "offen",
   "title": "Global Manufacturing Transformation Leader (f/m/d)",
@@ -10169,6 +10365,24 @@
   "title": "Kfz Mechatroniker (mwd) am Standort Brandenburg a d Havel",
   "url": "https://jobs.man.eu/job/Brandenburg-Kfz-Mechatroniker-%28mwd%29-am-Standort-Brandenburg-a_-d_-Havel-14772/1008118601/"
  },
+ "27a49375ee8a3e6c": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 1,
+   "hits": [
+    "anforderungsmanagement"
+   ],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Product Owner HR-Systems & AI -Transformation (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11027/"
+ },
  "27b9be623e317b48": {
   "baseline": true,
   "company": "Diehl",
@@ -10299,7 +10513,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Maschinenbauingenieur (w/m/d) R&D",
@@ -10403,6 +10617,24 @@
   "status": "offen",
   "title": "Senior System Engineer Architecture (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8144?c=career-ohb&lang=de-DE"
+ },
+ "28ba6094e7684aae": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 2,
+   "hits": [
+    "backlog"
+   ],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "Product Owner (w/m/d) CCI System",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533717"
  },
  "28c67d6c1916b1fe": {
   "baseline": true,
@@ -10514,7 +10746,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Projektingenieur:in Korridorsanierung Nürnberg-Würzburg",
@@ -10562,27 +10794,11 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Technische:r Berater:in für Qualität im Projektmanagement",
   "url": "https://db.jobs/de-de/Suche/Technische-r-Berater-in-fuer-Qualitaet-im-Projektmanagement-13732610?jobId=612744"
- },
- "295fb1c988771485": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "(Senior) Frontend Entwickler Angular und Cloud (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11025/?keyword=Test"
  },
  "296351d0e8e9839c": {
   "baseline": true,
@@ -10952,6 +11168,32 @@
   "title": "Projektleiter (m/w/d) Trägerfahrzeuge für Luftverteidigungssysteme",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/projektleiter-m-w-d-traegerfahrzeuge-fuer-luftverteidigungssysteme"
  },
+ "2aea22150e4d83f8": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Mitarbeiter Qualitätsmanagement Baugruppenfertigung - Luftfahrt (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/mitarbeiter-qualitaetsmanagement-baugruppenfertigung-luftfahrt-m-w-d_251563-1662785.html"
+ },
+ "2aebfb4accfc7b8e": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Teamleiter (w/m/d) Oberleitungsanlagen",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/524137"
+ },
  "2aff61eb7006ece4": {
   "baseline": true,
   "company": "Tieto",
@@ -10993,7 +11235,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Inbetriebsetzung (w/m/d) Sicherheitstechnik",
@@ -11041,6 +11283,16 @@
   "status": "offen",
   "title": "Personalreferent (m/w/d)",
   "url": "https://www.kapp-niles.com/de/karriere/stellenangebote/detail/personalreferent2"
+ },
+ "2b93bb4121cfac47": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Data Engineer (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/516012"
  },
  "2b941c1660440040": {
   "baseline": true,
@@ -11230,6 +11482,22 @@
   "title": "IT-Sicherheitskoordinator (m/w/d)",
   "url": "https://karriere.medatixx.de/jobs/IT-Sicherheitskoordinator-mwd-de-j1045.html?sid=a427e0669ff0cc1179f252d19fbead66"
  },
+ "2c4a6664830a2253": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "Inbetriebsetzer (m/w/d) für Mobility Projekte",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/507889"
+ },
  "2c5b052e8aeb6392": {
   "baseline": true,
   "company": "wenglor sensoric",
@@ -11286,7 +11554,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Senior Ingenieur:in Hydrogeologie / Wasserwirtschaft",
@@ -11312,6 +11580,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "ab 79.000 €",
   "last_seen": "2026-12-26",
   "location": "Wedel bei Hamburg, Schleswig-Holstein",
   "status": "offen",
@@ -11500,6 +11769,16 @@
   "title": "Kaufmännischer Prozessexperte S4 HANA (w/m/d)",
   "url": "https://jobs.hensoldt.net/job/Ulm-Kaufm%C3%A4nnischer-Prozessexperte-S4-HANA-%28wmd%29-89077/1380952555/"
  },
+ "2d58e24de091cfc9": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin, Bayern , Germany",
+  "status": "offen",
+  "title": "Projektleiter (w/m/d) Vertrieb und Abwicklung Bahnstromversorgung",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/525273"
+ },
  "2d7d81b34360a3da": {
   "baseline": true,
   "company": "TGW",
@@ -11615,6 +11894,22 @@
   "status": "geschlossen",
   "title": "Marketing Automation & CRO Manager (m/w/d)",
   "url": "https://karriere.medatixx.de/jobs/Marketing-Automation-CRO-Manager-mwd-de-j1025.html?sid=2d0bef12b3051fb537b325d710ff7a80"
+ },
+ "2dfd1bf793dc2842": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Qualitätsingenieur Produktentwicklung (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/qualitaetsingenieur-produktentwicklung-m-w-d_251563-1728512.html"
  },
  "2e01e1b36483cccf": {
   "baseline": true,
@@ -11916,7 +12211,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "EMEA LCS Capital PreSales Solution Consultant (f/m/d)",
@@ -12118,7 +12413,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Procurement Engineer (w/m/d)",
@@ -12240,7 +12535,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systemtechniker (m/w/d) für den Bereich taktische Funkkommunikation",
@@ -12272,7 +12567,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Verification Engineer Naval Communication Systems (m/f/d)",
@@ -12332,7 +12627,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systems Engineering Professional (m/w/d) MBSE, Prozesse & Transformation",
@@ -12511,11 +12806,27 @@
   "title": "Initiativbewerbung Mulfingen - F&E Konstruktion, Verfahrenstechnik",
   "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/2182?c=ebmpapst"
  },
+ "31b0ecc462bcd30c": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Munich , Bayern , Germany",
+  "status": "offen",
+  "title": "Area Manager Materiallogistik im Werk (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529040"
+ },
  "31bf180ac942c05b": {
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Wegberg , Nordrhein-Westfalen , Germany",
   "status": "offen",
   "title": "Elektroniker / Mechatroniker (w/m/d) für Mobility Projekte",
@@ -12531,7 +12842,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Elektroniker für Geräte und Systeme - Baugruppenprüfung & Fehlersuche in der HF-Technik (m/w/d)",
@@ -12678,7 +12989,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Elektrotechnik Ingenieur (w/m/d) für Inbetriebnahmen in der Energieversorgung",
@@ -12747,6 +13058,22 @@
   "status": "offen",
   "title": "Fachteamleiter (m/w/d) Sicherheit",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/fachteamleiter-m-w-d-sicherheit"
+ },
+ "32ef10beda082a38": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Amberg , Bayern , Germany",
+  "status": "offen",
+  "title": "Local Commodity Manager (w/m/d) Plastic Parts & Resin and Packaging",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531737"
  },
  "32f87a628e71c362": {
   "baseline": true,
@@ -12827,7 +13154,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Leiter Field Service (w/m/d) – Electrification und Automation",
@@ -13068,22 +13395,6 @@
   "title": "Business Development Manager Versicherung Schwerpunkt Rückversicherung (all genders) NW",
   "url": "https://jobs.adesso-group.com/job/D%C3%BCsseldorf-Business-Development-Manager-Versicherung-Schwerpunkt-R%C3%BCckversicherung-%28all-genders%29-NW-40468/1374003955/"
  },
- "34ab0950288fdfd2": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Test Automation Strategy Engineer (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10670/?keyword=Test"
- },
  "34c3f39e7d7fd148": {
   "baseline": true,
   "company": "adesso",
@@ -13273,22 +13584,6 @@
   "title": "Software Architect Frontend (all genders) BE",
   "url": "https://jobs.adesso-group.com/job/Berlin-Software-Architect-Frontend-%28all-genders%29-BE-10969/934398555/"
  },
- "35cb03aa4e5b1ebe": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Senior Technical Product Owner – Digitale Services (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11016/?keyword=Product+Owner"
- },
  "35dcaf75fdd00a4e": {
   "baseline": true,
   "company": "Hensoldt",
@@ -13366,24 +13661,6 @@
   "status": "offen",
   "title": "Recruiter / Talent Acquisition Specialist (m/w/d)",
   "url": "https://www.baumueller.com/de/unternehmen/karriere/stellenangebote/recruiter-talent-acquisition-specialist-m-w-d"
- },
- "367719c4cd1a0532": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 1,
-   "hits": [
-    "testautomatisierung"
-   ],
-   "ok": true,
-   "profil": "ausbildung"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Mitarbeiter Abteilungsorganisation / DV-Koordination (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10932/?keyword=Test"
  },
  "36860e79eb963453": {
   "baseline": true,
@@ -13649,6 +13926,24 @@
   "title": "IT-Spezialist – IGA & IAM (m/w/d)",
   "url": "https://www.ppi-group.eu/de/karriere/jobfinder/ausschreibung/1240608921-it-spezialist-iga-iam-m-w-d.html"
  },
+ "37b880433e7d2d60": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 1,
+   "hits": [
+    "scrum"
+   ],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "(Senior) Platform Engineer (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11028/"
+ },
  "37bb8de9df8f2e7b": {
   "baseline": true,
   "company": "BWI",
@@ -13722,6 +14017,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, Bonn, Potsdam (Schwielowsee), Neubrandenburg oder München",
   "status": "offen",
@@ -13742,7 +14038,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Karlsruhe , Baden-Wuerttemberg , Germany",
   "status": "offen",
   "title": "Commodity Engineer (w/m/d) – Printed Circuit Boards (PCB)",
@@ -13752,7 +14048,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Wegberg , Nordrhein-Westfalen , Germany",
   "status": "offen",
   "title": "Inbetriebsetzer (w/m/d) für Mobility Projekte",
@@ -13794,6 +14090,22 @@
   "status": "geschlossen",
   "title": "Site Manager / Bouwleider",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=4716682&jobId=115991"
+ },
+ "388db2584d9ec07f": {
+  "baseline": false,
+  "company": "Deutsche Bahn",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Nürnberg, Deutschland",
+  "status": "offen",
+  "title": "Projektingenieur:in S-Bahnausbau Nordbayern",
+  "url": "https://db.jobs/de-de/Suche/Projektingenieur-in-S-Bahnausbau-Nordbayern-14071732?jobId=641869"
  },
  "389624ab39cfbd72": {
   "baseline": true,
@@ -13987,6 +14299,22 @@
   "status": "offen",
   "title": "Projektcontroller:in, befristet, Teilzeit ab 80% möglich",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/service-finanzen/projektcontroller-in-befristet-teilzeit-ab-moeglich/b77806a7-01ec-4cf6-9ec7-39d999cc9c5b"
+ },
+ "393c426442ac5371": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Hamburg , Hamburg , Germany",
+  "status": "offen",
+  "title": "Senior Vertriebssupport Spezialist (w/m/d) für die Angebots- und Konzepterstellung in der Gebäudeautomation (Smart Buildings)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529203"
  },
  "394e1056b35bf11c": {
   "baseline": true,
@@ -14411,7 +14739,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Leipzig , Sachsen , Germany",
   "status": "offen",
   "title": "Produktmanager Zustandsüberwachung (w/m/d)",
@@ -14646,7 +14974,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systemtechniker (m/w/d) für Signalerfassungssysteme",
@@ -14932,7 +15260,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Senior Fullstack Developer (w/m/d) Python, Angular, AWS",
@@ -15184,7 +15512,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "(Junior) Bauüberwacher:in Bahn Oberbau / KIB",
@@ -15355,11 +15683,27 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Braunschweig , Niedersachsen , Germany",
   "status": "offen",
   "title": "Validierer / Verifizierer / RAMS-Manager (w/m/d) als Gutachter (w/m/d)",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/495880"
+ },
+ "3e2943a78f7f31a0": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "Network & Communication Architect (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533716"
  },
  "3e2c50e8867bc868": {
   "baseline": true,
@@ -15484,7 +15828,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "(Junior) Elektroingenieur:in für Qualifizierung als Prüfsachverständige:r Plan- und Abnahmeprüfung",
@@ -15721,7 +16065,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Koordinator Kundenprojekte (m/w/d)",
@@ -15832,7 +16176,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Release-Train-Engineer / Scrum Master für Funkkommunikationssysteme (m/w/d)",
@@ -16066,7 +16410,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Projektingenieur:in Fahrbahn",
@@ -16220,7 +16564,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Test Engineer Multinationale Funkkommunikation (m/w/d)",
@@ -16230,7 +16574,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior Project Manager (f/m/d) Strategic Manufacturing Projects",
@@ -16660,7 +17004,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Wegberg , Nordrhein-Westfalen , Germany",
   "status": "offen",
   "title": "Eisenbahnbetriebsleiter (w/m/d)",
@@ -16675,6 +17019,22 @@
   "status": "offen",
   "title": "Requirements Engineer Utilities Platforms (all genders) NW",
   "url": "https://jobs.adesso-group.com/job/Aachen-Requirements-Engineer-Utilities-Platforms-%28all-genders%29-NW-52070/1342213255/"
+ },
+ "436c90e2c07e343f": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Qualitätsspezialist Endfertigung Avionik (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/qualitaetsspezialist-endfertigung-avionik-m-w-d_251563-1707648.html"
  },
  "4379bda6665588ea": {
   "baseline": true,
@@ -16734,7 +17094,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "IT-Systemingenieur (w/m/d) Bahnautomatisierung und Netzwerke",
@@ -16760,7 +17120,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Engineer Plattformbetriebssysteme (w/m/d)",
@@ -17244,6 +17604,22 @@
   "status": "offen",
   "title": "KRONES Service Europe GmbH - Servicetechniker bzw. Servicemonteure (m/w/d)*",
   "url": "https://jobs.krones.group/de/jobs/789/krones-service-europe-gmbh-servicetechniker-bzw-servicemonteure-mwd"
+ },
+ "463893fb97167290": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Backend Entwickler (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10900/"
  },
  "464e012759ea1258": {
   "baseline": true,
@@ -17912,7 +18288,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Global Head of Manufacturing Network & Transformation (f/m/d)",
@@ -18334,7 +18710,7 @@
    "profil": "ausbildung"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Schweißaufsicht (w/m/d)",
@@ -18456,6 +18832,22 @@
   "title": "IT Architekt VDI (m/w/d)",
   "url": "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-vdi-m-w-d-71860?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
  },
+ "4aa782b3bce285a5": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erfurt , Thueringen , Germany",
+  "status": "offen",
+  "title": "Partner Sales Manager (w/m/d) Gebäudeautomation",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/511340"
+ },
  "4aaafd882b1593f3": {
   "baseline": true,
   "company": "Stadler",
@@ -18569,7 +18961,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Projektleitung (w/m/d) für Anlagen der Energieübertragung und Energieverteilung",
@@ -18632,7 +19024,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Elektroingenieur (w/m/d) Prüfanlagen",
@@ -18659,11 +19051,27 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systems Engineer Naval Communication Systems (m/f/d)",
   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/systems-engineer-naval-communication-systems-m-f-d_251563-1724888.html"
+ },
+ "4b7d12c84c986a75": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Aushilfe Oracle Datenbankadministration (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11034/"
  },
  "4bb2c87c2dec5cb4": {
   "baseline": true,
@@ -18743,7 +19151,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Unterwellenborn , Thueringen , Germany",
   "status": "offen",
   "title": "Finance Head (w/m/d) Remech GmbH - Diskrete Projekte, Solution Line Process",
@@ -19015,7 +19423,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Quality Manager für komplexe Kunden- und Systementwicklungsprojekte (m/w/d)",
@@ -19059,6 +19467,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "ab 55.625 €",
   "last_seen": "2026-12-26",
   "location": "Regensburg, Deutschland | Teunz, Deutschland | Wels, Österreich",
   "status": "offen",
@@ -19075,24 +19484,6 @@
   "status": "offen",
   "title": "Industrial Engineering Specialist im Bereich Arbeits- und Zeitwirtschaft / REFA (w/m/d)",
   "url": "https://careers.siemens-healthineers.com/de/de/job/P-101162"
- },
- "4d19f54de5008986": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 1,
-   "hits": [
-    "scrum"
-   ],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "(Senior) Platform Engineer (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11028/?keyword=Scrum"
  },
  "4d1ebee4e8496eab": {
   "baseline": true,
@@ -19140,7 +19531,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Mechanical Design Engineer Space (m/w/d) Antenna Systems",
@@ -19260,6 +19651,22 @@
   "title": "Techniczny Kierownik Projektu (K/M)",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/projektmanagement/techniczny-kierownik-projektu-k-m/fcd8ddeb-da5d-410e-a584-ffcb96505163"
  },
+ "4d8409873dd54921": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Key User Financial Solutions (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10922/"
+ },
  "4d853c90002203ca": {
   "baseline": false,
   "company": "TenneT",
@@ -19306,6 +19713,22 @@
   "title": "(Lead) Expert Application Engineering – Connectors (m/w/d)",
   "url": "https://www.leoni-germany.com/stellenportal/detail/lead-expert-application-engineering-connectors-m-w-d-sr744000142579291"
  },
+ "4db96122a26befb2": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Nuremberg , Bayern , Germany",
+  "status": "offen",
+  "title": "Entwicklungsingenieur (w/m/d) Regelung für Bahnantriebe",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/534031"
+ },
  "4dc4286ce8607677": {
   "baseline": true,
   "company": "Diehl",
@@ -19331,6 +19754,22 @@
   "status": "offen",
   "title": "Fachkraft (m/w/d) für Schutz & Sicherheit im Werkschutz",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/fachkraft-m-w-d-fuer-schutz-sicherheit-im-werkschutz"
+ },
+ "4e148da9a753dd82": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "IT Project Manager (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/it-project-manager-m-w-d_251563-1722976.html"
  },
  "4e1d07d147237f20": {
   "baseline": true,
@@ -19806,11 +20245,21 @@
   "title": "Key Account Manager:in",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/service-projektmanagement/key-account-manager-in/1b7d4b00-7a40-410d-a95a-9d801729efa4"
  },
+ "4fa3d374f5b2daf2": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "Projektleitung (w/m/d) für Anlagen der Energieübertragung und -verteilung",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/524568"
+ },
  "4fa78d0e90d7f569": {
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Stuttgart , Baden-Wuerttemberg , Germany",
   "status": "offen",
   "title": "Head of Development Sales (w/m/d)",
@@ -19842,7 +20291,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Engineer Plattformbetriebssysteme (w/m/d)",
@@ -20076,6 +20525,24 @@
   "status": "offen",
   "title": "IT Support Mitarbeiter / IT-Allrounder (m/w/d) –Forchheim/Ofr.",
   "url": "https://jobs.powerlines-group.com/Vacancies/1208/Description/1"
+ },
+ "51376ea0bb63aa18": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 1,
+   "hits": [
+    "testautomatisierung"
+   ],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Mitarbeiter Abteilungsorganisation / DV-Koordination (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10932/"
  },
  "5166e17d527965fd": {
   "baseline": true,
@@ -20831,7 +21298,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Global Partner Technical Program Executive (m/w/d)",
@@ -21039,7 +21506,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Technical Account Manager (TAM) (m/w/d) für Industrial Machinery & Heavy Equipment",
@@ -21644,7 +22111,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Inbetriebsetzung (w/m/d) Einbruchmeldetechnik / Zutrittskontrolle / ELA",
@@ -21654,7 +22121,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior AI-native Presales Consultant - Simulation & Engineering AI (EMEA) m/w/d",
@@ -21669,22 +22136,6 @@
   "status": "offen",
   "title": "Anwendungsberater*in Medical Homecare (m/w/d)",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebot/anwendungsberaterin-medical-homecare-m-w-d-68438722/"
- },
- "577b450741a86a24": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Business Intelligence Testmanager (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10071/?keyword=Test"
  },
  "5781235d65c747f5": {
   "baseline": true,
@@ -21926,7 +22377,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Software-Entwicklungsingenieur für Hochfrequenz-Testsysteme (m/w/d)",
@@ -22053,7 +22504,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Bauüberwacher:in Bahn 50Hz",
@@ -22142,6 +22593,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "44.100–55.100 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, Bonn, Erfurt, Leipzig, Nürnberg oder Wilhelmshaven",
   "status": "offen",
@@ -22252,6 +22704,16 @@
   "status": "offen",
   "title": "Senior CX/CIM Consultant (m/f/d) - Tieto Tech Consulting",
   "url": "https://careers.tieto.com/job/senior-cx-cim-consultant-m-f-d-tieto-tech-consulting-in-linz-austria-jid-2999"
+ },
+ "5a63923c9cf2d78e": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "DFMA Project Manager (w/m/d) Design for Manufacturing and Automation",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/513714"
  },
  "5a67e47691b7d27d": {
   "baseline": false,
@@ -22390,7 +22852,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "Market Developer - Industrial Water (f/m/d)",
@@ -22473,22 +22935,6 @@
   "title": "Leiter:in Projektmanagement",
   "url": "https://jobs.koenig-bauer.com/job/W%C3%BCrzburg-Leiterin-Projektmanagement/1455897633/"
  },
- "5b23ff4da228da33": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland und 1 weitere",
-  "status": "offen",
-  "title": "Business Intelligence - Data Engineer (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10468/?keyword=Test"
- },
  "5b240d0dad2edfb9": {
   "baseline": true,
   "company": "Endress+Hauser",
@@ -22514,6 +22960,22 @@
   "status": "offen",
   "title": "Export Control Officer (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/export-control-officer-m-w-d"
+ },
+ "5b34632e1856ef6d": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Freiburg im Breisgau , Baden-Wuerttemberg , Germany",
+  "status": "offen",
+  "title": "Territory Inside Sales (w/m/d) Brandmeldetechnik",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533937"
  },
  "5b4caf7a4811ffd9": {
   "baseline": true,
@@ -22689,6 +23151,22 @@
   "status": "offen",
   "title": "Instandhaltungsmechaniker m/w/d",
   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/7938-instandhaltungsmechaniker-m-w-d"
+ },
+ "5bf281809ed6a71e": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Montagemitarbeiter Elektronikfertigung und Qualitätsprüfung (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/montagemitarbeiter-elektronikfertigung-und-qualitaetspruefung-m-w-d_251563-1714504.html"
  },
  "5bfb50acce11dcc8": {
   "baseline": true,
@@ -22937,7 +23415,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Lead Engineer (w/m/d) Anlagenautomatisierung in der Prozessindustrie",
@@ -22962,6 +23440,16 @@
   "status": "offen",
   "title": "Hilfsmonteur im Bahnbau (m/w/d) – Bayern / Süd-Deutschland",
   "url": "https://jobs.powerlines-group.com/Vacancies/1093/Description/1"
+ },
+ "5ce748ff413cbdf7": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Senior Projektmanager (w/m/d) Logistik mit 3PL-Expertise",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531139"
  },
  "5d05421e84fd4fda": {
   "baseline": true,
@@ -22988,6 +23476,22 @@
   "status": "offen",
   "title": "Patentanwalt (wmd)",
   "url": "https://jobs.man.eu/job/M%C3%BCnchen-Patentanwalt-%28wmd%29-80995/1365223933/"
+ },
+ "5d28d17ba2162078": {
+  "baseline": false,
+  "company": "Deutsche Bahn",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Nürnberg, Augsburg, München, Deutschland",
+  "status": "offen",
+  "title": "Senior Projektingenieur:in Telekommunikationstechnik Digitalisierungsprojekte Netz Augsburg",
+  "url": "https://db.jobs/de-de/Suche/Senior-Projektingenieur-in-Telekommunikationstechnik-Digitalisie-14104330?jobId=643788"
  },
  "5d2ad0d5375a9980": {
   "baseline": true,
@@ -23751,6 +24255,7 @@
   "baseline": false,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "ab sofort in Rostock",
   "status": "offen",
@@ -23767,7 +24272,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "System Test Partner Manager (m/w/d)",
@@ -23976,7 +24481,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Engineer Hardware-Verifikation und Testarchitektur (m/w/d)",
@@ -24374,6 +24879,16 @@
   "title": "Projektmanager m/w/d",
   "url": "https://www.flyeralarm.com/karriere/de/alle-jobs/8535-projektmanager-m-w-d"
  },
+ "62a00eee8da59170": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "Project Manager (f/m/d) Manufacturing Transformation",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529206"
+ },
  "62b4f6c283c8a78c": {
   "baseline": true,
   "closed_at": "2026-12-26",
@@ -24716,7 +25231,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "European Applications Engineer – PCB Solutions",
@@ -24742,7 +25257,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Fertigungs- / Prozessingenieur (m/w/d) Vakuumtechnik & Thermische Prozesse",
@@ -24841,7 +25356,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Projektingenieur:in Leit- und Sicherungstechnik Netz Würzburg",
@@ -24954,7 +25469,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Entwicklungsingenieur Hardware-Verifikation und Testarchitektur (m/w/d)",
@@ -24964,7 +25479,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior Sales Manager:in Passenger Coaches",
@@ -25222,6 +25737,22 @@
   "status": "offen",
   "title": "Operativer Leiter Inbetriebsetzung Reparatur & Refitprojekte",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/inbetriebsetzung/operativer-leiter-inbetriebsetzung-reparatur-refitprojekte/6d3214af-e33c-4804-ab8f-d560ced3c883"
+ },
+ "65a79e79961cf012": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "CCI System & SW Architect (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533713"
  },
  "65b2213ba5b46ad6": {
   "baseline": true,
@@ -25547,6 +26078,16 @@
   "title": "Payload Data Handling Unit Engineer (m/f/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9184?c=career-ohb&lang=de-DE"
  },
+ "66d207d52a05ee98": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Senior Commercial Project Manager (w/m/d) Sky Line-Bahn Flughafen Frankfurt",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/527030"
+ },
  "66dee75627c8dd4e": {
   "baseline": true,
   "company": "MTU Aero Engines",
@@ -25599,7 +26140,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Senior Projektingenieur:in Leit- und Sicherungstechnik Netz Würzburg",
@@ -25660,7 +26201,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior Projekt- und Transformationsmanager (w/m/d) SAP ERP Integration",
@@ -25680,7 +26221,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Electrical Technician (f/m/d) Factory Acceptance Test",
@@ -25728,7 +26269,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Engineer (m/w/d) Fokus Automation",
@@ -25922,22 +26463,6 @@
   "title": "AIT Technician",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5017330101"
  },
- "685e92f31fb095a6": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Programm-Manager Machine Learning & AI (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10962/?keyword=Product+Owner"
- },
  "68688477784965e7": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -25963,6 +26488,22 @@
   "status": "offen",
   "title": "Sicherheitsmanager (m/w/d) mit Schwerpunkt Transportsicherheit",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/sicherheitsmanager-m-w-d-mit-schwerpunkt-transportsicherheit"
+ },
+ "68ab6d94da0be824": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Project Manager - Service Solutions & Offer Management (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/project-manager-service-solutions-offer-management-m-w-d_251563-1730305.html"
  },
  "68ad2ca300329644": {
   "baseline": true,
@@ -26342,7 +26883,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Engineer Hardware-Verifikation & Testarchitektur (m/w/d)",
@@ -26404,7 +26945,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Electrical Engineer – Elektroplanung (w/m/d)",
@@ -26565,7 +27106,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Weingarten , Baden-Wuerttemberg , Germany",
   "status": "offen",
   "title": "Servicespezialist (w/m/d) für Gebäudeautomation",
@@ -26607,6 +27148,7 @@
   "baseline": true,
   "company": "VINCORION",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "ab 74.000 €",
   "last_seen": "2026-12-26",
   "location": "Altenstadt, Bayern",
   "status": "offen",
@@ -26845,6 +27387,16 @@
   "title": "Praxissemester im Einkauf/ Student (m/w/d)",
   "url": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=134084"
  },
+ "6ccde6b9386c583a": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Senior Project Manager (w/m/d) Customer Service Projekte",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/528398"
+ },
  "6ce47a1e7eda5c34": {
   "baseline": true,
   "company": "Diehl",
@@ -26969,7 +27521,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Projektingenieur mit Schwerpunkt Verpackungsentwicklung (m/w/d)",
@@ -27026,22 +27578,6 @@
   "status": "offen",
   "title": "Senior IT-Architect Data & Analytics Platform (m/w/d)",
   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-architect-data-analytics-platform-m-w-d-68712?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
- },
- "6d9e62aaa13fb19f": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "(Senior) Frontend Entwickler Angular (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10866/?keyword=Test"
  },
  "6daee3e30c5a500f": {
   "baseline": true,
@@ -27154,6 +27690,22 @@
   "title": "Strateeg Ruimtelijke Ordening en Milieu - West-Zuid",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=5405854&jobId=119623"
  },
+ "6e35c66720c6249a": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "Embedded Software Architect (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533718"
+ },
  "6e42f97eeda8f581": {
   "baseline": true,
   "company": "Isar Aerospace",
@@ -27170,22 +27722,6 @@
   "status": "offen",
   "title": "Luftfahrttechniker oder Industrielektroniker (m/f/d)",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4206511101"
- },
- "6e6b6fb5142a629c": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "ausbildung"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Mitarbeiter Datenpflege und -verwaltung der Schadenpartner:innen (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10999/?keyword=Test"
  },
  "6e78ff2044f6f116": {
   "baseline": true,
@@ -27491,7 +28027,7 @@
    "versuche": 2
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Testingenieur Systemintegration und Testautomatisierung (m/w/d)",
@@ -27632,7 +28168,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Braunschweig , Niedersachsen , Germany",
   "status": "offen",
   "title": "Systemadministrator (m/w/d) Kommunikationssysteme",
@@ -27690,7 +28226,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "IT Engineer Systems Hardening (m/w/d)",
@@ -27859,7 +28395,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Professional Projektleiter:in / Bauherrenvertreter:in für Verkehrsstationsprojekte",
@@ -27892,7 +28428,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "(Senior) Projektleiter:in Hochbau Brandschutz",
@@ -28046,7 +28582,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Head of Performance & Incentive Management (f/m/d)",
@@ -28177,7 +28713,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Ingenieur (m/w/d) für Systeme und Projekte für den Bereich Systemtechnik Navy 1",
@@ -28320,7 +28856,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Oberleitungsmonteur/Elektromonteur (w/m/d) Fahrleitungs- und Stromversorgungsanlagen",
@@ -28431,7 +28967,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Planungsingenieur:in für Qualifizierung als Prüfsachverständige:r Plan- und Abnahmeprüfung",
@@ -28507,6 +29043,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "in München oder Rheinbach",
   "status": "offen",
@@ -29185,7 +29722,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Projektleitung (w/m/d) elektrotechnische Anlagen / TGA",
@@ -29311,7 +29848,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Hamburg , Hamburg , Germany",
   "status": "offen",
   "title": "Software Development Engineer",
@@ -29481,7 +30018,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "Senior Quantity Surveyor & Program Manager (w/m/d) Bahnelektrifizierung",
@@ -29497,7 +30034,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Test Engineer Multinationale Funkkommunikation (m/w/d)",
@@ -30104,7 +30641,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Elektriker (w/m/d) Funktionsprüfung",
@@ -30189,6 +30726,16 @@
   "title": "Stage Meetmethodes geo-elektrische bodemeigenschappen",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=4884449&jobId=118192"
  },
+ "7a9b7bf86d258b1d": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "Industrial Engineer (w/m/d) Projektmanagement, Lean-Methoden und Prozessverbesserung",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/532045"
+ },
  "7aa232c9f7793286": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -30230,6 +30777,22 @@
   "status": "offen",
   "title": "Servicetechniker im Außendienst (m/w/d)",
   "url": "https://karriere-im-licht.de/stellenangebote/Servicetechniker-im-Aussendienst-m-w-d-Bamberg-RZB-Lighting-SONLUX--934923796"
+ },
+ "7ad00850905de991": {
+  "baseline": false,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Projektmanager Strategische Transformation (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11013/"
  },
  "7ad0a90077ce84aa": {
   "baseline": true,
@@ -31569,6 +32132,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, München, Nürnberg, Rheinbach",
   "status": "offen",
@@ -31682,7 +32246,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Entwicklungsingenieur (w/m/d) Konstruktion & Innovation mit Siemens NX",
@@ -31796,6 +32360,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "in Köln, Bonn, Meckenheim oder München",
   "status": "offen",
@@ -31936,7 +32501,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Projektleiter Satellitenerfassungssysteme (m/w/d)",
@@ -31972,7 +32537,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Global BDR Strategy and Governance Lead (m/f/d)",
@@ -32311,7 +32876,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Technical Product Owner (m/w/d) System Team",
@@ -32441,11 +33006,12 @@
  },
  "825aa2673fa8dd2e": {
   "baseline": true,
+  "closed_at": "2026-12-29",
   "company": "Siemens",
   "first_seen": "2026-12-26",
   "last_seen": "2026-12-26",
   "location": "Mehrere Standorte",
-  "status": "offen",
+  "status": "geschlossen",
   "title": "Gestalte deine Zukunft – Werde Teil des Siemens Graduate Program Germany (w/m/d), Smart Infrastructure",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/507031"
  },
@@ -32690,7 +33256,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Senior Platform Engineer – Cloud & DevSecOps (f/m/d)",
@@ -32802,7 +33368,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Teamleiter Applikationsentwicklung für PCBA Testing (m/w/d)",
@@ -33107,7 +33673,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Projektleiter für kundenspezifische Erweiterungen (m/w/d)",
@@ -33153,7 +33719,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Serviceingenieur Messtechnik & Projekteinsatzleitung (m/w/d)",
@@ -33218,7 +33784,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Inside Sales Consultant (w/m/d) Sicherheitstechnik",
@@ -33284,7 +33850,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Obermonteur (w/m/d) Fahrleitungs- und Stromversorgungsanlagen",
@@ -33393,7 +33959,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systemintegrator für taktische Funkgeräte & Secure Communications (m/w/d)",
@@ -33477,7 +34043,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Integration Engineer Funkkommunikation (m/w/d)",
@@ -33721,7 +34287,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Projektspezialist Avionik Service (m/w/d)",
@@ -33731,7 +34297,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Projektleiter (w/m/d) Gebäudetechnik im Bereich Offshore",
@@ -33751,6 +34317,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Strausberg oder Berlin",
   "status": "offen",
@@ -34080,6 +34647,16 @@
   "title": "Head of Department (m/f/d) System Architecture, Management & Verification",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9229?c=career-ohb&lang=de-DE"
  },
+ "8873f14142440de3": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Projektleiter (w/m/d) Elektrotechnik Metropolregion Rhein-Main",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/528534"
+ },
  "88779d99b0940f0e": {
   "baseline": true,
   "company": "Ergon",
@@ -34130,22 +34707,6 @@
   "status": "offen",
   "title": "Entwicklungsingenieur Konstruktion (m/w/d)",
   "url": "https://embex-engineering.softgarden.io/job/69254312/Entwicklungsingenieur-Konstruktion-m-w-d-?jobDbPVId=292936587&l=de"
- },
- "88908db98f678c0f": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Aushilfe Oracle Datenbankadministration (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11034/?keyword=Test"
  },
  "8895bfde35e08e7d": {
   "baseline": true,
@@ -34686,6 +35247,16 @@
   "status": "offen",
   "title": "Einsatzleiter :in Intervention / Feuerwehr BLS",
   "url": "https://jobs.bls.ch/offene-stellen/einsatzleiter-in-intervention-feuerwehr-bls/3cddb154-3e16-4106-a25c-f8641910a7ca"
+ },
+ "8a83d0a27d2ef1f8": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "DFMA Project Manager (w/m/d) Design for Manufacturing and Automation",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/513713"
  },
  "8aafdc6ff7fd2caa": {
   "baseline": true,
@@ -35282,7 +35853,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Lead Incentive Compensation Analyst",
@@ -35433,7 +36004,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Test‑ und Verifikationsingenieur Hochfrequenztechnik / Flugfunk (m/w/d)",
@@ -35477,6 +36048,22 @@
   "status": "offen",
   "title": "Senior Consultant Microsoft Dynamics 365 Customer Insights (all genders) NW",
   "url": "https://jobs.adesso-group.com/job/Aachen-Senior-Consultant-Microsoft-Dynamics-365-Customer-Insights-%28all-genders%29-NW-52070/934273155/"
+ },
+ "8ddcd8b6e211e91e": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Freiburg im Breisgau , Baden-Wuerttemberg , Germany",
+  "status": "offen",
+  "title": "Projektleiter (w/m/d) Brandmelde- und Sicherheitstechnik im Raum Ortenau & Schwarzwald-Baar-Kreis",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/518259"
  },
  "8dfbf52944408735": {
   "baseline": true,
@@ -35567,7 +36154,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Prüfingenieur (f/m/d) EMV Type Test / Conducted EMC",
@@ -35788,7 +36375,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Specialized Account Executive (m/w/d) - Simulation Software",
@@ -36084,11 +36671,27 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Staff Software Engineer / Tech Lead – Semantic & Knowledge Engineering (f/m/d)",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533769"
+ },
+ "907d76c612c3aaf4": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Unterstützung DV-Organisation & Prozessrealisierung (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11004/"
  },
  "908b8452b8f4968d": {
   "baseline": true,
@@ -36323,7 +36926,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Projektleitung (w/m/d) für Anlagen der elektrischen Energieversorgung von DataCentern",
@@ -36344,6 +36947,22 @@
   "status": "offen",
   "title": "Systems Engineer – Virtualization & Citrix (m/w/d)",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebot/systems-engineer-virtualization-citrix-m-w-d-69408878/"
+ },
+ "915542e253e40d96": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Mitarbeiter Datenpflege und -verwaltung der Schadenpartner:innen (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10999/"
  },
  "91591a3e1cd7f100": {
   "baseline": true,
@@ -36473,7 +37092,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Braunschweig , Niedersachsen , Germany",
   "status": "offen",
   "title": "Systemadministrator (m/w/d) Leittechnik",
@@ -36580,22 +37199,6 @@
   "status": "offen",
   "title": "Entwicklungsingenieur (m/w/d) Elektronik für Luftfahrtsysteme",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/entwicklungsingenieur-m-w-d-elektronik-fuer-luftfahrtsysteme"
- },
- "9213b2147bc7373c": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Spezialist UX Designer (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10925/?keyword=Test"
  },
  "921bc180aba99044": {
   "baseline": true,
@@ -36825,6 +37428,22 @@
   "title": "Team Leader Battery Maintenance Engineering",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/engineering/team-leader-battery-maintenance-engineering/a7bd8bd7-fdac-44ca-a30a-2e02a8772c33"
  },
+ "932f969ce8caf19c": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Product Manager Software für SIGINT/EW Systeme (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/product-manager-software-fuer-sigint-ew-systeme-m-w-d_251563-1734464.html"
+ },
  "933f3d3b1b1a0557": {
   "baseline": true,
   "company": "adesso",
@@ -36861,7 +37480,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Hardware Test & Certification Engineer (m/w/d) Airborne Secure Communications",
@@ -36960,7 +37579,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systemingenieur (m/w/d) für Signalerfassungssysteme",
@@ -37013,6 +37632,22 @@
   "status": "offen",
   "title": "Senior IT Expert Einsatznahe IT-Schwerpunkt Nutzerservices im Bereich Führungsinformationssysteme (m/w/d)",
   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-it-expert-einsatznahe-it-schwerpunkt-nutzerservices-im-bereich-fuhrungsinformationssysteme-m-w-d-70955?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
+ },
+ "93c005ae78cb8cf8": {
+  "baseline": false,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "AI Search & SEO Manager mit Schwerpunkt SEO & Generative Engine Optimization (GEO) (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11006/"
  },
  "93cc52674eefeeed": {
   "baseline": true,
@@ -37367,7 +38002,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Inbetriebsetzungsspezialist (w/m/d) Sicherheitstechnik/ Digitalisierung",
@@ -37454,7 +38089,7 @@
    "versuche": 2
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Engineer Hardware-Verifikation und Testarchitektur (m/w/d)",
@@ -37834,7 +38469,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Hannover , Niedersachsen , Germany",
   "status": "offen",
   "title": "Product Owner (f/m/d)",
@@ -38043,6 +38678,22 @@
   "title": "Vertriebsmitarbeiter Sauerstofftherapie im Außendienst (m/w/d) für das Vertriebsgebiet Sachsen",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebote/vertriebsmitarbeiter-sauerstofftherapie-im-aussendienst-mw-de-j1706.html"
  },
+ "97d374731d34921c": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Nuremberg , Bayern , Germany",
+  "status": "offen",
+  "title": "Hardwareentwickler (w/m/d) elektronische Steuerungsbaugruppen",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/526433"
+ },
  "97edf76c7d09b694": {
   "baseline": true,
   "company": "Omterra",
@@ -38089,22 +38740,6 @@
   "status": "offen",
   "title": "Kunststoff-/Kautschuktechnologe (m/w/d) Formteile oder Halbzeuge",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebot/kunststoff-kautschuktechnologe-m-w-d-formteile-oder-halbzeuge-68035992/"
- },
- "98484524f59a5267": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Key User Financial Solutions (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10922/?keyword=Test"
  },
  "984ac872658b2ad5": {
   "baseline": true,
@@ -38309,6 +38944,7 @@
   "baseline": false,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "87.700–113.150 €",
   "last_seen": "2026-12-26",
   "location": "bundesweit",
   "status": "offen",
@@ -38539,7 +39175,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "eCommerce Domain Architect (f/m/d)",
@@ -38655,7 +39291,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Leipzig , Sachsen , Germany",
   "status": "offen",
   "title": "Senior Fullstack Developer (w/m/d) Java, Spring Boot, Angular, Kotlin",
@@ -39159,6 +39795,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, Bonn, Frankfurt, Leipzig, München oder Nürnberg, alternativ bundesweit an einem unserer BWI-Standorte",
   "status": "offen",
@@ -39443,7 +40080,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Braunschweig , Niedersachsen , Germany",
   "status": "offen",
   "title": "R&D Project Manager (w/m/d) Schieneninfrastruktur / Signaltechnik",
@@ -39536,7 +40173,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior DevOps Engineer (f/m/d)",
@@ -39592,6 +40229,7 @@
   "baseline": true,
   "company": "Valentum Engineering",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "54.000–75.000 €",
   "last_seen": "2026-12-26",
   "location": "Schleswig-Holstein | Kiel | Experten",
   "status": "offen",
@@ -39635,7 +40273,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Projektleiter:in Planung und Bauausführung für Bahnhofsprojekte",
@@ -39751,7 +40389,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "Head (f/m/d) Global Quality Management for Sales Verticals and Services",
@@ -39830,7 +40468,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "(Junior) Projektleiter:in Hochbau",
@@ -40063,7 +40701,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Senior Backend Engineer – Context Retrieval & Serving (f/m/d)",
@@ -40251,7 +40889,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Solution Architect (w/m/d) EPM / Pigment",
@@ -40461,7 +41099,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Engineer für die Einrüstung taktischer Kommunikation in Fahrzeuge (m/w/d)",
@@ -40839,11 +41477,12 @@
  },
  "a491770ede2de3c4": {
   "baseline": true,
+  "closed_at": "2026-12-29",
   "company": "Siemens",
   "first_seen": "2026-12-26",
   "last_seen": "2026-12-26",
   "location": "Mehrere Standorte",
-  "status": "offen",
+  "status": "geschlossen",
   "title": "Senior Software Engineer – Data Infrastructure (f/m/d)",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/534050"
  },
@@ -41047,6 +41686,16 @@
   "status": "offen",
   "title": "Technicus Operations BritNed",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=4884989&jobId=118685"
+ },
+ "a5d20e121372848c": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Projektleiter (w/m/d) Gebäudeautomation und Sicherheitstechnik",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531286"
  },
  "a5e5ec0dbc46fa9c": {
   "baseline": true,
@@ -41434,7 +42083,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Elektroniker für Geräte und Systeme im Bereich taktische Funkkommunikation (m/w/d)",
@@ -41795,6 +42444,16 @@
   "title": "Aluminiumschweisser:in",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/produktion/aluminiumschweisser-in/35d9d0c5-5ef3-41fb-b333-58388a12bfe4"
  },
+ "a93b82aec52b46cf": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Applikations-Ingenieur CFD / Presales Solution Consultant (m/w/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/532048"
+ },
  "a93fb4cdac541e66": {
   "baseline": true,
   "company": "SPL Powerlines",
@@ -41922,6 +42581,22 @@
   "status": "offen",
   "title": "Commercial Project Manager (w/m/d)- Sales & Order Execution",
   "url": "https://jobs.omterra.com/de_DE/jobs/FolderDetail/Commercial-Project-Manager-w-m-d-Sales-Order-Execution/309322"
+ },
+ "a9b1754fdbdf092b": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Programm-Manager Machine Learning & AI (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10962/"
  },
  "a9ce02e8fffef504": {
   "baseline": true,
@@ -42069,7 +42744,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Architect Sichere Kommunikation (m/w/d)",
@@ -42131,7 +42806,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Test Engineer Java (m/w/d)",
@@ -42170,6 +42845,22 @@
   "title": "Naturwissenschaftler (m/w/d) für die Technische Koordination von komplexen Software-Projekten",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/naturwissenschaftler-m-w-d-fuer-die-technische-koordination-von-komplexen-software-projekten"
  },
+ "aab0bff71787492d": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Project Manager Mobile Phone Monitoring (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/project-manager-mobile-phone-monitoring-m-w-d_251563-1652226.html"
+ },
  "aaccc379f44bb287": {
   "baseline": true,
   "company": "PPI",
@@ -42199,7 +42890,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Configuration Manager (m/w/d) für Geräte und Systeme",
@@ -42225,6 +42916,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "in Bonn, München oder Schwielowsee",
   "status": "offen",
@@ -42315,7 +43007,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Projektleiter (m/w/d) für den Bereich SCM-Projektmanagement",
@@ -42351,7 +43043,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Projektsteuerer S-Bahnausbau Nordbayern (w/m/d)",
@@ -42399,7 +43091,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Director System Realisation (m/w/d)",
@@ -42708,7 +43400,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Product Owner Workflow & Business Processes (m/w/d)",
@@ -42786,7 +43478,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "HF-Entwicklungsingenieur (m/w/d) Mikrowellen & Funkkommunikationssysteme",
@@ -43127,7 +43819,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Enterprise Account Leader (w/m/d) Pharma & CPG",
@@ -43169,7 +43861,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Engineer Plattformbetriebssysteme(w/m/d)",
@@ -43480,7 +44172,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Systemarchitekt Führungsfunk / Technical Design Authority (m/w/d)",
@@ -43646,7 +44338,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Vice President Land Systems (m/w/d)",
@@ -43724,7 +44416,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Krefeld , Nordrhein-Westfalen , Germany",
   "status": "offen",
   "title": "Systemingenieur (w/m/d) Antennensysteme / Elektrische Leitungsverlegung",
@@ -43798,24 +44490,6 @@
   "title": "Adviseur aankoopbeleid woningen",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=5209732&jobId=119273"
  },
- "b08e9b3ae759269f": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 1,
-   "hits": [
-    "anforderungsmanagement"
-   ],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Product Owner HR-Systems & AI -Transformation (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11027/?keyword=Product+Owner"
- },
  "b0a7aeef792add0f": {
   "baseline": true,
   "company": "Siemens",
@@ -43826,7 +44500,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "Supply Chain Logistics - Professional (w/m/d)",
@@ -44309,7 +44983,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Hanover , Niedersachsen , Germany",
   "status": "offen",
   "title": "Product Manager (f/m/d)",
@@ -44511,7 +45185,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "EMV- und TEMPEST-Entwicklungsingenieur (m/w/d) für den Bereich Systemdienstleistung",
@@ -44685,7 +45359,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Strategischer Einkäufer (w/m/d) Materialfeld Electronics",
@@ -44743,7 +45417,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Quality Manager (m/w/d) für Kundenprojekte",
@@ -44910,7 +45584,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Systemintegrator für taktische Funkgeräte & Secure Communications (m/w/d)",
@@ -44926,7 +45600,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Senior Software Engineer – Data Infrastructure (f/m/d)",
@@ -45050,7 +45724,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Leiter:in Bauüberwachung",
@@ -45132,7 +45806,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Inbetriebsetzungsspezialist (w/m/d) für Schutztechnik in der Energieversorgung",
@@ -45148,7 +45822,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Bamberg, Deutschland",
   "status": "offen",
   "title": "Meister:in / Techniker:in als Fachbauüberwacher:in Elektrotechnik",
@@ -45487,7 +46161,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Berlin, Nordrhein-Westfalen, Bayern, Niedersachsen , Germany",
   "status": "offen",
   "title": "Global Manufacturing Lean & Digitalization Expert (f/m/d)",
@@ -45701,7 +46375,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "(Junior) Ingenieur:in Hydrogeologie / Wasserwirtschaft (w/m/d)",
@@ -45740,6 +46414,22 @@
   "title": "Indirect Procurement Buyer / Specialist (f/m/d)",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072489101"
  },
+ "b8da3ee1cd22ade8": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "SEA Manager (w/m/d) – Performance Marketing & Search",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10810/"
+ },
  "b8e239f81cbda5af": {
   "baseline": true,
   "company": "Diehl",
@@ -45766,7 +46456,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Antenna Systems Engineer (m/w/d) Space",
@@ -46049,22 +46739,6 @@
   "status": "offen",
   "title": "Supply Chain & Logistics Specialist (m/f/d)",
   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5004882101"
- },
- "b9f6e96709284f59": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "ausbildung"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Unterstützung DV-Organisation & Prozessrealisierung (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11004/?keyword=Test"
  },
  "ba02d82a3ed666b9": {
   "baseline": true,
@@ -46639,7 +47313,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Initiativbewerbung als Systemingenieur (m/w/d)",
@@ -46667,11 +47341,12 @@
  },
  "bc1ca71bd80704ab": {
   "baseline": true,
+  "closed_at": "2026-12-29",
   "company": "Siemens",
   "first_seen": "2026-12-26",
   "last_seen": "2026-12-26",
   "location": "Mehrere Standorte",
-  "status": "offen",
+  "status": "geschlossen",
   "title": "Doktorand (m/w/d) Quantenbasierte Optimierung für industrielle Produktionsplanung",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531547"
  },
@@ -46679,6 +47354,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "in Bonn.",
   "status": "offen",
@@ -46695,7 +47371,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "IT Security Systems Engineer Radio Monitoring (m/f/x)",
@@ -46826,7 +47502,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Krefeld , Nordrhein-Westfalen , Germany",
   "status": "offen",
   "title": "System Ingenieur (w/m/d) Sitze für Hochgeschwindigkeitszüge",
@@ -47217,6 +47893,7 @@
   "baseline": false,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "bundesweit",
   "status": "offen",
@@ -47466,6 +48143,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, Köln, München oder Nürnberg",
   "status": "offen",
@@ -47555,6 +48233,22 @@
   "status": "offen",
   "title": "Fabrication Finisher",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/produktion/fabrication-finisher/1de16083-243f-42ce-b1e6-c032c14e61b7"
+ },
+ "bf4abc881ee36aef": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "(Senior) Frontend Entwickler Angular und Cloud (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11025/"
  },
  "bf4c411306510105": {
   "baseline": true,
@@ -47807,6 +48501,16 @@
   "status": "offen",
   "title": "Software Engineer (m/f/d)",
   "url": "https://adtran.wd3.myworkdayjobs.com/de-DE/ADTRAN/job/Meiningen-Germany/Software-Engineer--m-f-d-_R005764"
+ },
+ "c07dd482f809bc57": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Projektleiter (w/m/d) Gebäudeautomation und Sicherheitstechnik",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531261"
  },
  "c08083d09d9e6875": {
   "baseline": true,
@@ -48134,22 +48838,6 @@
   "title": "Senior Consultant ITSM Prozessberatung (m/w/d)",
   "url": "https://www.bwi.de/karriere/stellenangebote/job/senior-consultant-itsm-prozessberatung-m-w-d-68272?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
  },
- "c1fcce6e593d71de": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Frontend Developer (w/m/d) – Angular, TypeScript & JavaScript",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10865/?keyword=Release"
- },
  "c20be652f2e28b44": {
   "baseline": true,
   "company": "Endress+Hauser",
@@ -48176,7 +48864,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior Engineer Plattformbetriebssysteme (w/m/d)",
@@ -48244,7 +48932,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "Automatisierungsingenieur / System-Ingenieur (w/m/d) Fahrzeugsteuerung für Hochgeschwindigkeitszüge",
@@ -48644,6 +49332,22 @@
   "title": "Applikations-/Supportspezialist:in (m/w/d)",
   "url": "https://www.a-eberle.de/stellenangebote/applikations-supportspezialistin-im-bereich-power-quality-m-w-d/"
  },
+ "c3d0425fa230a5b4": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Senior Project Manager Tools & Framework (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/senior-project-manager-tools-framework-m-w-d_251563-1722821.html"
+ },
  "c3db266ae8822eb0": {
   "baseline": true,
   "company": "Stadler",
@@ -48732,7 +49436,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Initiativbewerbung als Systemingenieur (m/w/d) Kundenprojekte",
@@ -48794,7 +49498,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Head of Sales Performance Management Solution Architecture",
@@ -48893,7 +49597,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Goettingen , Niedersachsen , Germany",
   "status": "offen",
   "title": "Elektroniker für Gefahrenmeldeanlagen (w/m/d)",
@@ -49120,7 +49824,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Waltershausen , Thueringen , Germany",
   "status": "offen",
   "title": "Projektleitung (w/m/d) Rail Solutions",
@@ -49565,6 +50269,24 @@
   "title": "Category Manager",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=5384868&jobId=119536"
  },
+ "c7abec3cebe22bc6": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 1,
+   "hits": [
+    "scrum"
+   ],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "Senior Software Integration Engineer (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533710"
+ },
  "c7bf8ca7e9a9e4df": {
   "baseline": true,
   "company": "Isar Aerospace",
@@ -49880,6 +50602,22 @@
   "title": "Architect Microsoft Security (all genders) NW",
   "url": "https://jobs.adesso-group.com/job/Aachen-Architect-Microsoft-Security-%28all-genders%29-NW-52070/934281555/"
  },
+ "c83e9e36313cd362": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Test Automation Strategy Engineer (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10670/"
+ },
  "c881088849a34e0f": {
   "baseline": true,
   "company": "Stadler",
@@ -50016,7 +50754,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Elektroingenieur (w/m/d) Prüfplanung",
@@ -50084,7 +50822,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Sales Initiative Project Lead (m/f/d)",
@@ -50532,6 +51270,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "Bevorzugt an unseren Großstandorten: Berlin, Bonn, Frankfurt a.M., München und zusätzlich an allen bundesweit verteilten BWI-Standorten",
   "status": "offen",
@@ -50814,7 +51553,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Initiativbewerbung als Projektleiter (m/w/d) für kundenspezifische Systemlösungen",
@@ -50906,7 +51645,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior SW Systems Architect (m/w/d)",
@@ -51107,6 +51846,22 @@
   "title": "Langenhagen Kfz Mechatroniker (mwd) am Standort Hannover Langenhagen",
   "url": "https://jobs.man.eu/job/Hannover-Langenhagen-Kfz-Mechatroniker-%28mwd%29-am-Standort-Hannover-Langenhagen-30853/1379814333/"
  },
+ "cd0aa5bef7b497fd": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Mitarbeiter DV-Organisation & Prozessrealisierung (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11000/"
+ },
  "cd101acc5d323a68": {
   "baseline": true,
   "company": "KAESER Kompressoren",
@@ -51169,7 +51924,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior DFT Consultant (Tessent) (f/m/d)",
@@ -51205,6 +51960,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "bundesweit an einem unserer BWI Standorte.",
   "status": "offen",
@@ -51279,7 +52035,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Senior Software Engineer – Distributed Data & Retrieval Systems (f/m/d)",
@@ -51295,33 +52051,17 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "(Senior) Projektleiter:in Instandhaltung",
   "url": "https://db.jobs/de-de/Suche/-Senior-Projektleiter-in-Instandhaltung-13990112?jobId=634396"
  },
- "cdaf0063c163cfb5": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Frontend Developer (w/m/d) – Angular, TypeScript & JavaScript",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10865/?keyword=Test"
- },
  "cdc3900db666fc7b": {
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Sales Trainer (w/m/d) Building Technologies",
@@ -51395,7 +52135,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Saarbruecken , Saarland , Germany",
   "status": "offen",
   "title": "Projektmanager (w/m/d) Sicherheitstechnik",
@@ -51592,6 +52332,22 @@
   "status": "offen",
   "title": "Patientenbetreuung im Innendienst (m/w/d)",
   "url": "https://loewensteinmedical.com/de-de/karriere/stellenangebote/patientenbetreuung-im-innendienst-mwd-de-j880.html"
+ },
+ "cedcc022a42125da": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "IT/OT System Architect (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533712"
  },
  "cee696bebdc6e955": {
   "baseline": true,
@@ -51807,7 +52563,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Projektleiter:in Angebotsmanagement",
@@ -51909,7 +52665,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Authority Process and Operator Interface Lead (w/m/d)",
@@ -51989,7 +52745,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Fachplaner:in Oberbau",
@@ -52013,6 +52769,7 @@
  },
  "d05b971abc09d815": {
   "baseline": true,
+  "closed_at": "2026-12-29",
   "company": "Siemens",
   "desc": {
    "bonus": 0,
@@ -52023,7 +52780,7 @@
   "first_seen": "2026-12-26",
   "last_seen": "2026-12-26",
   "location": "Erlangen , Bayern , Germany",
-  "status": "offen",
+  "status": "geschlossen",
   "title": "Gestalte deine Zukunft im Siemens Graduate Program Deutschland für Siemens Digital Industries Automation - Services oder Projects & Services Execution (w/m/d)",
   "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/528002"
  },
@@ -52255,6 +53012,22 @@
   "status": "offen",
   "title": "Project Planner",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=5179995&jobId=119226"
+ },
+ "d13feff72f3d1b78": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Senior Technical Product Owner – Digitale Services (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11016/"
  },
  "d14132f6c6aadc7a": {
   "baseline": true,
@@ -52735,6 +53508,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, Frankfurt, München, Nürnberg oder Rheinbach",
   "status": "offen",
@@ -52755,7 +53529,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Senior Electrical Engineer (w/m/d) - Elektroplanung",
@@ -52966,7 +53740,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Test Engineer Air Defense Communications (m/w/d)",
@@ -53163,22 +53937,6 @@
   "title": "Energy System Scenario Developer",
   "url": "https://careers.tennet.eu/de_DE/careers/JobDetail?entityId=5221357&jobId=119298"
  },
- "d41804e3cf48eb0e": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": "ausbildung"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Mitarbeiter DV-Organisation & Prozessrealisierung (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11000/?keyword=Test"
- },
  "d41a1cc5952f5dcf": {
   "baseline": true,
   "company": "OHB",
@@ -53188,6 +53946,22 @@
   "status": "offen",
   "title": "Industriekauffrau/-mann für Versicherungen (m/w/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8896?c=career-ohb&lang=de-DE"
+ },
+ "d429435560a613d1": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Spezialist UX Designer (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10925/"
  },
  "d431d37a58036224": {
   "baseline": true,
@@ -53371,7 +54145,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Global Commodity Manager (w/m/d) Software",
@@ -54255,7 +55029,7 @@
    "profil": "ausbildung"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Systeminbetriebsetzer (w/m/d) in Gebäudetechnik für Mess-, Steuer- und Regelungstechnik",
@@ -54276,6 +55050,22 @@
   "status": "offen",
   "title": "Service Coordinator & Supervisor (m/w/d)",
   "url": "https://www.bwi.de/karriere/stellenangebote/job/service-coordinator-supervisor-m-w-d-71615?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
+ },
+ "d925d022daa34d26": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Qual. Fachkraft Wareneingangsqualität (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/qual-fachkraft-wareneingangsqualitaet-m-w-d_251563-1733313.html"
  },
  "d92825c217222cc0": {
   "baseline": true,
@@ -54314,7 +55104,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "XPS Leadership Program 2026/2027",
@@ -54402,6 +55192,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Frankfurt, Hamburg, München, Nürnberg, Ulm, Berlin, Bonn, Leipzig",
   "status": "offen",
@@ -54487,7 +55278,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Consultant in Agentic & Artificial Intelligence (f/m/d)",
@@ -54581,6 +55372,25 @@
   "title": "Team Assistenz (w/m/d) in Teilzeit",
   "url": "https://jobs.hensoldt.net/job/Taufkirchen-Team-Assistenz-%28wmd%29-in-Teilzeit-82024/1378818155/"
  },
+ "da2b2f854aa2ab3e": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 3,
+   "hits": [
+    "backlog",
+    "user stor"
+   ],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Product Manager (w/m/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/product-manager-w-m-d_251563-1726977.html"
+ },
  "da315f504629acf8": {
   "baseline": true,
   "company": "Akros",
@@ -54640,6 +55450,22 @@
   "status": "offen",
   "title": "Systemingenieur Antriebstechnik (w/m/d)",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/engineering/systemingenieur-antriebstechnik-w-m-d/1bbb81d8-09c1-4c3e-a53c-90bc4312a1f7"
+ },
+ "da6432c5969f5b65": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Frontend Developer (w/m/d) – Angular, TypeScript & JavaScript",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10865/"
  },
  "da977aa6f390274c": {
   "baseline": true,
@@ -54928,6 +55754,16 @@
   "title": "Senior .Net Engineer",
   "url": "https://career.ti8m.com/offene-stellen/senior-net-engineer/51c394fb-921e-47df-a3ba-05ea340c7810"
  },
+ "dbb4417381af9afb": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Frankfurt am Main , Hessen , Germany",
+  "status": "offen",
+  "title": "Launch Manager (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531057"
+ },
  "dbc11a28ec470fed": {
   "baseline": true,
   "company": "adesso",
@@ -55091,7 +55927,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Product Owner Secure Radio Management Software (m/w/d)",
@@ -55123,6 +55959,22 @@
   "title": "Process Improvement Coordinator for Aftersales",
   "url": "https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Lisbon-Airbus-Portugal/Process-Improvement-Coordinator-for-Aftersales_JR10456604-1"
  },
+ "dc861d656f717168": {
+  "baseline": false,
+  "company": "Rohde & Schwarz",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "",
+  "status": "offen",
+  "title": "Product Manager Technical Sales HF Bedrohungssimulation (m/w/d)",
+  "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/product-manager-technical-sales-hf-bedrohungssimulation-m-w-d_251563-1721984.html"
+ },
  "dc8e3f5d62fe2eea": {
   "baseline": true,
   "company": "Saab Deutschland",
@@ -55139,17 +55991,7 @@
   "title": "Techniker / Ingenieur Tuner Production (m/w/d)",
   "url": "https://www.saab.com/career/job-opportunities/techniker--ingenieur-tuner-production-mwd1"
  },
- "dc9bc19958e8a4db": {
-  "baseline": true,
-  "company": "BWI",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "in Aurich, Leer oder Schortens",
-  "status": "offen",
-  "title": "Lead Service Technician – Fertigung verlegefähiger Rechenzentren (m/w/d)",
-  "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-service-technician-fertigung-verlegefahiger-rechenzentren-m-w-d-71207?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
- },
- "dca625fa9dde21ee": {
+ "dc97b32a49e57a96": {
   "baseline": true,
   "company": "HUK-COBURG",
   "desc": {
@@ -55159,11 +56001,21 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Coburg, Bayern, Deutschland",
   "status": "offen",
   "title": "Expert HR-Controlling (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10910/?keyword=Test"
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10910/"
+ },
+ "dc9bc19958e8a4db": {
+  "baseline": true,
+  "company": "BWI",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "location": "in Aurich, Leer oder Schortens",
+  "status": "offen",
+  "title": "Lead Service Technician – Fertigung verlegefähiger Rechenzentren (m/w/d)",
+  "url": "https://www.bwi.de/karriere/stellenangebote/job/lead-service-technician-fertigung-verlegefahiger-rechenzentren-m-w-d-71207?tx_bwi_jobshow%5Bexternal%5D=0&cHash=54b6a56ae950568af307997bbe04969d"
  },
  "dcb52cbca8ea7c10": {
   "baseline": true,
@@ -55308,7 +56160,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Prüfingenieur:in für Gleisgeometrie",
@@ -55365,7 +56217,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Rostock , Mecklenburg-Vorpommern , Germany",
   "status": "offen",
   "title": "Projektleiter Gebäudeautomation (w/m/d)",
@@ -55413,6 +56265,16 @@
   "title": "Montagefachkraft im Bereich Service (zivilie Montage) (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/montagefachkraft-im-bereich-service-zivilie-montage-m-w-d"
  },
+ "dde1c549843f841e": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Global Commodity Manager/Alliance Manager (w/m/d) Alliance Sourcing",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531931"
+ },
  "ddec00b42d0aee12": {
   "baseline": true,
   "company": "MAN Truck & Bus",
@@ -55427,7 +56289,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "SAP Solution Architect (w/m/d) MM / S/4HANA",
@@ -55535,6 +56397,22 @@
   "status": "offen",
   "title": "(Senior) Business Application Engineer – Polarion ALM",
   "url": "https://jobs.smartrecruiters.com/Brainlab/744000154452869"
+ },
+ "de4a20e8730fcbf8": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Hamburg , Hamburg , Germany",
+  "status": "offen",
+  "title": "IT-Security Engineer – Mobile Ticketing (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/532819"
  },
  "de54fc3344a9774f": {
   "baseline": true,
@@ -55670,7 +56548,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Krefeld , Nordrhein-Westfalen , Germany",
   "status": "offen",
   "title": "Senior Design, Test and Validation Engineer HVAC (w/m/d)",
@@ -55747,6 +56625,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "in Bonn",
   "status": "offen",
@@ -55857,6 +56736,7 @@
   "baseline": false,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "bundesweit",
   "status": "offen",
@@ -55872,6 +56752,22 @@
   "status": "offen",
   "title": "Mitarbeiter*in Operative Logistik (m/w/d)",
   "url": "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8861?c=career-ohb&lang=de-DE"
+ },
+ "df7792ebd3ece992": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Erlangen , Bayern , Germany",
+  "status": "offen",
+  "title": "Cyber Security Architect (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/533715"
  },
  "df78830536812cb8": {
   "baseline": true,
@@ -56023,7 +56919,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior Cost and Value Engineer (w/m/d) for Value Management in Product and Software Business",
@@ -56122,7 +57018,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Radiofrequency Systems Engineer (w/m/d)",
@@ -56425,11 +57321,21 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland",
   "status": "offen",
   "title": "Projektleiter:in TGA",
   "url": "https://db.jobs/de-de/Suche/Projektleiter-in-TGA-14033946?jobId=636657"
+ },
+ "e123fd76d2a00b03": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Projektleiter/Bauingenieur (w/m/d) im Stahlbau",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529803"
  },
  "e130d42eb1b6a35a": {
   "baseline": true,
@@ -56561,6 +57467,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Bonn, Frankfurt am Main oder Nürnberg, alternativ bundesweit an einem unserer BWI Standorte",
   "status": "offen",
@@ -56597,7 +57504,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior System Architekt (w/m/d) Odometrie",
@@ -56712,7 +57619,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Elektrotechnik Ingenieur (w/m/d) für Inbetriebnahmen in der Energieversorgung",
@@ -57363,6 +58270,7 @@
   "baseline": true,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "bundesweit an einem unserer BWI-Standorte",
   "status": "offen",
@@ -57539,6 +58447,16 @@
   "title": "Elektroniker (m/w/d) - Reparatur Fertigung",
   "url": "https://jobs.scanlab.de/jobportal/scanlab/viewAusschreibung/2026-090.html"
  },
+ "e5d428481b0aa70f": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Director Renewal & Hub Sales DACH (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530890"
+ },
  "e5d8fa3309d00315": {
   "baseline": true,
   "company": "RZB Leuchten",
@@ -57559,7 +58477,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior Application Engineer (DFT) - f/m/d",
@@ -57633,7 +58551,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Radio-Frequency System Engineer (m/w/d)",
@@ -57874,7 +58792,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Senior Hardwareentwickler (w/m/d) Elektronik",
@@ -57926,7 +58844,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, München, Deutschland (Hybrides Arbeiten)",
   "status": "offen",
   "title": "Projektleiter:in Spezialist:in Infrastruktur",
@@ -58019,22 +58937,6 @@
   "status": "offen",
   "title": "Sachverständige*r Food Contact Materials (w/m/d)",
   "url": "https://jobs.tuv.com/de/job/Sachverstaendiger-Food-Contact-Materials-w_m_d-Nuernberg/22641"
- },
- "e76b8fbed85e8e57": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 0,
-   "hits": [],
-   "ok": true,
-   "profil": ""
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "Backend Entwickler (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10900/?keyword=Test"
  },
  "e77124987619017b": {
   "baseline": true,
@@ -58150,7 +59052,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Senior System Test Engineer (m/w/d)",
@@ -58226,7 +59128,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Key-User Lagerleitstand (w/m/d)",
@@ -58347,7 +59249,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Software- und Systementwickler (w/m/d)",
@@ -58419,7 +59321,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Embedded Softwareentwickler (w/m/d) für autonomes und fahrerloses Fahren",
@@ -58582,7 +59484,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Bruckmuehl , Bayern , Germany",
   "status": "offen",
   "title": "PCB Layout Engineer",
@@ -59094,7 +59996,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Agile Tranformation Manager (f/m/d)",
@@ -59327,7 +60229,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "IT-Systemtechniker (w/m/d) Bahnautomatisierung und Netzwerke",
@@ -59507,7 +60409,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Vice President Maritime Systems (m/w/d)",
@@ -59681,7 +60583,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Projektleitung (w/m/d) für Großprojekte in der Gebäudesicherheitstechnik",
@@ -59752,6 +60654,22 @@
   "status": "offen",
   "title": "Elektroniker Betriebtechnik Medizintechnik (m/w/d)",
   "url": "https://www.raumedic.com/de/karriere/stelle/elektroniker-betriebtechnik-medizintechnik-m-w-d"
+ },
+ "edfe3483a4918d96": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "ausbildung"
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Munich , Bayern , Germany",
+  "status": "offen",
+  "title": "Assist Line Manager Wareneingang (w/m/d)",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529033"
  },
  "ee00d02e96ccec28": {
   "baseline": true,
@@ -59836,6 +60754,16 @@
   "status": "offen",
   "title": "Senior .NET Architect",
   "url": "https://career.ti8m.com/offene-stellen/senior-net-architect/bafa6c48-f8b4-4f30-816f-557abb2fa673"
+ },
+ "ee5182db6ea30f70": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "Technischer Vertriebsmitarbeiter (w/m/d) für Angebotserstellung MSR /Gebäudeautomation",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531877"
  },
  "ee6d2cf8cecb2861": {
   "baseline": true,
@@ -60331,7 +61259,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Projektingenieur:in Leit- und Sicherungstechnik VDE 8.1 / Korridor Strecke Würzburg",
@@ -60540,6 +61468,22 @@
   "title": "MTRA m/w/d im Softwaretest und Systemtest",
   "url": "https://www.seppmed.de/karriere/jobs/mtra-mwd--im-softwaretest-und-systemtest/"
  },
+ "f09fffc088b4553f": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": "studium"
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "(Senior) Frontend Entwickler Angular (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/10866/"
+ },
  "f0a8477b576e4a49": {
   "baseline": false,
   "company": "FLYERALARM",
@@ -60581,7 +61525,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Senior Cybersecurity Risk Manager – Product Security & DevSecOps (f/m/d)",
@@ -60607,7 +61551,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Nürnberg, Deutschland",
   "status": "offen",
   "title": "Projektleiter:in Telekommunikation und Elektrotechnik an Bahnhöfen",
@@ -60869,7 +61813,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Frankfurt am Main , Hessen , Germany",
   "status": "offen",
   "title": "Prüfingenieur Elektrotechnik (w/m/d) Versuchsfeld",
@@ -60912,7 +61856,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Projektmanager Global Order Management - internationale Kundenprojekte (m/w/d)",
@@ -61121,7 +62065,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Stuttgart , Baden-Wuerttemberg , Germany",
   "status": "offen",
   "title": "Projektleitung (w/m/d) elektrotechnische Anlagen / TGA",
@@ -61240,7 +62184,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Security Engineer (m/w/d) für sichere Kommunikationssysteme",
@@ -61266,6 +62210,7 @@
   "baseline": false,
   "company": "BWI",
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "71.000–91.650 €",
   "last_seen": "2026-12-26",
   "location": "bundesweit an einem unserer BWI Standorte",
   "status": "offen",
@@ -61452,6 +62397,16 @@
   "title": "Initiativbewerbungen - St. Georgen",
   "url": "https://ebmpapst.csod.com/ux/ats/careersite/4/home/requisition/2236?c=ebmpapst"
  },
+ "f4ea0dc5f47c62d3": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Finance Excellence Program_Associate",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/511814"
+ },
  "f4fddca7f335c4bc": {
   "baseline": true,
   "company": "MicroNova",
@@ -61489,7 +62444,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "System Architekt IP Netze - Funkkommunikationssysteme (m/w/d)",
@@ -61719,7 +62674,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Munich , Bayern , Germany",
   "status": "offen",
   "title": "Principal Platform Architect (f/m/d)",
@@ -61996,6 +62951,22 @@
   "title": "Techniker / Elektroingenieur (m/w/d) Primärtechnik Schaltanlagenbau – bundesweit",
   "url": "https://jobs.powerlines-group.com/Vacancies/1042/Description/1"
  },
+ "f66ca793d7259e56": {
+  "baseline": false,
+  "company": "Siemens",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Munich , Bayern , Germany",
+  "status": "offen",
+  "title": "Sales Support Professional (w/m/d) für Gebäudeautomation bei Smart Buildings",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531530"
+ },
  "f66cfe3bfb64cbf4": {
   "baseline": true,
   "company": "Abraxas",
@@ -62058,7 +63029,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mehrere Standorte",
   "status": "offen",
   "title": "Team Manager Partner Sales Executives (m/w/d)",
@@ -62079,24 +63050,6 @@
   "status": "offen",
   "title": "Musterprüfingenieur für luftgestützte Aufklärung (m/w/d)",
   "url": "https://jobs.hensoldt.net/job/Ulm-Musterpr%C3%BCfingenieur-f%C3%BCr-luftgest%C3%BCtzte-Aufkl%C3%A4rung-%28mwd%29-89077/1369476255/"
- },
- "f6cde56216fa794e": {
-  "baseline": true,
-  "company": "HUK-COBURG",
-  "desc": {
-   "bonus": 1,
-   "hits": [
-    "scrum"
-   ],
-   "ok": true,
-   "profil": "studium"
-  },
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "location": "Coburg, Bayern, Deutschland",
-  "status": "offen",
-  "title": "(Senior) Platform Engineer (w/m/d)",
-  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11028/?keyword=Product+Owner"
  },
  "f6e99ac955a5df33": {
   "baseline": true,
@@ -62308,7 +63261,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Mannheim , Baden-Wuerttemberg , Germany",
   "status": "offen",
   "title": "Projektleiter (w/m/d) Brandmeldetechnik",
@@ -62564,6 +63517,16 @@
   "title": "Lehrling als NutzfahrzeugtechnikerIn mit Systemelektronik (mwd)",
   "url": "https://jobs.man.eu/job/Wien-Lehrling-als-NutzfahrzeugtechnikerIn-mit-Systemelektronik-%28mwd%29-1210/1433235933/"
  },
+ "f8cf5627de2f9c28": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Berlin , Berlin , Germany",
+  "status": "offen",
+  "title": "Team Lead (w/m/d) Offer Engineering",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/531506"
+ },
  "f8d1597463b9f0fd": {
   "baseline": true,
   "company": "TenneT",
@@ -62640,6 +63603,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "51.300–66.200 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, München, Nürnberg oder Rheinbach",
   "status": "offen",
@@ -62842,7 +63806,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Test Engineer (m/w/d)",
@@ -63073,7 +64037,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Elektroniker für Geräte und Systeme im Bereich Kryptogeräte (m/w/d)",
@@ -63163,7 +64127,7 @@
   "baseline": true,
   "company": "Siemens",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Berlin , Berlin , Germany",
   "status": "offen",
   "title": "Quality Manager (w/m/d) Wareneingangsprüfung",
@@ -63502,6 +64466,22 @@
   "status": "offen",
   "title": "Sicherheitsmanager / Security Manager (m/w/d)",
   "url": "https://www.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/sicherheitsmanager-security-manager-m-w-d"
+ },
+ "fc7f0e84fc40491b": {
+  "baseline": true,
+  "company": "HUK-COBURG",
+  "desc": {
+   "bonus": 0,
+   "hits": [],
+   "ok": true,
+   "profil": ""
+  },
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
+  "location": "Coburg, Bayern, Deutschland",
+  "status": "offen",
+  "title": "Prozessverantwortlicher Vertrieb & Data Analytics (w/m/d)",
+  "url": "https://jobs.huk.de/de/sites/HUKCOBURG/job/11012/"
  },
  "fc91e220c6b1aa2a": {
   "baseline": true,
@@ -63967,7 +64947,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Software Architect Test Infrastructure (m/w/d)",
@@ -64030,6 +65010,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
+  "gehalt_anzeige": "57.800–74.600 €",
   "last_seen": "2026-12-26",
   "location": "in Berlin, Bonn, Frankfurt, München, Meckenheim oder Rheinbach",
   "status": "offen",
@@ -64046,7 +65027,7 @@
    "profil": "studium"
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "Erlangen , Bayern , Germany",
   "status": "offen",
   "title": "System-Ingenieur ATP-Systeme (w/m/d)",
@@ -64257,6 +65238,16 @@
   "title": "Technische:r Projektleiter:in ETCS",
   "url": "https://jobs.stadlerrail.ch/offene-stellen/engineering/technische-r-projektleiter-in-etcs/b28afcf8-efcf-4a21-b8de-923ff6cd229c"
  },
+ "ff4e01bb770a988a": {
+  "baseline": false,
+  "company": "Siemens",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "location": "Mehrere Standorte",
+  "status": "offen",
+  "title": "Inbetriebsetzer (w/m/d) Gebäudeautomation",
+  "url": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/522108"
+ },
  "ff66751fa77006bc": {
   "baseline": true,
   "company": "Diehl",
@@ -64374,7 +65365,7 @@
    "profil": ""
   },
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-29",
   "location": "",
   "status": "offen",
   "title": "Product Manager SIGINT/EW Systems (m/w/d)",

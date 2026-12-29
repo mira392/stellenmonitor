@@ -9,6 +9,8 @@ und zeigt die Stellen als Website (GitHub Pages). Läuft kostenlos über GitHub 
 |---|---|
 | `firmen.yml` | Firmenliste als Textdatei (jeder Editor genügt, kein Excel nötig). Einträge mit `aktiv: ja` werden abgerufen. |
 | `config/keywords.yml` | Gewichtete Stichwörter und Schwellen für die Passung (hoch/mittel/niedrig). |
+| `config/synonyme.yml` | Gleichwertige Stellentitel je Rolle (z. B. Softwaretester = Testmanager). Gilt für Passung, Suchfeld der Website und Portal-Links. |
+| `config/gehalt.yml` | Marktspannen fürs Jahresgehalt je Rolle und Land, mit Quelle. Nennt die Anzeige ein Gehalt, hat das Vorrang. |
 | `config/locations.yml` | Zentrum (Bamberg), Umkreis, Wunschstädte, Städteliste mit Koordinaten. |
 | `config/exclusions.yml` | Titelmuster, die ausgeschlossen werden (Werkstudent, Praktikum, ...). |
 

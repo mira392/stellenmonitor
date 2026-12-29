@@ -5,11 +5,20 @@ import hashlib
 import json
 from datetime import date
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+
+def strip_search_term(url: str) -> str:
+    """Entfernt das Suchwort (?keyword=...) aus dem Stellenlink, sonst zählt jede Suche als eigene Stelle."""
+    p = urlsplit(url)
+    query = parse_qsl(p.query, keep_blank_values=True)
+    if not any(k == "keyword" for k, _ in query):
+        return url
+    return urlunsplit(p._replace(query=urlencode([(k, v) for k, v in query if k != "keyword"])))
 
 
 def job_id(company: str, url: str) -> str:
-    p = urlsplit(url)
+    p = urlsplit(strip_search_term(url))
     canon = urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/"), p.query, ""))
     return hashlib.sha1(f"{company.lower()}|{canon}".encode()).hexdigest()[:16]
 

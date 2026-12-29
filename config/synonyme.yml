@@ -1,0 +1,144 @@
+# Gleichwertige Stellentitel je Rolle. Wirkt an drei Stellen:
+#   1. Passung:     Trifft ein Begriff den Titel, zählt die Stelle mindestens "gewicht" Punkte
+#                   (Abzüge aus keywords.yml gelten weiter; 5 = hoch, 1 bis 4 = mittel).
+#   2. Suchfeld der Website: Die Suche nach einem Begriff findet alle Titel derselben Rolle.
+#   3. Portal-Links auf den Regionsseiten: ein Link je Eintrag unter "portal".
+#
+# Schreibweise der Begriffe wie in keywords.yml:
+#   test  Wortanfang     *test  irgendwo im Wort     qa!  ganzes Wort
+# Wortstämme genügen: "*projektmanage" trifft Projektmanager, Projektmanagerin und Projektmanagement.
+# Ein Begriff darf in mehreren Rollen stehen.
+# Nicht betroffen: die Suchworte einzelner Firmen, sie stehen in den Adressen in firmen.yml.
+
+rollen:
+  Softwaretest:
+    gewicht: 5
+    portal: [Softwaretester, Testmanager, Testingenieur, Test Engineer]
+    begriffe:
+      - "*tester"
+      - "*testmanage"
+      - "test manage"
+      - "test-manage"
+      - "*testingenieur"
+      - "test engineer"
+      - "testengineer"
+      - "*testanalyst"
+      - "test analyst"
+      - "*testkoordinat"
+      - "test coordinat"
+      - "test lead"
+      - "*testleit"
+      - "*testspezialist"
+      - "*testautomatisier"
+      - "test automation"
+      - "qa engineer"
+      - "qa manager"
+      - "qa lead"
+
+  Product Owner:
+    gewicht: 5
+    portal: [Product Owner, Produktmanager, Produktverantwortlicher]
+    begriffe:
+      - "product owner"
+      - "productowner"
+      - "product-owner"
+      - "*produktmanage"
+      - "produkt manage"
+      - "product manage"
+      - "productmanage"
+      - "*produktverantwort"
+      - "*produkteigner"
+      - "*produktleit"
+      - "product lead"
+      - "*projektingenieur"      # auf Wunsch auch hier (29.12.2026)
+      - "project engineer"
+
+  Projektleitung:
+    gewicht: 5
+    portal: [Projektleiter, Projektmanager, Projektingenieur, Projektkoordinator, Programm-Manager]
+    begriffe:
+      - "*projektleit"
+      - "*projektmanage"
+      - "projekt manage"
+      - "project manage"
+      - "project lead"
+      - "project coordinat"
+      - "*projektkoordinat"
+      - "*projektverantwort"
+      - "*projektsteuer"
+      - "*projektingenieur"
+      - "project engineer"
+      - "programm-manage"
+      - "programm manage"
+      - "programmmanage"
+      - "program manage"
+      - "programme manage"
+      - "programmleit"
+      - "program lead"
+      - "pmo!"
+
+  Scrum Master:
+    gewicht: 5
+    portal: [Scrum Master]
+    begriffe:
+      - "scrum master"
+      - "scrummaster"
+      - "agile coach"
+      - "agile master"
+      - "release train engineer"
+
+  Release-Management:
+    gewicht: 5
+    portal: [Release Manager]
+    begriffe:
+      - "release manage"
+      - "release-manage"
+      - "releasemanage"
+      - "release engineer"
+      - "releaseingenieur"
+
+  Systems Engineering:
+    gewicht: 5
+    portal: [Systemingenieur, Systems Engineer]
+    begriffe:
+      - "systems engineer"
+      - "system engineer"
+      - "*systemingenieur"
+      - "system-ingenieur"
+      - "system ingenieur"
+      - "mbse!"
+
+  Anforderungen:
+    gewicht: 4
+    portal: [Requirements Engineer]
+    begriffe:
+      - "requirements engineer"
+      - "requirement engineer"
+      - "requirements manage"
+      - "*anforderungsmanage"
+      - "*anforderungsingenieur"
+      - "*anforderungsanalyst"
+
+  Validierung und Erprobung:
+    gewicht: 4
+    portal: [Validierungsingenieur, Versuchsingenieur]
+    begriffe:
+      - "*validierungsingenieur"
+      - "validation engineer"
+      - "*verifikationsingenieur"
+      - "verification engineer"
+      - "*versuchsingenieur"
+      - "*erprobungsingenieur"
+      - "*absicherungsingenieur"
+      - "*prüfingenieur"
+
+  Qualität:
+    gewicht: 3
+    portal: [Qualitätsingenieur]
+    begriffe:
+      - "*qualitätsingenieur"
+      - "quality engineer"
+      - "*qualitätsmanager"
+      - "quality manage"
+      - "quality lead"
+      - "quality assurance"
