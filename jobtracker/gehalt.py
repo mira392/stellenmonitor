@@ -6,13 +6,16 @@ import re
 from .geo import normalize
 from .scoring import _compile_rule
 
-_ZAHL = r"\d{2,3}(?:[.,'’ ]\d{3})(?:[.,](?:\d\d|-{1,2}))?"
+_ZAHL = r"(?<!\d)\d{2,3}[.,'’ ]?\d{3}(?!\d)(?:[.,](?:\d\d|-{1,2}))?"
 _WAEHRUNG = r"(?:€|EUR|Euro|CHF)"
-_BETRAG = re.compile(rf"(?:(?P<w1>{_WAEHRUNG})\s?)?(?P<a>{_ZAHL})\s?(?P<w2>{_WAEHRUNG})?"
-                     rf"(?:\s?(?:-|–|—|bis|to|und)\s?(?:{_WAEHRUNG}\s?)?(?P<b>{_ZAHL})\s?(?P<w3>{_WAEHRUNG})?)?", re.I)
+_BETRAG = re.compile(rf"(?:(?P<w1>{_WAEHRUNG})\s?)?(?P<a>{_ZAHL})\s?(?P<w2>{_WAEHRUNG}(?!\s?\d))?"
+                     rf"(?:\s?(?:-|–|—|bis|to|und)\s?(?:{_WAEHRUNG}\s?)?(?P<b>{_ZAHL})\s?(?P<w3>{_WAEHRUNG}(?!\s?\d))?)?", re.I)
 # Kurzform "54-75 000 Euro" = 54.000 bis 75.000
 _KURZ = re.compile(rf"(?<!\d)(\d{{2,3}})\s?(?:-|–|bis)\s?(\d{{2,3}}[.,'’ ]\d{{3}})(?=\s?{_WAEHRUNG})", re.I)
-_MINDEST = re.compile(r"mindest|grundgehalt|grundentgelt|minimum", re.I)
+# Schreibweisen bei Siemens: "71.900 EUR Annual bis €100.000", "EUR 60,500 to USD 96,800" (Stelle in Deutschland)
+_ANNUAL = re.compile(r"(EUR|€)\s+Annual\b", re.I)
+_USD = re.compile(rf"(EUR\s?{_ZAHL}\s?(?:to|bis|-|–)\s?)USD(?=\s?\d)", re.I)
+_MINDEST = re.compile(r"start from|mindest|grundgehalt|grundentgelt|minimum", re.I)
 _KONTEXT = re.compile(r"gehalt|vergütung|salary|entgelt|\blohn|verdien|compensation|jahresbrutto|brutto|per year|p\. ?a\.", re.I)
 _FREMD = re.compile(r"umsatz|revenue|prämie|budget|zuschuss|bonus von|million|mio", re.I)
 
@@ -24,6 +27,7 @@ def _wert(s: str) -> int:
 def aus_anzeige(text: str) -> str:
     """Genanntes Jahresgehalt, z. B. "65.000–80.000 €"; leer, wenn die Anzeige keines nennt."""
     text = _KURZ.sub(r"\1.000 - \2", text)
+    text = _USD.sub(r"\1EUR", _ANNUAL.sub(r"\1", text))
     for m in _BETRAG.finditer(text):
         w = m["w1"] or m["w2"] or m["w3"]
         umfeld = text[max(0, m.start() - 120):m.end() + 60]
