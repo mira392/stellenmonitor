@@ -13,12 +13,12 @@ import yaml
 from .browser import Browser
 from .companies import load_companies
 from . import details
-from .config import COMPANIES_FILE, DATA_DIR, REPORT_DIR, SITE_DIR, load_yaml
+from .config import APPLICATIONS_DIR, COMPANIES_FILE, DATA_DIR, REPORT_DIR, SITE_DIR, load_yaml
 from .fetch import fetch_company
 from .gehalt import Gehalt
 from .geo import Locator
 from .http import Client
-from .report import company_regions, write_report
+from .report import applications, company_regions, write_report
 from .scoring import Scorer
 from .store import job_id, load_json, merge_company, open_count, save_json, strip_search_term, today_str
 
@@ -70,7 +70,8 @@ def enrich(job: dict, scorer: Scorer, locator: Locator, hint: str, gehalt: Gehal
         fit, hits = "niedrig", hits + ["älter als 2 Monate"]
     pay = None
     if gehalt and fit != "niedrig":
-        pay = gehalt.fuer(job["title"], job["location"].strip() or hint, bool(loc.cities), job.get("gehalt_anzeige", ""))
+        pay = gehalt.fuer(job["title"], job["location"].strip() or hint, bool(loc.cities),
+                           job.get("gehalt_anzeige", ""), job["company"])
     return {
         **job, **({"gehalt": pay} if pay else {}),
         "score": points, "fit": fit, "hits": hits, "old": old,
@@ -147,7 +148,7 @@ def cmd_report() -> int:
     hints = {e["name"]: e.get("standort_hinweis") or "" for e in entries}
     n = write_report(REPORT_DIR, data, load_yaml("regions.yml")["regionen"],
                      Locator(load_yaml("locations.yml")), hints, company_regions(firmen),
-                     manual_firms(entries, load_json(STATUS, {})))
+                     manual_firms(entries, load_json(STATUS, {})), applications(APPLICATIONS_DIR))
     print(f"{n} offene Stellen nach Regionen in {REPORT_DIR} geschrieben.")
     return 0
 

@@ -47,6 +47,11 @@ def format_spanne(werte: list[int], waehrung: str) -> str:
 class Gehalt:
     def __init__(self, cfg: dict):
         self.spannen = [([_compile_rule(b, 0) for b in s["begriffe"]], s) for s in cfg.get("spannen", [])]
+        tarif = cfg.get("tarif", {})
+        self.tariffirmen = set(tarif.get("firmen", []))
+        self.stufen = [([_compile_rule(b, 0) for b in s.get("begriffe", [])], s) for s in tarif.get("stufen", [])]
+        self.firmenwerte = {f: (w["land"], [([_compile_rule(b, 0) for b in r["begriffe"]], r) for r in w["rollen"]])
+                            for f, w in cfg.get("firmenwerte", {}).items()}
         self.ohne = [_compile_rule(b, 0) for b in cfg.get("ohne_schaetzung", [])]
         self.orte = {land: re.compile(r"(?<![a-z0-9])(?:" + "|".join(re.escape(normalize(o)) for o in cfg.get(key, []))
                                       + r")(?![a-z0-9])")
@@ -60,20 +65,30 @@ class Gehalt:
                 return land
         return "DE" if stadt_bekannt else ""
 
-    def schaetze(self, titel: str, land: str) -> dict | None:
+    def schaetze(self, titel: str, land: str, firma: str = "") -> dict | None:
         t = titel.lower()
         if any(r.pattern.search(t) for r in self.ohne):
             return None
+        firmenland, rollen = self.firmenwerte.get(firma, ("", []))
+        for regeln, r in rollen if land and land == firmenland else []:
+            if any(x.pattern.search(t) for x in regeln):
+                zahl = f', {r["angaben"]} Angaben' if r.get("angaben") else ""
+                return {"art": "schaetzung", "quelle": f"kununu 2026, Durchschnitt bei {firma}{zahl}",
+                        "text": "Ø " + format_spanne([r["schnitt"]], "CHF" if land == "CH" else "€"),
+                        "hinweis": f"kununu, Firma{zahl}"}
         for rules, s in self.spannen:
             if any(r.pattern.search(t) for r in rules):
                 werte = s.get(land)
                 if not werte:
                     return None
+                if land == "DE" and firma in self.tariffirmen:
+                    werte = next((st for regeln, st in self.stufen
+                                  if not regeln or any(r.pattern.search(t) for r in regeln)), werte)
                 return {"art": "schaetzung", "quelle": werte["quelle"],
                         "text": format_spanne([werte["von"], werte["bis"]], "CHF" if land == "CH" else "€")}
         return None
 
-    def fuer(self, titel: str, ort: str, stadt_bekannt: bool, anzeige: str = "") -> dict | None:
+    def fuer(self, titel: str, ort: str, stadt_bekannt: bool, anzeige: str = "", firma: str = "") -> dict | None:
         if anzeige:
             return {"art": "anzeige", "text": anzeige, "quelle": "Stellenanzeige"}
-        return self.schaetze(titel, self.land(ort, stadt_bekannt))
+        return self.schaetze(titel, self.land(ort, stadt_bekannt), firma)

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:04:37+00:00",
+ "generated_at": "2026-12-30T12:37:59+00:00",
  "jobs": [
   {
    "baseline": false,
@@ -496,8 +496,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -693,8 +693,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product manager +5",
@@ -772,8 +772,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product manager +5",
@@ -1132,8 +1132,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -1209,8 +1209,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -1390,8 +1390,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -1563,8 +1563,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -1701,8 +1701,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "quality engineer +3",
@@ -1964,8 +1964,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product manager +5",
@@ -2050,8 +2050,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -2128,8 +2128,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -2165,8 +2165,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -2196,8 +2196,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -2260,8 +2260,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5",
@@ -2296,8 +2296,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "software +1",
@@ -2503,8 +2503,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "software +1",
@@ -2623,8 +2623,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -2686,8 +2686,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -2715,8 +2715,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -2801,8 +2801,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -2864,8 +2864,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -2896,8 +2897,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5",
@@ -3012,8 +3013,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -3063,8 +3064,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -3098,8 +3099,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -3133,8 +3134,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -3610,8 +3611,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -3747,8 +3749,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -3777,8 +3779,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -3833,8 +3835,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Data Engineering",
-    "text": "63.300–79.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -3979,8 +3981,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -4036,8 +4038,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -4290,8 +4293,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -4347,8 +4350,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -4376,8 +4379,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -4601,8 +4604,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -4658,8 +4661,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "quality engineer +3",
@@ -4822,8 +4825,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektmanage +5",
@@ -5045,8 +5049,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -5156,8 +5160,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "systemingenieur +5",
@@ -5244,8 +5249,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product manager +5"
@@ -5455,8 +5460,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -5482,8 +5487,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma, 5 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 5 Angaben",
+    "text": "Ø 117.400 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -5628,8 +5634,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -5821,8 +5827,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 25 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei NewTec, 25 Angaben",
+    "text": "Ø 55.900 €"
    },
    "hits": [
     "functional safety +2",
@@ -5886,8 +5893,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -6051,8 +6058,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -7142,8 +7149,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 35 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 35 Angaben",
+    "text": "Ø 89.000 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -7258,8 +7266,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -7942,8 +7950,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -8369,8 +8377,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -8941,8 +8950,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -9610,8 +9619,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -9670,8 +9679,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektingenieur",
-    "text": "78.000–103.300 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 93.700 CHF"
    },
    "hits": [
     "projektingenieur +3",
@@ -9707,8 +9717,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -9743,8 +9753,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -10989,8 +10999,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -11355,8 +11365,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5"
@@ -11415,8 +11425,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -11570,8 +11580,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -11605,8 +11616,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 25 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei NewTec, 25 Angaben",
+    "text": "Ø 55.900 €"
    },
    "hits": [
     "engineer +2",
@@ -11863,8 +11875,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -12286,8 +12299,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -12410,8 +12423,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -12655,8 +12669,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -13147,8 +13162,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -13180,8 +13195,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "produktmanage +5"
@@ -13272,8 +13287,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -13392,8 +13407,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5",
@@ -13464,8 +13480,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -13542,8 +13558,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -13678,8 +13695,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -13811,8 +13828,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "quality engineer +3",
@@ -13848,8 +13865,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -13905,8 +13922,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -13938,8 +13956,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -14315,8 +14333,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5",
@@ -14546,8 +14565,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -14715,8 +14734,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -15684,8 +15703,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -15825,8 +15845,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "software +1"
@@ -16158,8 +16178,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "hinweis": "kununu, Firma, 11 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 11 Angaben",
+    "text": "Ø 54.600 €"
    },
    "hits": [
     "product manager +5",
@@ -16311,8 +16332,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -16346,8 +16367,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -16438,8 +16459,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -16682,8 +16703,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -17204,8 +17226,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "system engineer +5",
@@ -17446,8 +17468,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -17528,8 +17551,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -18130,8 +18153,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -18431,8 +18455,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 7 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 7 Angaben",
+    "text": "Ø 46.700 €"
    },
    "hits": [
     "projektmanage +5"
@@ -18494,8 +18519,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -18658,8 +18683,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -19320,8 +19345,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -19492,8 +19518,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "system engineer +5",
@@ -19816,8 +19842,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -19891,8 +19918,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -20128,8 +20155,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -20314,8 +20342,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 35 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 35 Angaben",
+    "text": "Ø 89.000 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -20774,8 +20803,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Validierungsingenieur (kleine Stichprobe)",
-    "text": "51.700–64.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -21288,8 +21317,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -21597,8 +21626,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -21792,8 +21821,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -21880,8 +21909,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 25 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei NewTec, 25 Angaben",
+    "text": "Ø 55.900 €"
    },
    "hits": [
     "engineer +2",
@@ -21948,8 +21978,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -22779,8 +22810,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -22980,8 +23012,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -23243,8 +23275,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -23363,8 +23396,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -23393,8 +23427,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -23780,8 +23815,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -24456,8 +24491,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -24516,8 +24552,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 60.000 €"
    },
    "hits": [
     "engineer +2",
@@ -24897,8 +24934,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 35 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 35 Angaben",
+    "text": "Ø 89.000 €"
    },
    "hits": [
     "system engineer +5",
@@ -25119,8 +25157,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -25395,8 +25433,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -25920,8 +25958,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 60.000 €"
    },
    "hits": [
     "engineer +2",
@@ -26104,8 +26143,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 3 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Saab Deutschland, 3 Angaben",
+    "text": "Ø 81.800 €"
    },
    "hits": [
     "project manage +5",
@@ -26182,8 +26222,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "validierung +3",
@@ -26480,8 +26520,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5",
@@ -26890,8 +26931,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -27501,8 +27543,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -27768,8 +27811,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -27912,8 +27956,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "projektleit +5"
@@ -28124,8 +28169,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5"
@@ -28209,8 +28255,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5"
@@ -28390,8 +28436,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -28427,8 +28474,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -29248,8 +29295,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "project manage +5"
@@ -29820,8 +29868,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -29892,8 +29941,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -30494,8 +30544,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -30678,8 +30728,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -30976,8 +31027,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -31086,8 +31138,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -31482,8 +31535,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -32126,8 +32179,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -32312,8 +32365,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -32646,8 +32699,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "verifikation +2",
@@ -33103,8 +33156,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 7 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 7 Angaben",
+    "text": "Ø 46.700 €"
    },
    "hits": [
     "project manage +5",
@@ -33411,8 +33465,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -33473,8 +33528,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -33557,8 +33612,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 20 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 20 Angaben",
+    "text": "Ø 76.900 €"
    },
    "hits": [
     "software +1"
@@ -33592,8 +33648,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 41 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 41 Angaben",
+    "text": "Ø 77.100 €"
    },
    "hits": [
     "projektmanage +5",
@@ -33658,8 +33715,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -33932,8 +33989,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -34059,8 +34116,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "system engineer +5",
@@ -35823,8 +35881,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -36397,8 +36455,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -36562,8 +36621,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -36829,8 +36888,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -36914,8 +36973,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "system engineer +5",
@@ -37475,8 +37535,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, DevOps Engineer",
-    "text": "60.800–80.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -37902,8 +37962,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 28 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 28 Angaben",
+    "text": "Ø 84.600 €"
    },
    "hits": [
     "projektleit +5",
@@ -38124,8 +38185,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -38441,8 +38503,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Serviceingenieur (kleine Stichprobe)",
-    "text": "50.500–62.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -38519,8 +38581,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -38728,8 +38790,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -38804,8 +38866,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -39031,8 +39094,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -39348,8 +39411,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -40033,8 +40096,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -40278,8 +40341,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -40752,8 +40816,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -41063,8 +41127,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product manager +5"
@@ -41928,8 +41992,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -42036,8 +42100,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -42719,8 +42783,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 60.000 €"
    },
    "hits": [
     "engineer +2",
@@ -42848,8 +42913,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5"
@@ -43438,8 +43504,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -43588,8 +43654,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -44236,8 +44302,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5",
@@ -44589,8 +44655,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -44668,8 +44734,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -45042,8 +45108,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -45150,8 +45216,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5"
@@ -45726,8 +45792,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 7 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 7 Angaben",
+    "text": "Ø 46.700 €"
    },
    "hits": [
     "projektmanage +5",
@@ -45942,8 +46009,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "v&v +3",
@@ -46027,8 +46095,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -46153,8 +46222,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "project manage +5"
@@ -46329,8 +46399,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5"
@@ -46882,8 +46952,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -47080,8 +47150,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 28 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 28 Angaben",
+    "text": "Ø 84.600 €"
    },
    "hits": [
     "project manage +5",
@@ -47139,8 +47210,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 12 Angaben",
+    "text": "Ø 55.700 €"
    },
    "hits": [
     "software +1",
@@ -47229,8 +47301,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "project manage +5"
@@ -47538,8 +47611,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "system engineer +5",
@@ -47671,8 +47744,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "systemingenieur +5",
@@ -47721,8 +47795,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "systems engineer +5",
@@ -48129,8 +48204,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -48156,8 +48232,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -48275,8 +48352,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -48690,8 +48767,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -49071,8 +49149,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -49203,8 +49282,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -49255,8 +49334,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, DevOps Engineer",
-    "text": "60.800–80.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -49428,8 +49507,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -49501,8 +49580,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -49715,8 +49795,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "projektmanage +5"
@@ -50046,8 +50127,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 21 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei msg, 21 Angaben",
+    "text": "Ø 76.300 €"
    },
    "hits": [
     "projektmanage +5",
@@ -50599,8 +50681,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -50721,8 +50803,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "software +1"
@@ -51116,8 +51199,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -51143,8 +51226,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -51488,8 +51572,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Inbetriebnahme-Ingenieur (Wert für Essen)",
-    "text": "46.900–65.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -51576,8 +51660,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -52083,8 +52168,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6"
@@ -52382,8 +52467,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, IT Business Analyst",
-    "text": "48.600–67.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "business analyst +2",
@@ -52799,8 +52884,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5"
@@ -53199,8 +53285,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -53446,8 +53532,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -53631,8 +53717,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -53967,8 +54053,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -54021,8 +54108,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -54085,8 +54173,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "produktmanage +5",
@@ -54334,8 +54422,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -54524,8 +54612,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -54661,8 +54750,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -54690,8 +54779,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -54868,8 +54958,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -55299,8 +55389,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -55377,8 +55467,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, IT Business Analyst",
-    "text": "48.600–67.400 €"
+    "hinweis": "kununu, Firma, 291 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 291 Angaben",
+    "text": "Ø 63.100 €"
    },
    "hits": [
     "business analyst +2"
@@ -55756,8 +55847,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -55792,8 +55884,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -55949,8 +56041,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -56006,8 +56098,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -56249,8 +56342,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -56285,8 +56378,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 28 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 28 Angaben",
+    "text": "Ø 84.600 €"
    },
    "hits": [
     "projektleit +5",
@@ -56343,8 +56437,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -56512,8 +56607,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Validierungsingenieur (kleine Stichprobe)",
-    "text": "51.700–64.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -56607,8 +56702,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -56974,8 +57069,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 28 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 28 Angaben",
+    "text": "Ø 84.600 €"
    },
    "hits": [
     "projektmanage +5",
@@ -57430,8 +57526,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -58098,8 +58195,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -58219,8 +58316,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -58688,8 +58785,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -59097,8 +59195,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 12 Angaben",
+    "text": "Ø 55.700 €"
    },
    "hits": [
     "software +1"
@@ -59405,8 +59504,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -59545,8 +59644,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -60160,8 +60259,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwaretester",
-    "text": "49.400–64.700 €"
+    "hinweis": "kununu, Firma, 291 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 291 Angaben",
+    "text": "Ø 63.100 €"
    },
    "hits": [
     "test +4",
@@ -60619,8 +60719,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -60656,8 +60756,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Serviceingenieur (kleine Stichprobe)",
-    "text": "50.500–62.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -60727,8 +60827,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "system engineer +5",
@@ -60763,8 +60863,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -61146,8 +61246,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5",
@@ -61441,8 +61541,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, DevOps Engineer",
-    "text": "60.800–80.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -61498,8 +61598,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -62181,8 +62281,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -62294,8 +62394,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -62346,8 +62447,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "project manage +5"
@@ -62534,8 +62636,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, IT Consulting",
-    "text": "59.800–81.700 €"
+    "hinweis": "kununu, Firma, 291 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 291 Angaben",
+    "text": "Ø 63.100 €"
    },
    "hits": [
     "automotive +1"
@@ -62835,8 +62938,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -64172,8 +64275,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 25 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei NewTec, 25 Angaben",
+    "text": "Ø 55.900 €"
    },
    "hits": [
     "engineer +2",
@@ -64771,8 +64875,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -65146,8 +65250,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product manager +5"
@@ -65293,8 +65397,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 3 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Saab Deutschland, 3 Angaben",
+    "text": "Ø 81.800 €"
    },
    "hits": [
     "project manage +5",
@@ -65754,8 +65859,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "project manage +5"
@@ -65806,8 +65912,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -66098,8 +66205,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -66129,8 +66236,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -66164,8 +66272,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -66467,8 +66576,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "system engineer +5",
@@ -67124,8 +67234,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -67539,8 +67649,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -67593,8 +67703,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -67640,8 +67750,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -68453,8 +68563,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -69033,8 +69143,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -69307,8 +69418,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -69793,8 +69905,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -69956,8 +70068,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -70022,8 +70135,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -70266,8 +70380,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "hinweis": "kununu, Firma, 11 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 11 Angaben",
+    "text": "Ø 54.600 €"
    },
    "hits": [
     "product manager +5",
@@ -70409,8 +70524,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma, 5 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 5 Angaben",
+    "text": "Ø 117.400 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -70710,8 +70826,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwaretester",
-    "text": "49.400–64.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -71597,8 +71713,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -72042,8 +72158,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -72100,14 +72216,15 @@
    "first_seen": "2026-12-26",
    "fit": "niedrig",
    "hits": [
-    "Anzeige: Studium + Berufserfahrung"
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
    ],
    "id": "6c13fe7b9c0d5f88",
    "last_seen": "2026-12-29",
    "loc_known": true,
    "loc_tier": 2,
    "location": "Parsdorf, Bavaria, Germany",
-   "old": false,
+   "old": true,
    "posted": "2026-10-29",
    "remote": false,
    "rollen": [],
@@ -72529,8 +72646,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "systemingenieur +5",
@@ -72954,8 +73072,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -72984,8 +73103,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "projektleit +5"
@@ -73484,8 +73604,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -73578,8 +73699,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -73768,8 +73890,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "system engineer +5",
@@ -74024,8 +74146,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -74062,8 +74185,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -75035,8 +75158,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -75178,8 +75301,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -75399,8 +75522,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -75488,8 +75612,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -75792,8 +75916,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 67.700 €"
    },
    "hits": [
     "projektmanage +5",
@@ -75872,8 +75997,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -76229,8 +76354,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 7 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 7 Angaben",
+    "text": "Ø 46.700 €"
    },
    "hits": [
     "projektmanage +5",
@@ -76816,8 +76942,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "system engineer +5",
@@ -77263,8 +77389,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -77704,8 +77830,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -78028,8 +78155,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "quality engineer +3",
@@ -78320,8 +78447,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "software +1",
@@ -78355,8 +78482,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -79111,8 +79238,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -79191,8 +79318,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -79255,8 +79383,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -79794,8 +79922,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -79989,8 +80118,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -80503,8 +80633,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "integration +1",
@@ -80567,8 +80698,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -81004,8 +81135,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "systemingenieur +5",
@@ -81426,8 +81558,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -82182,8 +82315,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -82380,8 +82514,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -82667,8 +82801,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -82700,8 +82834,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, DevOps Engineer",
-    "text": "60.800–80.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -82727,8 +82861,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -82926,8 +83061,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 67.700 €"
    },
    "hits": [
     "projektmanage +5",
@@ -84024,8 +84160,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "projektleit +5"
@@ -84264,8 +84401,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -84417,8 +84554,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5"
@@ -84616,8 +84754,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 67.700 €"
    },
    "hits": [
     "projektmanage +5",
@@ -85155,8 +85294,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -86043,8 +86182,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -86242,8 +86381,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Serviceingenieur (kleine Stichprobe)",
-    "text": "50.500–62.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "engineer +2",
@@ -86333,8 +86472,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -86507,8 +86646,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -87244,8 +87383,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -87303,8 +87442,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project engineer +3",
@@ -87505,8 +87644,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -87599,8 +87738,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 28 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 28 Angaben",
+    "text": "Ø 84.600 €"
    },
    "hits": [
     "project manage +5",
@@ -87707,8 +87847,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Serviceingenieur (kleine Stichprobe)",
-    "text": "50.500–62.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -88134,8 +88274,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -88307,8 +88447,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -88337,8 +88477,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -89353,8 +89494,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -89752,8 +89894,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -89850,8 +89993,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -90039,8 +90182,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -90194,8 +90337,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -90358,8 +90502,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -90449,8 +90593,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "system engineer +5",
@@ -90533,8 +90677,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 25 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei NewTec, 25 Angaben",
+    "text": "Ø 55.900 €"
    },
    "hits": [
     "verification +2",
@@ -90782,8 +90927,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5"
@@ -90817,8 +90962,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -91117,8 +91262,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -91488,8 +91634,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -91519,8 +91666,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -91559,8 +91707,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Scrum Master (kleine Stichprobe)",
-    "text": "54.400–75.800 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "release +2",
@@ -91704,8 +91852,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5"
@@ -91881,8 +92029,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "system engineer +5",
@@ -92282,8 +92431,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -92428,14 +92578,15 @@
    "first_seen": "2026-12-26",
    "fit": "niedrig",
    "hits": [
-    "Anzeige: Studium + Berufserfahrung"
+    "Anzeige: Studium + Berufserfahrung",
+    "älter als 2 Monate"
    ],
    "id": "3e1731384f76fd54",
    "last_seen": "2026-12-29",
    "loc_known": true,
    "loc_tier": 1,
    "location": "Karlheinz-Kaske-Straße 5, 91052 Erlangen, Germany",
-   "old": false,
+   "old": true,
    "posted": "2026-10-29",
    "remote": false,
    "rollen": [],
@@ -93121,8 +93272,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -93852,8 +94004,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -93973,8 +94126,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "produktmanage +5"
@@ -94177,16 +94330,17 @@
    },
    "distance_km": 201,
    "first_seen": "2026-12-26",
-   "fit": "mittel",
+   "fit": "niedrig",
    "hits": [
-    "engineer +2"
+    "engineer +2",
+    "älter als 2 Monate"
    ],
    "id": "3a85a5d0e1182719",
    "last_seen": "2026-12-29",
    "loc_known": true,
    "loc_tier": 2,
    "location": "Parsdorf, Bavaria, Germany",
-   "old": false,
+   "old": true,
    "posted": "2026-10-29",
    "remote": false,
    "rollen": [],
@@ -94313,8 +94467,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -94392,8 +94546,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "software +1"
@@ -94419,8 +94574,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -94525,8 +94681,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "project manage +5"
@@ -94603,8 +94760,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "systemingenieur +5",
@@ -94861,8 +95019,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "software +1"
@@ -95117,8 +95276,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "Rolle Projektleitung +5",
@@ -95463,8 +95622,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "project manage +5"
@@ -95796,8 +95956,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 21 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei msg, 21 Angaben",
+    "text": "Ø 76.300 €"
    },
    "hits": [
     "projektmanage +5",
@@ -96004,8 +96165,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -96345,8 +96507,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "software +1"
@@ -96976,8 +97139,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -97566,8 +97730,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "Rolle Projektleitung +5",
@@ -97596,8 +97760,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -97722,8 +97887,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -97841,8 +98006,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Validierungsingenieur (kleine Stichprobe)",
-    "text": "51.700–64.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "verification +2",
@@ -98087,8 +98252,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -98526,8 +98691,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -98590,8 +98756,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -98846,8 +99012,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -99288,8 +99454,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -99847,8 +100014,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -100300,8 +100468,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -100466,8 +100634,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -100639,8 +100807,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -100958,8 +101126,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektmanage +5",
@@ -101023,8 +101192,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -101204,8 +101374,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "system engineer +5",
@@ -101240,8 +101411,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5"
@@ -101445,8 +101617,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -102123,8 +102295,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -102801,8 +102974,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -102898,8 +103071,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -102973,8 +103146,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 25 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei NewTec, 25 Angaben",
+    "text": "Ø 55.900 €"
    },
    "hits": [
     "engineer +2",
@@ -103053,8 +103227,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -103316,8 +103491,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -103418,8 +103593,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Requirements Engineer (Wert für Berlin)",
-    "text": "47.000–65.700 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -103569,8 +103744,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 60.000 €"
    },
    "hits": [
     "engineer +2",
@@ -103814,8 +103990,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -104383,8 +104559,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "test +4",
@@ -104419,8 +104595,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 28 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Hensoldt, 28 Angaben",
+    "text": "Ø 84.600 €"
    },
    "hits": [
     "projektleit +5",
@@ -104894,8 +105071,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -105001,8 +105178,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -105375,8 +105552,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -105413,8 +105591,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -105491,8 +105669,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "projektleit +5"
@@ -105728,8 +105907,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "projektleit +5"
@@ -106568,8 +106748,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Requirements Engineer (Wert für Berlin)",
-    "text": "47.000–65.700 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "requirements +3",
@@ -106784,8 +106965,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -107058,8 +107239,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 44 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 44 Angaben",
+    "text": "Ø 69.500 €"
    },
    "hits": [
     "projektmanage +5",
@@ -107094,8 +107276,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "test +4",
@@ -107394,8 +107576,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5",
@@ -107564,8 +107746,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "requirements +3",
@@ -107691,8 +107873,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -108376,8 +108558,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 7 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 7 Angaben",
+    "text": "Ø 46.700 €"
    },
    "hits": [
     "project manage +5",
@@ -108801,8 +108984,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwarearchitekt (kleine Stichprobe)",
-    "text": "81.800–90.700 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei adesso",
+    "text": "Ø 81.200 €"
    },
    "hits": [
     "software +1"
@@ -109235,8 +109419,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "system engineer +5",
@@ -109775,8 +109960,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Produktmanager",
-    "text": "48.300–67.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product manager +5",
@@ -110114,8 +110299,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -110200,8 +110386,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "quality engineer +3",
@@ -110525,8 +110711,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -110638,8 +110824,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -111045,8 +111231,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 3 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Saab Deutschland, 3 Angaben",
+    "text": "Ø 81.800 €"
    },
    "hits": [
     "project manage +5",
@@ -111431,8 +111618,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, DevOps Engineer",
-    "text": "60.800–80.100 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -111464,8 +111651,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -111615,8 +111802,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -113227,8 +113414,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Testmanager",
-    "text": "67.500–88.000 €"
+    "hinweis": "kununu, Firma, 291 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 291 Angaben",
+    "text": "Ø 63.100 €"
    },
    "hits": [
     "test +4",
@@ -113342,8 +113530,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei FLYERALARM, 12 Angaben",
+    "text": "Ø 55.700 €"
    },
    "hits": [
     "software +1"
@@ -113744,8 +113933,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -114273,8 +114463,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systemingenieur +5",
@@ -114487,8 +114678,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 12 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 12 Angaben",
+    "text": "Ø 71.800 €"
    },
    "hits": [
     "project manage +5"
@@ -115436,8 +115628,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5"
@@ -115611,8 +115803,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -115677,8 +115869,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "project manage +5",
@@ -115988,8 +116180,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2"
@@ -116132,8 +116324,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "systems engineer +5",
@@ -116168,8 +116360,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Projektleiter",
-    "text": "80.300–112.900 CHF"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler",
+    "text": "Ø 110.000 CHF"
    },
    "hits": [
     "project manage +5"
@@ -116251,8 +116444,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektmanage +5"
@@ -116797,8 +116990,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -117127,8 +117320,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Systems Engineer",
-    "text": "59.400–80.900 €"
+    "hinweis": "kununu, Firma, 42 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei OHB, 42 Angaben",
+    "text": "Ø 69.100 €"
    },
    "hits": [
     "systems engineer +5",
@@ -117265,16 +117459,17 @@
    "company": "Isar Aerospace",
    "distance_km": null,
    "first_seen": "2026-12-26",
-   "fit": "mittel",
+   "fit": "niedrig",
    "hits": [
-    "test +4"
+    "test +4",
+    "älter als 2 Monate"
    ],
    "id": "04793581e0f6d285",
    "last_seen": "2026-12-29",
    "loc_known": true,
    "loc_tier": 0,
    "location": "Kiruna, Norrbotten, Sweden",
-   "old": false,
+   "old": true,
    "posted": "2026-10-29",
    "remote": false,
    "rollen": [],
@@ -117778,8 +117973,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektingenieur",
-    "text": "54.100–68.700 €"
+    "hinweis": "kununu, Firma, 396 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 396 Angaben",
+    "text": "Ø 60.800 €"
    },
    "hits": [
     "projektingenieur +3",
@@ -117810,8 +118006,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "engineer +2",
@@ -118089,8 +118286,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -118162,8 +118359,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "projektleit +5",
@@ -118418,8 +118615,9 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "lohncheck.ch 2026, Systemingenieur",
-    "text": "76.300–107.000 CHF"
+    "hinweis": "kununu, Firma, 18 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Stadler, 18 Angaben",
+    "text": "Ø 92.200 CHF"
    },
    "hits": [
     "system engineer +5",
@@ -118680,8 +118878,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "hinweis": "kununu, Firma, 652 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei adesso, 652 Angaben",
+    "text": "Ø 60.900 €"
    },
    "hits": [
     "software +1"
@@ -118784,8 +118983,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma, 692 Angaben",
+    "quelle": "kununu 2026, Durchschnitt bei Deutsche Bahn, 692 Angaben",
+    "text": "Ø 67.800 €"
    },
    "hits": [
     "projektleit +5",
@@ -118926,8 +119126,9 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Projektleiter",
-    "text": "55.000–72.400 €"
+    "hinweis": "kununu, Firma",
+    "quelle": "kununu 2026, Durchschnitt bei msg",
+    "text": "Ø 67.700 €"
    },
    "hits": [
     "projektleit +5",
@@ -120189,8 +120390,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -120316,8 +120517,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -120603,8 +120804,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "software +1",
@@ -120817,8 +121018,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -121551,8 +121752,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2",
@@ -122516,8 +122717,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -122647,8 +122848,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -124564,8 +124765,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Scrum Master (kleine Stichprobe)",
-    "text": "54.400–75.800 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "scrum +2",
@@ -124998,8 +125199,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -125111,8 +125312,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Qualitätsingenieur",
-    "text": "57.800–71.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "quality engineer +3",
@@ -125553,8 +125754,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Versuchsingenieur",
-    "text": "50.000–65.000 €"
+    "quelle": "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)",
+    "text": "75.200–87.300 €"
    },
    "hits": [
     "validierung +3",
@@ -126195,8 +126396,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",
@@ -126275,8 +126476,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -126409,8 +126610,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "engineer +2"
@@ -127914,8 +128115,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -128423,8 +128624,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -128507,8 +128708,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Softwareentwickler",
-    "text": "52.800–76.300 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "software +1",
@@ -129893,8 +130094,8 @@
    "fit": "hoch",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "jobvector 2026, Product Owner",
-    "text": "64.900–83.900 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "product owner +6",
@@ -130026,8 +130227,8 @@
    "fit": "mittel",
    "gehalt": {
     "art": "schaetzung",
-    "quelle": "StepStone 2026, Entwicklungsingenieur",
-    "text": "49.400–68.500 €"
+    "quelle": "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)",
+    "text": "83.100–96.300 €"
    },
    "hits": [
     "ingenieur +2",

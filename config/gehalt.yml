@@ -9,6 +9,101 @@
 # Titel mit diesen Begriffen werden nie geschätzt (Einstieg, Initiativbewerbung, Leitung)
 ohne_schaetzung: [trainee, initiativ, werkstud, praktik, "head of", "vice president", director, "abteilungsleit", "teamleit", "teamlead", "team lead", "bereichsleit"]
 
+# Firmen mit Metall-/Elektrotarif: Für Stellen in Deutschland, deren Titel unten eine Spanne hat, gilt statt der
+# Marktspanne die Tarifspanne. Jahreswerte Bayern ab 04/2026 bei 35 Stunden, mit Sonderzahlungen und durchschnittlich
+# 14 % Leistungszulage, hochgerechnet aus der IG-Metall-Broschüre "Gehälter für Ingenieur*innen 2025-2026".
+# Die Eingruppierung ist geschätzt, nicht jede Tochterfirma muss tarifgebunden sein, andere Tarifgebiete weichen leicht ab.
+# Aufgenommen sind nur Firmen mit Beleg (Hinweis in Anzeigen oder Angaben der IG Metall, geprüft am 30.12.2026).
+# Ohne Beleg und deshalb nicht dabei: Hensoldt, Krones, Koenig & Bauer, OHB, Saab, ebm-papst.
+tarif:
+  firmen: [Siemens, Siemens Mobility, Siemens Healthineers, Omterra, MAN Truck & Bus, MTU Aero Engines, Airbus, Diehl,
+           Rohde & Schwarz, Maschinenfabrik Reinhausen, VINCORION]
+  # der erste Eintrag, dessen Begriff den Titel trifft; ohne "begriffe" = alle übrigen Titel
+  stufen:
+    - begriffe: [junior, absolvent, "*softwaretest", "software test", "*tester", "*testingenieur", "test engineer", "testengineer",
+                 "*versuchsingenieur", "*prüfingenieur", "*serviceingenieur", "service engineer",
+                 "*inbetriebnahmeingenieur", "*inbetriebsetzungsingenieur", "commissioning engineer"]
+      von: 75200
+      bis: 87300
+      quelle: "Metalltarif Bayern 2026, EG 9 bis 10 (Eingruppierung geschätzt)"
+    - von: 83100
+      bis: 96300
+      quelle: "Metalltarif Bayern 2026, EG 10 bis 11 (Eingruppierung geschätzt)"
+
+# Durchschnitt je Firma laut kununu (Selbstangaben, alle Erfahrungsstufen; über die Suche gelesen am 30.12.2026).
+# Hat Vorrang vor der bundesweiten Marktspanne. Erst ab 3 Angaben aufgenommen; "angaben" fehlt, wenn die Zahl nicht bekannt ist.
+# Der erste Eintrag, dessen Begriff den Titel trifft, gilt.
+firmenwerte:
+  OHB:
+    land: DE
+    rollen:
+      - {begriffe: ["systems engineer", "system engineer", "*systemingenieur", "system-ingenieur", "system ingenieur"], schnitt: 69100, angaben: 42}
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 71800, angaben: 12}
+  adesso:
+    land: DE
+    rollen:
+      - {begriffe: ["it-projekt", "it projekt", "it-project", "it project"], schnitt: 77100, angaben: 41}
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 69500, angaben: 44}
+      - {begriffe: ["*softwarearchitekt", "software architect", "software architekt", "software-architekt"], schnitt: 81200}
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 60900, angaben: 652}
+      - {begriffe: ["it consultant", "it-consultant", "it-berater", "it berater"], schnitt: 63100, angaben: 291}
+  Stadler:
+    land: CH
+    rollen:
+      - {begriffe: ["technische projektleit", "technischer projektleit", "technische:r projektleit", "technical project"], schnitt: 117400, angaben: 5}
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 110000}
+      - {begriffe: ["systems engineer", "system engineer", "*systemingenieur", "system-ingenieur", "system ingenieur"], schnitt: 92200, angaben: 18}
+      - {begriffe: ["*projektingenieur", "project engineer"], schnitt: 93700}
+  msg:
+    land: DE
+    rollen:
+      - {begriffe: ["it-projekt", "it projekt", "it-project", "it project"], schnitt: 76300, angaben: 21}
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 67700}
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 60000}
+  Deutsche Bahn:
+    land: DE
+    rollen:
+      - {begriffe: ["it-projekt", "it projekt", "it-project", "it project"], schnitt: 78900, angaben: 91}
+      - {begriffe: ["*projektingenieur", "project engineer"], schnitt: 60800, angaben: 396}
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 67800, angaben: 692}
+  Hensoldt:
+    land: DE
+    rollen:
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 84600, angaben: 28}
+      - {begriffe: ["systems engineer", "system engineer", "*systemingenieur", "system-ingenieur", "system ingenieur"], schnitt: 89000, angaben: 35}
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 76900, angaben: 20}
+  DATEV:
+    land: DE
+    rollen:
+      - {begriffe: ["product owner"], schnitt: 99900, angaben: 29}
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 76000, angaben: 153}
+  FLYERALARM:
+    land: DE
+    rollen:
+      - {begriffe: ["it-projekt", "it projekt", "it-project", "it project"], schnitt: 54300, angaben: 4}
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 46700, angaben: 7}
+      - {begriffe: ["*produktmanage", "product manage"], schnitt: 54600, angaben: 11}
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 55700, angaben: 12}
+  NewTec:
+    land: DE
+    rollen:
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 55900, angaben: 25}
+  Saab Deutschland:
+    land: DE
+    rollen:
+      - {begriffe: ["*projektleit", "*projektmanage", "projekt manage", "project manage", "project lead"], schnitt: 81800, angaben: 3}
+      - {begriffe: ["systems engineer", "system engineer", "*systemingenieur", "system-ingenieur", "system ingenieur"], schnitt: 78400, angaben: 3}
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 67500, angaben: 5}
+  HUK-COBURG:
+    land: DE
+    rollen:
+      - {begriffe: ["*softwareentwickl", "software-entwickl", "software engineer", "softwareengineer", "software developer", "softwareingenieur", "java developer", "java engineer"], schnitt: 74700, angaben: 10}
+  Imbus AG:
+    land: DE
+    rollen:
+      - {begriffe: ["*testmanage", "test manage", "test-manage"], schnitt: 66500, angaben: 4}
+      - {begriffe: ["*softwaretest", "software test"], schnitt: 49400, angaben: 12}
+
 spannen:
   - begriffe: ["*testmanage", "test manage", "test-manage", "test lead", "*testleit"]
     DE: {von: 67500, bis: 88000, quelle: "jobvector 2026, Testmanager"}

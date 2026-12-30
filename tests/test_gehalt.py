@@ -47,3 +47,23 @@ def test_schaetzung_und_vorrang(gehalt):
     assert gehalt.fuer("Entwicklungsingenieur", "Nürnberg", True)["art"] == "schaetzung"
     assert gehalt.fuer("Electrical Engineer", "Nürnberg", True) is None   # zu allgemein
     assert gehalt.fuer("Projektleiter", "Dubai", False, "70.000 €")["art"] == "anzeige"
+
+
+def test_tarifspanne(gehalt):
+    markt = gehalt.fuer("Projektleiter", "Erlangen", True, "", "Imbus AG")
+    tarif = gehalt.fuer("Projektleiter", "Erlangen", True, "", "Siemens Mobility")
+    assert "Metalltarif" in tarif["quelle"] and tarif["text"] == "83.100–96.300 €" and "Metalltarif" not in markt["quelle"]
+    assert gehalt.fuer("Junior Projektleiter", "Erlangen", True, "", "Siemens")["text"] == "75.200–87.300 €"
+    assert gehalt.fuer("Projektleiter", "Bern", True, "", "Siemens")["text"].endswith("CHF")
+    assert gehalt.fuer("Projektleiter", "Erlangen", True, "70.000 €", "Siemens")["art"] == "anzeige"
+    assert gehalt.fuer("Electrical Engineer", "Erlangen", True, "", "Siemens") is None
+
+
+def test_firmenwert_vor_marktspanne(gehalt):
+    s = gehalt.fuer("Project Manager (m/w/d)", "Nürnberg", True, "", "Saab Deutschland")
+    assert s["text"] == "Ø 81.800 €" and "Saab" in s["quelle"] and "3 Angaben" in s["hinweis"]
+    assert gehalt.fuer("IT-Projektleiter", "Berlin", True, "", "Deutsche Bahn")["text"] == "Ø 78.900 €"
+    assert gehalt.fuer("Projektleiter", "Bussnang, Schweiz", False, "", "Stadler")["text"].endswith("CHF")
+    assert "Ø" not in gehalt.fuer("Projektleiter", "Berlin", True, "", "Stadler")["text"]      # Werte gelten nur für die Schweiz
+    assert "Ø" not in gehalt.fuer("Test Engineer", "Nürnberg", True, "", "Saab Deutschland")["text"]
+    assert gehalt.fuer("Projektleiter", "Berlin", True, "80.000 €", "Deutsche Bahn")["art"] == "anzeige"

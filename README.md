@@ -10,7 +10,7 @@ und zeigt die Stellen als Website (GitHub Pages). Läuft kostenlos über GitHub 
 | `firmen.yml` | Firmenliste als Textdatei (jeder Editor genügt, kein Excel nötig). Einträge mit `aktiv: ja` werden abgerufen. |
 | `config/keywords.yml` | Gewichtete Stichwörter und Schwellen für die Passung (hoch/mittel/niedrig). |
 | `config/synonyme.yml` | Gleichwertige Stellentitel je Rolle (z. B. Softwaretester = Testmanager). Gilt für Passung, Suchfeld der Website und Portal-Links. |
-| `config/gehalt.yml` | Marktspannen fürs Jahresgehalt je Rolle und Land, mit Quelle. Nennt die Anzeige ein Gehalt, hat das Vorrang. |
+| `config/gehalt.yml` | Marktspannen fürs Jahresgehalt je Rolle und Land, mit Quelle, dazu Tarifspannen für Firmen mit Metalltarif und Durchschnittswerte einzelner Firmen. Nennt die Anzeige ein Gehalt, hat das Vorrang. |
 | `config/locations.yml` | Zentrum (Bamberg), Umkreis, Wunschstädte, Städteliste mit Koordinaten. |
 | `config/exclusions.yml` | Titelmuster, die ausgeschlossen werden (Werkstudent, Praktikum, ...). |
 
@@ -43,7 +43,9 @@ Doppelklick auf `Stellenangebote_aktualisieren.bat` holt den neuesten Stand von 
 `Stellenangebote\` neu und öffnet die Karte (`00_Karte.html`). Je Region gibt es eine Seite, z. B. `06_Muenchen.html`.
 Auch `run` und `rescore` aktualisieren den Ordner; ohne Abruf geht es mit `python -m jobtracker report`.
 Welcher Ort zu welcher Region gehört, steht in `config/regions.yml`. Die Seiten zeigen nur offene Stellen und werden
-jedes Mal überschrieben. Ländergrenzen der Karte: Natural Earth (gemeinfrei).
+jedes Mal überschrieben. Stellen, auf die du dich beworben hast, sind violett umrandet: Das Tool erkennt sie an Ordnern
+der Form `Versendete_Bewerbungen\Firma\JJJJ-MM-TT_Kennziffer_Stelle` (ohne Datum = Entwurf, keine Markierung), wenn die
+Kennziffer im Link der Anzeige steht. Das bleibt lokal und erscheint nicht auf der Website. Ländergrenzen der Karte: Natural Earth (gemeinfrei).
 
 ## So läuft es auf GitHub
 

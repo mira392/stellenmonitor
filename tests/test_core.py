@@ -384,3 +384,23 @@ def test_region_zuordnung():
     assert nr("", "Nürnberg") == [3]
     assert nr("", "Maulburg", 8) == [8]
     assert company_regions(COMPANIES_FILE.read_text(encoding="utf-8-sig"))["medatixx"] == 1
+
+
+def test_applied_jobs_are_marked(tmp_path):
+    from datetime import date
+
+    from jobtracker.report import _table, applications, applied_on
+
+    (tmp_path / "Muster_AG" / "2026-01-15_123456_Product_Owner").mkdir(parents=True)
+    (tmp_path / "Muster_AG" / "123457_Entwurf").mkdir()
+    apps = applications(tmp_path)
+    assert apps == [("Muster_AG", "123456", date(2026, 1, 15))]
+    assert applications(tmp_path / "fehlt") == []
+
+    job = {"company": "Muster AG", "url": "https://example.org/job/123456", "title": "PO",
+           "location": "Erlangen", "fit": "hoch", "first_seen": "2026-12-01"}
+    assert applied_on(job, apps) == date(2026, 1, 15)
+    assert applied_on({**job, "url": job["url"] + "9"}, apps) is None
+    assert applied_on({**job, "company": "Andere"}, apps) is None
+    html = _table([{**job, "beworben": date(2026, 1, 15)}], {}, date(2026, 12, 30))
+    assert "Beworben am 15.01.2026" in html and "class=app" in html

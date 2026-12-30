@@ -10,6 +10,7 @@ CONFIG_DIR = ROOT / "config"
 DATA_DIR = ROOT / "data"
 SITE_DIR = ROOT / "site"
 REPORT_DIR = ROOT / "Stellenangebote"
+APPLICATIONS_DIR = ROOT / "Versendete_Bewerbungen"
 COMPANIES_FILE = ROOT / "firmen.yml"
 
 

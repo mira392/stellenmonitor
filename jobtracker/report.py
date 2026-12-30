@@ -37,6 +37,28 @@ def company_regions(firmen_text: str) -> dict[str, int]:
     return out
 
 
+def applications(folder: Path) -> list[tuple[str, str, date]]:
+    """(Firma, Kennziffer, Versanddatum) aus Ordnern '<Firma>/JJJJ-MM-TT_<Kennziffer>_<Stelle>'.
+
+    Ordner ohne Datum sind Entwürfe und zählen nicht.
+    """
+    out = []
+    for d in sorted(folder.glob("*/*")):
+        m = re.match(r"(\d{4}-\d\d-\d\d)_([^_]*\d[^_]*)(?:_|$)", d.name)
+        if d.is_dir() and m:
+            out.append((d.parent.name, m.group(2), date.fromisoformat(m.group(1))))
+    return out
+
+
+def applied_on(job: dict, apps: list[tuple[str, str, date]]) -> date | None:
+    """Versanddatum, wenn die Kennziffer im Link steht und das erste Wort des Firmennamens passt."""
+    for firm, number, day in apps:
+        if (re.split(r"[_\W]", firm)[0].lower() in job["company"].lower()
+                and re.search(rf"(?<![a-z0-9]){re.escape(number)}(?![a-z0-9])", job["url"], re.I)):
+            return day
+    return None
+
+
 def assign(job: dict, regions: list[dict], locator: Locator, hint: str, home: int | None) -> list[int]:
     """Regionen, zu denen der Arbeitsort gehört (mehrere Orte = mehrere Regionen)."""
     rest = [r["nr"] for r in regions if not r.get("anker")]
@@ -64,9 +86,9 @@ def _is_new(job: dict, today: date) -> bool:
 
 
 CSS = """
-:root{--bg:#f5f6f8;--card:#fff;--fg:#1c2230;--mu:#5d6676;--line:#dfe3ea;--land:#e7eaf0;--de:#fff;--dot:#2563b8}
+:root{--bg:#f5f6f8;--card:#fff;--fg:#1c2230;--mu:#5d6676;--line:#dfe3ea;--land:#e7eaf0;--de:#fff;--dot:#2563b8;--app:#8b2fc9}
 @media(prefers-color-scheme:dark){:root{--bg:#14171d;--card:#1e232c;--fg:#e8eaf0;--mu:#a0a8b8;--line:#323947;
---land:#1a1e26;--de:#262c37;--dot:#5b9bea}}
+--land:#1a1e26;--de:#262c37;--dot:#5b9bea;--app:#c084f5}}
 body{font-family:system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--fg);max-width:1100px;margin:auto;padding:24px}
 h2{margin-top:36px}a{color:var(--dot)}.mu,.card p{color:var(--mu)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
@@ -75,7 +97,8 @@ padding:14px;color:inherit;text-decoration:none}.card:hover{box-shadow:0 4px 16p
 .card.hoch{border-left-color:#1e8e4e}.card.mittel{border-left-color:#d68a00}
 .card h3{margin:8px 0;font-size:1.02rem}.card p{margin:0;font-size:.9rem}
 .tag{display:inline-block;font-size:.75rem;border-radius:99px;padding:2px 10px;margin-right:6px;background:#77808f;color:#fff}
-.tag.hoch{background:#1e8e4e}.tag.mittel{background:#a96f00}.tag.neu{background:#2563b8}
+.tag.hoch{background:#1e8e4e}.tag.mittel{background:#a96f00}.tag.neu{background:#2563b8}.tag.app{background:#8b2fc9}
+.card.app{outline:3px solid var(--app)}tr.app td{border-block:2px solid var(--app)}
 .self{background:var(--card);border:2px dashed var(--dot);border-radius:10px;padding:4px 18px;margin:18px 0}
 .self h2{margin-top:12px}
 table{width:100%;border-collapse:collapse;background:var(--card);font-size:.9rem}
@@ -98,7 +121,8 @@ def _page(title: str, body: str) -> str:
 
 
 def _badges(job: dict, today: date) -> str:
-    out = f'<span class="tag {job["fit"]}">{job["fit"]}</span>'
+    out = f'<span class="tag app">✓ Beworben am {job["beworben"]:%d.%m.%Y}</span>' if job.get("beworben") else ""
+    out += f'<span class="tag {job["fit"]}">{job["fit"]}</span>'
     if _is_new(job, today):
         out += '<span class="tag neu">NEU</span>'
     if job.get("old"):
@@ -116,7 +140,7 @@ def _pay(job: dict) -> str:
     pay = job.get("gehalt")
     if not pay:
         return ""
-    text = f'{pay["text"]} (laut Anzeige)' if pay["art"] == "anzeige" else f'ca. {pay["text"]} (geschätzt)'
+    text = f'{pay["text"]} (laut Anzeige)' if pay["art"] == "anzeige" else f'ca. {pay["text"]} ({pay.get("hinweis", "geschätzt")})'
     return f'<br><span title="{escape(pay["quelle"])}">Jahresgehalt: {escape(text)}</span>'
 
 
@@ -126,7 +150,7 @@ def _place(job: dict, hint: str) -> str:
 
 def _table(jobs: list[dict], hints: dict[str, str], today: date) -> str:
     rows = "".join(
-        f'<tr><td><a href="{_url(j["url"])}" target="_blank" rel="noopener">{escape(j["title"])}</a></td>'
+        f'<tr{" class=app" if j.get("beworben") else ""}><td><a href="{_url(j["url"])}" target="_blank" rel="noopener">{escape(j["title"])}</a></td>'
         f'<td>{escape(j["company"])}</td><td>{_place(j, hints.get(j["company"], ""))}</td>'
         f"<td>{_badges(j, today)}</td></tr>" for j in jobs)
     return f"<table>{rows}</table>"
@@ -187,12 +211,12 @@ def region_page(region: dict, jobs: list[dict], hints: dict[str, str], stand: st
             f'<p class="mu">Stand {stand} · {len(jobs)} offene Stellen, davon {len(good)} passend · '
             f"Klick auf eine Karte öffnet die Anzeige</p>",
             '<p class="mu">Jahresgehalt (brutto, Vollzeit) bei Passung hoch und mittel. „Geschätzt“ ist die übliche Marktspanne '
-            "für die Rolle, keine Angabe der Firma; ohne brauchbare Quelle steht nichts da.</p>"]
+            "für die Rolle, „kununu, Firma“ der Durchschnitt aus Selbstangaben von Beschäftigten dort, bei Firmen mit Metalltarif die Tarifspanne, keine Angabe der Firma; ohne brauchbare Quelle steht nichts da.</p>"]
     for fit in ("hoch", "mittel"):
         part = [j for j in jobs if j["fit"] == fit]
         if part:
             cards = "".join(
-                f'<a class="card {fit}" href="{_url(j["url"])}" target="_blank" rel="noopener">{_badges(j, today)}'
+                f'<a class="card {fit}{" app" if j.get("beworben") else ""}" href="{_url(j["url"])}" target="_blank" rel="noopener">{_badges(j, today)}'
                 f'<h3>{escape(j["title"])}</h3><p><b>{escape(j["company"])}</b><br>'
                 f'{_place(j, hints.get(j["company"], ""))}{_pay(j)}</p></a>' for j in part)
             body.append(f'<h2>Passung {fit} ({len(part)})</h2><div class="grid">{cards}</div>')
@@ -297,11 +321,12 @@ def map_page(regions: list[dict], by_region: dict, center: tuple, radius_km: flo
 
 
 def write_report(out_dir: Path, data: dict, regions: list[dict], locator: Locator,
-                 hints: dict[str, str], homes: dict[str, int], manual_firms: list = ()) -> int:
+                 hints: dict[str, str], homes: dict[str, int], manual_firms: list = (),
+                 apps: list = ()) -> int:
     """Schreibt Karte und Regionsseiten aus den Website-Daten; gibt die Zahl der offenen Stellen zurück."""
     generated = datetime.fromisoformat(data["generated_at"]).astimezone(ZoneInfo("Europe/Berlin"))
     stand, today = f"{generated:%d.%m.%Y %H:%M}", datetime.now(ZoneInfo("Europe/Berlin")).date()
-    jobs = sorted((j for j in data["jobs"] if j["status"] == "offen"),
+    jobs = sorted(({**j, "beworben": applied_on(j, apps)} for j in data["jobs"] if j["status"] == "offen"),
                   key=lambda j: (FIT_RANK[j["fit"]], -j["score"], j["company"], j["title"]))
     by_region: dict[int, list] = {r["nr"]: [] for r in regions}
     for j in jobs:
